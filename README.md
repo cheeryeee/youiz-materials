@@ -1,0 +1,49 @@
+# youiz 个人素材库
+
+独立保存自己做视频时使用的图片、案例视频与原始口播。按固定素材 ID、中文名和标签查找，避免多个 `final.mp4` 混在一起。
+
+| 素材 ID | 名称 | 类型 | 索引 |
+| --- | --- | --- | --- |
+| `MAT-20261204-vibe-code-awards` | vibe 知识大赏代码视频 · 111 秒 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261205-code-explainer` | 代码科普视频 · 213 秒 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261211-qq2005-first` | QQ2005 千禧年代界面第一轮 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261207-qq2005-final` | QQ2005 千禧年代界面最终效果 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261211-ai-model-choice-narration` | 12 月 11 日 AI 模型选择口播 · 约 228.94 秒 | 音频 | [audio-catalog.json](audio-catalog.json) |
+
+每条素材保留 ID、别名、标签、SHA256、来源、版本关系与使用场景。QQ2005 最终图在六轮成品展示和 GPT 对照两处复用；“六轮”依据用户说明，不把同图标成另一份独立生成结果。
+
+## 文件放在哪里
+
+- [images/](images/)：完整原图，直接随 Git 仓库保存。
+- [posters/](posters/)：从真实案例视频提取的封面。
+- [videos/](videos/)：本地完整案例视频；在新的电脑克隆后按下方命令下载。
+- [audio/](audio/)：本地原始口播；在新的电脑克隆后按下方命令下载。
+- [素材 Release](https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11)：完整视频和音频，按固定 ID 命名。
+- [archive-manifest.json](archive-manifest.json)：迁移素材的字节数、SHA256 与存放位置清单。
+
+完整视频和音频通过 Release 保存，本地 `videos/`、`audio/` 中的大文件由 Git 忽略。含本机来源路径的私有记录保留在被忽略的 `*.local.json` 与 `.local/`，不提交公开仓库。
+
+## 查找与下载
+
+在本仓库根目录按关键词搜索：
+
+```powershell
+rg -n 'vibe|科普|千禧|QQ2005|六轮|口播|AI模型选择' catalog.json image-catalog.json audio-catalog.json
+```
+
+下载本批全部视频和口播（需要 GitHub CLI）：
+
+```powershell
+gh release download materials-2026-12-11 --repo cheeryeee/youiz-materials --pattern '*.mp4' --dir videos
+gh release download materials-2026-12-11 --repo cheeryeee/youiz-materials --pattern '*.mp3' --dir audio
+Get-FileHash -Algorithm SHA256 videos/*.mp4
+Get-FileHash -Algorithm SHA256 audio/*.mp3
+```
+
+将哈希与三个索引或 `archive-manifest.json` 对照。已有同名文件时先校验，不直接覆盖。
+
+## 以后继续归档
+
+新素材使用稳定 ID，登记名称、别名、标签、真实来源、大小、SHA256 和媒体参数。图片直接归档，完整视频与音频上传素材 Release，并记录下载地址。在 `usedIn` 写明仓库、项目和使用场景，保留不同版本间的 `relations`。
+
+本批使用项目是 [youiz / claude-tool-choice-2026-12-11](https://github.com/cheeryeee/youiz/tree/main/projects/claude-tool-choice-2026-12-11)。这是已有素材归档，不是口播成片发布。原片中的第三方元素保留其原有权利范围，不另授许可。

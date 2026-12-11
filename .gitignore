@@ -1,0 +1,10 @@
+# Large originals live in GitHub Releases and in these local folders.
+/videos/*
+!/videos/README.md
+/audio/*
+!/audio/README.md
+# Private provenance, migration receipts and temporary files.
+/.local/
+*.local.json
+Thumbs.db
+.DS_Store

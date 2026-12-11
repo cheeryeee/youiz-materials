@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "repository": "cheeryeee/youiz-materials",
+  "migratedOn": "2026-12-11",
+  "sourceArchive": {
+    "repository": "cheeryeee/youiz",
+    "directory": "library/materials",
+    "releaseTag": "materials-2026-12-11"
+  },
+  "releaseTag": "materials-2026-12-11",
+  "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
+  "materialCount": 5,
+  "releaseAssetCount": 3,
+  "releaseAssetBytes": 91565901,
+  "catalogs": [
+    {
+      "path": "catalog.json",
+      "materialCount": 2
+    },
+    {
+      "path": "image-catalog.json",
+      "materialCount": 2
+    },
+    {
+      "path": "audio-catalog.json",
+      "materialCount": 1
+    }
+  ],
+  "files": [
+    {
+      "materialId": "MAT-20261204-vibe-code-awards",
+      "kind": "video",
+      "path": "videos/MAT-20261204-vibe-code-awards.mp4",
+      "bytes": 41131075,
+      "sha256": "103ab6e9a5e6cf19f3cebebff0288488916fee032fd07e1cea36ccb49f0afe22",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-11/MAT-20261204-vibe-code-awards.mp4"
+    },
+    {
+      "materialId": "MAT-20261204-vibe-code-awards",
+      "kind": "poster",
+      "path": "posters/MAT-20261204-vibe-code-awards.jpg",
+      "bytes": 32844,
+      "sha256": "63a87031841784d3fbb44531079f2e79486620aea7b66cf753009a6f8a89c781",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261205-code-explainer",
+      "kind": "video",
+      "path": "videos/MAT-20261205-code-explainer.mp4",
+      "bytes": 46771782,
+      "sha256": "f3cb3a02cd11c8ab4eac4401d09197a71fbe83f1f28aadec5092e949da122ed7",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-11/MAT-20261205-code-explainer.mp4"
+    },
+    {
+      "materialId": "MAT-20261205-code-explainer",
+      "kind": "poster",
+      "path": "posters/MAT-20261205-code-explainer.jpg",
+      "bytes": 35771,
+      "sha256": "32876d3cf76cd305ed767a97bf12730e4edd61764c9b59d819c721459f6b6fd4",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261211-qq2005-first",
+      "kind": "image",
+      "path": "images/MAT-20261211-qq2005-first.png",
+      "bytes": 1419090,
+      "sha256": "2b195c4b79900577f17bd1c78bce0a9fdbc7f2947696b83d607702ae6149e130",
+      "storage": "git",
+      "downloadUrl": "https://raw.githubusercontent.com/cheeryeee/youiz-materials/main/images/MAT-20261211-qq2005-first.png"
+    },
+    {
+      "materialId": "MAT-20261207-qq2005-final",
+      "kind": "image",
+      "path": "images/MAT-20261207-qq2005-final.png",
+      "bytes": 873579,
+      "sha256": "74282665b9877f79581ff8298a961b3fe9b03fc08b884a0e25b3c9bf36f05c5b",
+      "storage": "git",
+      "downloadUrl": "https://raw.githubusercontent.com/cheeryeee/youiz-materials/main/images/MAT-20261207-qq2005-final.png"
+    },
+    {
+      "materialId": "MAT-20261211-ai-model-choice-narration",
+      "kind": "audio",
+      "path": "audio/MAT-20261211-ai-model-choice-narration.mp3",
+      "bytes": 3663044,
+      "sha256": "4357291fef5d0cb55e9edcb93436d23edc5ecf922864877a4a241c3d93928878",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-11/MAT-20261211-ai-model-choice-narration.mp3"
+    }
+  ]
+}
