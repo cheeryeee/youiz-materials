@@ -305,6 +305,174 @@
         }
       ],
       "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-files",
+      "title": "WorkBuddy 录音整理四份文件",
+      "aliases": [
+        "1234.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "录音转文档",
+        "内容摘要",
+        "录音整理四份文件"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "1234.mp4"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-files.png",
+        "filename": "MAT-20261212-workbuddy-audio-files.png",
+        "bytes": 114327,
+        "sha256": "a4d60dd6efa2a0207abd3e11b642f883fb5dcd60400de673070fc7c0ab78a8da",
+        "width": 1260,
+        "height": 500
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "录音整理四份文件"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-05"
+        }
+      ],
+      "notes": "任务录屏裁剪或CSV原文摘录，人名以原片为准"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-usage",
+      "title": "WorkBuddy 录音任务消耗记录",
+      "aliases": [
+        "1234.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "录音转文档",
+        "内容摘要",
+        "录音任务消耗记录"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "1234.mp4"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-usage.png",
+        "filename": "MAT-20261212-workbuddy-audio-usage.png",
+        "bytes": 145017,
+        "sha256": "bf4775fa8348d40b94dc6046b398881c7ac3ea04a88a2d927d59c6cbc2d338d3",
+        "width": 1256,
+        "height": 642
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "录音任务消耗记录"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-05"
+        }
+      ],
+      "notes": "任务录屏裁剪或CSV原文摘录，人名以原片为准"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-commitment",
+      "title": "WorkBuddy 待办第3条 承诺",
+      "aliases": [
+        "03_待办.csv"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "录音转文档",
+        "内容摘要",
+        "待办第3条 承诺"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "03_待办.csv"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-commitment.png",
+        "filename": "MAT-20261212-workbuddy-audio-commitment.png",
+        "bytes": 44358,
+        "sha256": "b05300f439567f2cd8f5f5cd661ef28c27238124d80561d31f3c2bd3a68823ba",
+        "width": 1400,
+        "height": 382
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "待办第3条 承诺"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-05"
+        }
+      ],
+      "notes": "任务录屏裁剪或CSV原文摘录，人名以原片为准"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-audio-fields",
+      "title": "WorkBuddy 待办第2条 未提及",
+      "aliases": [
+        "03_待办.csv"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "录音转文档",
+        "内容摘要",
+        "待办第2条 未提及"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "03_待办.csv"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-audio-fields.png",
+        "filename": "MAT-20261212-workbuddy-audio-fields.png",
+        "bytes": 41441,
+        "sha256": "a43274b7f288c6f1ed522c5359c789112895fbc2dca7658e55a2c88da10b08e7",
+        "width": 1400,
+        "height": 382
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "待办第2条 未提及"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-05"
+        }
+      ],
+      "notes": "任务录屏裁剪或CSV原文摘录，人名以原片为准"
     }
   ]
 }

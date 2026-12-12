@@ -9,21 +9,21 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 17,
-  "releaseAssetCount": 11,
-  "releaseAssetBytes": 661606918,
+  "materialCount": 24,
+  "releaseAssetCount": 14,
+  "releaseAssetBytes": 666954918,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 7
+      "materialCount": 9
     },
     {
       "path": "image-catalog.json",
-      "materialCount": 6
+      "materialCount": 10
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 4
+      "materialCount": 5
     }
   ],
   "files": [
@@ -215,6 +215,65 @@
       "bytes": 49474,
       "sha256": "3992e70f593dfe4b1f27257c4457b0bb7b367d19a7aea6426c2a87e4f81cf08a",
       "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-tutorial-narration-05",
+      "kind": "audio",
+      "path": "audio/MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+      "bytes": 1035334,
+      "sha256": "c8d92676f76a8c81bfa7d91a6f6998a64def74203fab579a713e0b85a9f42eca",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-05.mp3"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-request",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-audio-request.mp4",
+      "bytes": 553849,
+      "sha256": "996b9ec6bdcf4d1800c0d2df9bb1363d9689b1c2309185f32180f28a71e2e649",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-audio-request.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-transcript",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-audio-transcript.mp4",
+      "bytes": 3758817,
+      "sha256": "200506d4d4e20f8bc018492920d70c0e0f2aa97023751b44bad5254da3c0f91f",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-audio-transcript.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-files",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-audio-files.png",
+      "bytes": 114327,
+      "sha256": "a4d60dd6efa2a0207abd3e11b642f883fb5dcd60400de673070fc7c0ab78a8da",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-usage",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-audio-usage.png",
+      "bytes": 145017,
+      "sha256": "bf4775fa8348d40b94dc6046b398881c7ac3ea04a88a2d927d59c6cbc2d338d3",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-commitment",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-audio-commitment.png",
+      "bytes": 44358,
+      "sha256": "b05300f439567f2cd8f5f5cd661ef28c27238124d80561d31f3c2bd3a68823ba",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-audio-fields",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-audio-fields.png",
+      "bytes": 41441,
+      "sha256": "a43274b7f288c6f1ed522c5359c789112895fbc2dca7658e55a2c88da10b08e7",
+      "storage": "git"
     }
   ],
   "updatedOn": "2026-12-12",
@@ -228,8 +287,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 8,
-      "assetCount": 8
+      "materialCount": 11,
+      "assetCount": 11
     }
   ]
 }

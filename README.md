@@ -21,6 +21,13 @@
 | `MAT-20261212-workbuddy-desktop-summary` | WorkBuddy 系统摘要文档 | 图片 | [image-catalog.json](image-catalog.json) |
 | `MAT-20261212-workbuddy-desktop-usage` | WorkBuddy 模型限免费用记录 | 图片 | [image-catalog.json](image-catalog.json) |
 | `MAT-20261212-workbuddy-desktop-spec` | WorkBuddy Windows 处理器与内存 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261212-workbuddy-tutorial-narration-05` | WorkBuddy 录音转文档原始口播 | 音频 | [audio-catalog.json](audio-catalog.json) |
+| `MAT-20261212-workbuddy-audio-request` | WorkBuddy 录音整理任务指令 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261212-workbuddy-audio-transcript` | WorkBuddy 逐字稿滚动实录 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261212-workbuddy-audio-files` | WorkBuddy 录音整理四份文件 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261212-workbuddy-audio-usage` | WorkBuddy 录音任务消耗记录 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261212-workbuddy-audio-commitment` | WorkBuddy 待办第3条 承诺 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261212-workbuddy-audio-fields` | WorkBuddy 待办第2条 未提及 | 图片 | [image-catalog.json](image-catalog.json) |
 
 每条素材保留 ID、别名、标签、SHA256、来源、版本关系与使用场景。QQ2005 最终图在六轮成品展示和 GPT 对照两处复用；“六轮”依据用户说明，不把同图标成另一份独立生成结果。
 

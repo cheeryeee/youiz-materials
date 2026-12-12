@@ -50,6 +50,25 @@
           "projectAsset": "public/narration.mp3",
           "repository": "cheeryeee/youiz",
           "projectUrl": "https://github.com/cheeryeee/youiz/tree/main/projects/claude-tool-choice-2026-12-11"
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "通过12月11日成片回听人名 模型名 评论区承诺",
+          "sourceTimeRangesSeconds": [
+            [
+              4.82,
+              6.32
+            ],
+            [
+              62.6,
+              64.87
+            ],
+            [
+              223.34,
+              226.14
+            ]
+          ]
         }
       ],
       "relations": [],
@@ -228,6 +247,54 @@
         {
           "type": "paired-with",
           "materialId": "MAT-20261212-workbuddy-desktop-task"
+        }
+      ],
+      "notes": "完整原声 未变速"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-05",
+      "title": "WorkBuddy 录音转文档原始口播",
+      "aliases": [
+        "5音频.MP3"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "录音转文档",
+        "内容摘要",
+        "录音转文档原始口播"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "user-provided-local-audio",
+        "originalFilename": "5音频.MP3"
+      },
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "bytes": 1035334,
+        "sha256": "c8d92676f76a8c81bfa7d91a6f6998a64def74203fab579a713e0b85a9f42eca",
+        "durationSeconds": 64.70525,
+        "container": "mp3",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-05.mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment6",
+          "purpose": "录音转文档原始口播"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-audio-request"
         }
       ],
       "notes": "完整原声 未变速"
