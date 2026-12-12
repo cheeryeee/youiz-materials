@@ -9,9 +9,9 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 9,
-  "releaseAssetCount": 7,
-  "releaseAssetBytes": 659191113,
+  "materialCount": 10,
+  "releaseAssetCount": 8,
+  "releaseAssetBytes": 660137004,
   "catalogs": [
     {
       "path": "catalog.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 2
+      "materialCount": 3
     }
   ],
   "files": [
@@ -147,6 +147,15 @@
       "bytes": 106599,
       "sha256": "840a9085ffbe0c1b7bc1f645a0be4e3371ed38971a1a433489fba3c83dcd2e0c",
       "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-tutorial-narration-03",
+      "kind": "audio",
+      "path": "audio/MAT-20261212-workbuddy-tutorial-narration-03.mp3",
+      "bytes": 945891,
+      "sha256": "83a355656d4c995b61093bbb05616adb9b899ff918fe9ff3c70db05217084140",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-03.mp3"
     }
   ],
   "updatedOn": "2026-12-12",
@@ -160,8 +169,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 4,
-      "assetCount": 4
+      "materialCount": 5,
+      "assetCount": 5
     }
   ]
 }

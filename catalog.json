@@ -210,12 +210,21 @@
           "projectId": "workbuddy-opening-2026-12-12",
           "sceneId": "segment3",
           "purpose": "WorkBuddy准备工作后半段（segment3）"
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment4",
+          "purpose": "浏览器操控与B站资料收集说明，复用已有真实录屏"
         }
       ],
       "relations": [
         {
           "type": "paired-with",
           "materialId": "MAT-20261212-workbuddy-tutorial-narration-02"
+        },
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-03"
         }
       ],
       "poster": {

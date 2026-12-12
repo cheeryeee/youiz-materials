@@ -127,6 +127,62 @@
         }
       ],
       "notes": "保存45.7665秒完整原声。第二段使用0至8.20秒，其余任务说明、浏览器操控、电脑操控、模型与消耗说明供segment3使用。2026-12-12再次提供的2音频.MP3经SHA256核对与已归档原件相同，复用原素材ID及Release资产，未重复上传。未变速、未重新配音。"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-tutorial-narration-03",
+      "title": "WorkBuddy 入门教程 浏览器操控原始口播",
+      "aliases": [
+        "3音频.MP3"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "原始口播",
+        "浏览器操控",
+        "B站教程",
+        "资料收集",
+        "表格核对"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "user-provided-local-audio",
+        "originalFilename": "3音频.MP3",
+        "description": "用户提供的原始制作素材，完整保留原文件，未重编码。"
+      },
+      "media": {
+        "path": "audio/MAT-20261212-workbuddy-tutorial-narration-03.mp3",
+        "filename": "MAT-20261212-workbuddy-tutorial-narration-03.mp3",
+        "bytes": 945891,
+        "sha256": "83a355656d4c995b61093bbb05616adb9b899ff918fe9ff3c70db05217084140",
+        "durationSeconds": 59.115063,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-03.mp3"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment4",
+          "purpose": "WorkBuddy 浏览器操控：B站资料收集、表格字段与来源核对",
+          "sourceTimeRangeSeconds": [
+            0,
+            59.115063
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-browser-research-demo"
+        }
+      ],
+      "notes": "保存完整原声，未变速、未重新配音。配套录屏复用已归档浏览器设置与B站资料收集素材；口播内容不代表录屏完整展示全部操作。"
     }
   ]
 }
