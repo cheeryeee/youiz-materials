@@ -101,15 +101,32 @@
             0,
             8.2
           ]
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment3",
+          "purpose": "WorkBuddy准备工作后半段（segment3）",
+          "sourceTimeRangeSeconds": [
+            8.2,
+            45.7665
+          ]
         }
       ],
       "relations": [
         {
           "type": "paired-with",
           "materialId": "MAT-20261212-workbuddy-folder-demo"
+        },
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-browser-research-demo"
+        },
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-model-selection-demo"
         }
       ],
-      "notes": "保存45.7665秒完整原声。当前第二段使用0至8.20秒，8.24秒之后是任务说明、浏览器操控、电脑操控等后续内容，保留供后续段落使用。未变速、未重新配音。"
+      "notes": "保存45.7665秒完整原声。第二段使用0至8.20秒，其余任务说明、浏览器操控、电脑操控、模型与消耗说明供segment3使用。2026-12-12再次提供的2音频.MP3经SHA256核对与已归档原件相同，复用原素材ID及Release资产，未重复上传。未变速、未重新配音。"
     }
   ]
 }

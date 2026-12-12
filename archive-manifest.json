@@ -9,13 +9,13 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 7,
-  "releaseAssetCount": 5,
-  "releaseAssetBytes": 402626064,
+  "materialCount": 9,
+  "releaseAssetCount": 7,
+  "releaseAssetBytes": 659191113,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 3
+      "materialCount": 5
     },
     {
       "path": "image-catalog.json",
@@ -113,6 +113,40 @@
       "bytes": 39298,
       "sha256": "64ebfc93f3d9397b7fd844c605d3f7bc4e5588a9555048e54c6e75dc24ca20e8",
       "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-browser-research-demo",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-browser-research-demo.mp4",
+      "bytes": 215261039,
+      "sha256": "62452d904605b7ad8dcff4f8d3a926beef90f14a601ef917f201a68fce323e66",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-browser-research-demo.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-browser-research-demo",
+      "kind": "poster",
+      "path": "posters/MAT-20261212-workbuddy-browser-research-demo.jpg",
+      "bytes": 94869,
+      "sha256": "3c3826abd7659e775a84994094cc54bea322a170705af6e1e906770d440d0796",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-model-selection-demo",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-model-selection-demo.mp4",
+      "bytes": 41304010,
+      "sha256": "4cf72a68824dbda4c830bebc6982278da32d833970fb574e2ce0d8b2512d63d8",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-model-selection-demo.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-model-selection-demo",
+      "kind": "poster",
+      "path": "posters/MAT-20261212-workbuddy-model-selection-demo.jpg",
+      "bytes": 106599,
+      "sha256": "840a9085ffbe0c1b7bc1f645a0be4e3371ed38971a1a433489fba3c83dcd2e0c",
+      "storage": "git"
     }
   ],
   "updatedOn": "2026-12-12",
@@ -126,8 +160,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 2,
-      "assetCount": 2
+      "materialCount": 4,
+      "assetCount": 4
     }
   ]
 }

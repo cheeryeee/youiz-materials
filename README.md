@@ -12,6 +12,9 @@
 | `MAT-20261212-workbuddy-folder-demo` | WorkBuddy 文件夹与工作目录原始录屏 · 26.98 秒 | 视频 | [catalog.json](catalog.json) |
 | `MAT-20261212-workbuddy-tutorial-narration-02` | WorkBuddy 第二批完整原始口播 · 45.77 秒 | 音频 | [audio-catalog.json](audio-catalog.json) |
 
+| `MAT-20261212-workbuddy-browser-research-demo` | WorkBuddy 浏览器设置与B站资料收集原始录屏 · 30.13 秒 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261212-workbuddy-model-selection-demo` | WorkBuddy 模型选择原始录屏 · 20.08 秒 | 视频 | [catalog.json](catalog.json) |
+
 每条素材保留 ID、别名、标签、SHA256、来源、版本关系与使用场景。QQ2005 最终图在六轮成品展示和 GPT 对照两处复用；“六轮”依据用户说明，不把同图标成另一份独立生成结果。
 
 ## 文件放在哪里
@@ -54,3 +57,5 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 12 月 11 日批次使用项目是 [youiz / claude-tool-choice-2026-12-11](https://github.com/cheeryeee/youiz/tree/main/projects/claude-tool-choice-2026-12-11)。这是已有素材归档，不是口播成片发布。原片中的第三方元素保留其原有权利范围，不另授许可。
 
 12 月 12 日批次用于 WorkBuddy 入门教程第二段。WorkBuddy 原始录屏对应原文件 `演示1.mp4`，完整口播对应 `2音频.MP3`。当前段落只用口播前 8.20 秒，其余原声保留供后续调取。本批仅归档原始素材，不含未完成的成片预览。
+
+12 月 12 日后续批次用于 WorkBuddy 准备工作后半段（segment3）：浏览器设置与资料收集、模型选择两段原始录屏。配套 `2音频.MP3` 已核对 SHA256，复用 `MAT-20261212-workbuddy-tutorial-narration-02`，不重复上传。本批仅归档原始素材，不含成片预览。

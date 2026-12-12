@@ -165,6 +165,121 @@
         "path": "posters/MAT-20261212-workbuddy-folder-demo.jpg",
         "timeSeconds": 21.5
       }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-browser-research-demo",
+      "title": "WorkBuddy 浏览器操控设置与B站资料收集 原始录屏",
+      "aliases": [
+        "Generic PnP Monitor (Display) 2026-12-12 03.02 PM.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "屏幕录制",
+        "横屏",
+        "浏览器操控",
+        "浏览器扩展",
+        "资料收集",
+        "B站教程"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "user-provided-local-video",
+        "originalFilename": "Generic PnP Monitor (Display) 2026-12-12 03.02 PM.mp4",
+        "description": "用户提供的原始制作素材，完整保留原文件，未重编码。"
+      },
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-browser-research-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-browser-research-demo.mp4",
+        "bytes": 215261039,
+        "sha256": "62452d904605b7ad8dcff4f8d3a926beef90f14a601ef917f201a68fce323e66",
+        "durationSeconds": 30.133333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3840,
+        "height": 2160,
+        "fps": 60.0,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-browser-research-demo.mp4"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment3",
+          "purpose": "WorkBuddy准备工作后半段（segment3）"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-02"
+        }
+      ],
+      "poster": {
+        "path": "posters/MAT-20261212-workbuddy-browser-research-demo.jpg",
+        "timeSeconds": 4
+      },
+      "notes": "原片无音轨。内容范围依据用户说明；不代表所有界面功能均已开通或验证。"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-model-selection-demo",
+      "title": "WorkBuddy 模型选择 原始录屏",
+      "aliases": [
+        "Generic PnP Monitor (Area) 2026-12-12 03.14 PM.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "屏幕录制",
+        "横屏",
+        "模型选择",
+        "模型列表",
+        "倍率"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "user-provided-local-video",
+        "originalFilename": "Generic PnP Monitor (Area) 2026-12-12 03.14 PM.mp4",
+        "description": "用户提供的原始制作素材，完整保留原文件，未重编码。"
+      },
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-model-selection-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-model-selection-demo.mp4",
+        "bytes": 41304010,
+        "sha256": "4cf72a68824dbda4c830bebc6982278da32d833970fb574e2ce0d8b2512d63d8",
+        "durationSeconds": 20.083333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3456,
+        "height": 2160,
+        "fps": 60.0,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-model-selection-demo.mp4"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment3",
+          "purpose": "WorkBuddy准备工作后半段（segment3）"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-02"
+        }
+      ],
+      "poster": {
+        "path": "posters/MAT-20261212-workbuddy-model-selection-demo.jpg",
+        "timeSeconds": 5
+      },
+      "notes": "原片无音轨。内容范围依据用户说明；不代表所有界面功能均已开通或验证。"
     }
   ]
 }
