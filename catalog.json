@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-video-materials",
   "description": "个人创作视频案例素材。完整视频存放于 GitHub Releases，与卡片组件目录分开。",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "materials": [
     {
       "id": "MAT-20261204-vibe-code-awards",
@@ -108,6 +108,63 @@
       ],
       "relations": [],
       "notes": "归档原片，不是本次口播视频的新成品。"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-folder-demo",
+      "title": "WorkBuddy 新建文件夹与选择工作目录 原始录屏",
+      "aliases": [
+        "演示1.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "新建文件夹",
+        "工作目录",
+        "屏幕录制",
+        "4K",
+        "横屏"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "user-provided-local-video",
+        "originalFilename": "演示1.mp4",
+        "description": "用户提供的原始制作素材，完整保留原文件，未重编码。"
+      },
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-folder-demo.mp4",
+        "filename": "MAT-20261212-workbuddy-folder-demo.mp4",
+        "bytes": 310327849,
+        "sha256": "564c3ba6557f6e9d5ce43604b97ad510ddb5c18fdac166836b974200064f1486",
+        "durationSeconds": 26.983333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3840,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-folder-demo.mp4"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment2",
+          "purpose": "WorkBuddy 教程第二段 文件夹与工作目录演示"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-02"
+        }
+      ],
+      "notes": "原片无音轨。9至11秒放入文件夹的是已有MP4视频，口播称音频；保留真实录屏，未替换文件名或扩展名。正确 WorkBuddy 演示目录在约21.5秒被选中；返回后的界面没有显示已绑定目录标签。",
+      "poster": {
+        "path": "posters/MAT-20261212-workbuddy-folder-demo.jpg",
+        "timeSeconds": 21.5
+      }
     }
   ]
 }

@@ -9,13 +9,13 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 5,
-  "releaseAssetCount": 3,
-  "releaseAssetBytes": 91565901,
+  "materialCount": 7,
+  "releaseAssetCount": 5,
+  "releaseAssetBytes": 402626064,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 2
+      "materialCount": 3
     },
     {
       "path": "image-catalog.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 1
+      "materialCount": 2
     }
   ],
   "files": [
@@ -87,6 +87,47 @@
       "sha256": "4357291fef5d0cb55e9edcb93436d23edc5ecf922864877a4a241c3d93928878",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-11/MAT-20261211-ai-model-choice-narration.mp3"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-folder-demo",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-folder-demo.mp4",
+      "bytes": 310327849,
+      "sha256": "564c3ba6557f6e9d5ce43604b97ad510ddb5c18fdac166836b974200064f1486",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-folder-demo.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-tutorial-narration-02",
+      "kind": "audio",
+      "path": "audio/MAT-20261212-workbuddy-tutorial-narration-02.mp3",
+      "bytes": 732314,
+      "sha256": "a5d79aee5c02b7950eefd4d3edcad784ec066b8fdb2f47622015cecd6ed5cf86",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-02.mp3"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-folder-demo",
+      "kind": "poster",
+      "path": "posters/MAT-20261212-workbuddy-folder-demo.jpg",
+      "bytes": 39298,
+      "sha256": "64ebfc93f3d9397b7fd844c605d3f7bc4e5588a9555048e54c6e75dc24ca20e8",
+      "storage": "git"
+    }
+  ],
+  "updatedOn": "2026-12-12",
+  "releases": [
+    {
+      "tag": "materials-2026-12-11",
+      "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
+      "materialCount": 5,
+      "assetCount": 3
+    },
+    {
+      "tag": "materials-2026-12-12",
+      "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
+      "materialCount": 2,
+      "assetCount": 2
     }
   ]
 }
