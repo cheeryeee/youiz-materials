@@ -199,7 +199,7 @@
         "container": "mov,mp4,m4a,3gp,3g2,mj2",
         "width": 3840,
         "height": 2160,
-        "fps": 60.0,
+        "fps": 60,
         "videoCodec": "h264",
         "audioCodec": null,
         "releaseTag": "materials-2026-12-12",
@@ -215,6 +215,15 @@
           "projectId": "workbuddy-opening-2026-12-12",
           "sceneId": "segment4",
           "purpose": "浏览器操控与B站资料收集说明，复用已有真实录屏"
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "网页任务回看",
+          "sourceTimeRangeSeconds": [
+            23.3,
+            27.8
+          ]
         }
       ],
       "relations": [
@@ -265,7 +274,7 @@
         "container": "mov,mp4,m4a,3gp,3g2,mj2",
         "width": 3456,
         "height": 2160,
-        "fps": 60.0,
+        "fps": 60,
         "videoCodec": "h264",
         "audioCodec": null,
         "releaseTag": "materials-2026-12-12",
@@ -289,6 +298,104 @@
         "timeSeconds": 5
       },
       "notes": "原片无音轨。内容范围依据用户说明；不代表所有界面功能均已开通或验证。"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-task",
+      "title": "WorkBuddy 电脑操控指令录屏",
+      "aliases": [
+        "123.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "电脑操控指令录屏"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "123.mp4"
+      },
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-desktop-task.mp4",
+        "filename": "MAT-20261212-workbuddy-desktop-task.mp4",
+        "bytes": 265279,
+        "sha256": "dfdd65562f801fd6fad806b4602121e4cb745c885b2f7e40a7ba7630a800cebd",
+        "width": 1440,
+        "height": 522,
+        "durationSeconds": 2.233333,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-task.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "电脑操控指令录屏"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-settings",
+      "title": "WorkBuddy Windows 系统信息录屏",
+      "aliases": [
+        "123.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "Windows 系统信息录屏"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "123.mp4"
+      },
+      "media": {
+        "path": "videos/MAT-20261212-workbuddy-desktop-settings.mp4",
+        "filename": "MAT-20261212-workbuddy-desktop-settings.mp4",
+        "bytes": 287583,
+        "sha256": "08cf08bb038d095b3c3d3f432ceaa8a4e86b70a41496ef417c19e37b647e5f24",
+        "width": 1440,
+        "height": 654,
+        "durationSeconds": 2.4,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-settings.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "Windows 系统信息录屏"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
     }
   ]
 }

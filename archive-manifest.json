@@ -9,21 +9,21 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 10,
-  "releaseAssetCount": 8,
-  "releaseAssetBytes": 660137004,
+  "materialCount": 17,
+  "releaseAssetCount": 11,
+  "releaseAssetBytes": 661606918,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 5
+      "materialCount": 7
     },
     {
       "path": "image-catalog.json",
-      "materialCount": 2
+      "materialCount": 6
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 3
+      "materialCount": 4
     }
   ],
   "files": [
@@ -156,6 +156,65 @@
       "sha256": "83a355656d4c995b61093bbb05616adb9b899ff918fe9ff3c70db05217084140",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-03.mp3"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-tutorial-narration-04",
+      "kind": "audio",
+      "path": "audio/MAT-20261212-workbuddy-tutorial-narration-04.mp3",
+      "bytes": 917052,
+      "sha256": "d4ce5d78d7cd970aeb45e34e5d0ea6cec02c6b6fea22089d68de712aa0154398",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-tutorial-narration-04.mp3"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-task",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-desktop-task.mp4",
+      "bytes": 265279,
+      "sha256": "dfdd65562f801fd6fad806b4602121e4cb745c885b2f7e40a7ba7630a800cebd",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-task.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-settings",
+      "kind": "video",
+      "path": "videos/MAT-20261212-workbuddy-desktop-settings.mp4",
+      "bytes": 287583,
+      "sha256": "08cf08bb038d095b3c3d3f432ceaa8a4e86b70a41496ef417c19e37b647e5f24",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261212-workbuddy-desktop-settings.mp4"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-result",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-desktop-result.png",
+      "bytes": 12627,
+      "sha256": "74ac64d1fc04070591d679dad307d9678731299504282c44ae7850d8e5550ba0",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-summary",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-desktop-summary.png",
+      "bytes": 7345,
+      "sha256": "b3f06ecb57b2688fbcc6e9b6c25402e08caad21d5170d1d64cbb6090a594d2e1",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-usage",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-desktop-usage.png",
+      "bytes": 6932,
+      "sha256": "b133a7d0f5c3cf937e311e99c56cc9ab24039482dd95d84e4dc1fa1e75be016e",
+      "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261212-workbuddy-desktop-spec",
+      "kind": "image",
+      "path": "images/MAT-20261212-workbuddy-desktop-spec.png",
+      "bytes": 49474,
+      "sha256": "3992e70f593dfe4b1f27257c4457b0bb7b367d19a7aea6426c2a87e4f81cf08a",
+      "storage": "git"
     }
   ],
   "updatedOn": "2026-12-12",
@@ -169,8 +228,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 5,
-      "assetCount": 5
+      "materialCount": 8,
+      "assetCount": 8
     }
   ]
 }

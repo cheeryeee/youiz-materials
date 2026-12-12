@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-image-materials",
   "description": "个人作品图片原素材，独立于视频素材索引，按素材编号和中文标签检索。",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "materials": [
     {
       "id": "MAT-20261211-qq2005-first",
@@ -137,6 +137,174 @@
         "format": "png",
         "downloadUrl": "https://raw.githubusercontent.com/cheeryeee/youiz-materials/main/images/MAT-20261207-qq2005-final.png"
       }
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-result",
+      "title": "WorkBuddy 任务完成记录和消耗",
+      "aliases": [
+        "image (8).png"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "任务完成记录和消耗"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "image (8).png"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-result.png",
+        "filename": "MAT-20261212-workbuddy-desktop-result.png",
+        "bytes": 12627,
+        "sha256": "74ac64d1fc04070591d679dad307d9678731299504282c44ae7850d8e5550ba0",
+        "width": 542,
+        "height": 355
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "任务完成记录和消耗"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-summary",
+      "title": "WorkBuddy 系统摘要文档",
+      "aliases": [
+        "image (8).png"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "系统摘要文档"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "image (8).png"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-summary.png",
+        "filename": "MAT-20261212-workbuddy-desktop-summary.png",
+        "bytes": 7345,
+        "sha256": "b3f06ecb57b2688fbcc6e9b6c25402e08caad21d5170d1d64cbb6090a594d2e1",
+        "width": 547,
+        "height": 299
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "系统摘要文档"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-usage",
+      "title": "WorkBuddy 模型限免费用记录",
+      "aliases": [
+        "image (8).png"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "模型限免费用记录"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "image (8).png"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-usage.png",
+        "filename": "MAT-20261212-workbuddy-desktop-usage.png",
+        "bytes": 6932,
+        "sha256": "b133a7d0f5c3cf937e311e99c56cc9ab24039482dd95d84e4dc1fa1e75be016e",
+        "width": 541,
+        "height": 201
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "模型限免费用记录"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
+    },
+    {
+      "id": "MAT-20261212-workbuddy-desktop-spec",
+      "title": "WorkBuddy Windows 处理器与内存",
+      "aliases": [
+        "123.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "电脑操控",
+        "系统摘要",
+        "Windows 处理器与内存"
+      ],
+      "kind": "image",
+      "status": "archived",
+      "archivedOn": "2026-12-12",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "123.mp4"
+      },
+      "media": {
+        "path": "images/MAT-20261212-workbuddy-desktop-spec.png",
+        "filename": "MAT-20261212-workbuddy-desktop-spec.png",
+        "bytes": 49474,
+        "sha256": "3992e70f593dfe4b1f27257c4457b0bb7b367d19a7aea6426c2a87e4f81cf08a",
+        "width": 1356,
+        "height": 144
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment5",
+          "purpose": "Windows 处理器与内存"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261212-workbuddy-tutorial-narration-04"
+        }
+      ],
+      "notes": "裁剪后的任务区域 本次操作使用系统只读接口 未启用鼠标操控"
     }
   ]
 }
