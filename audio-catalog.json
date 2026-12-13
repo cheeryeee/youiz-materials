@@ -336,7 +336,20 @@
         {
           "projectId": "workbuddy-opening-2026-12-12",
           "sceneId": "segment7",
-          "purpose": "六项功能与内容复盘口播"
+          "purpose": "WorkBuddy 完整教程六项功能原始口播",
+          "sourceTimeRangeSeconds": [
+            0,
+            103.466666667
+          ]
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment8",
+          "purpose": "WorkBuddy 完整教程内容复盘与下周选题原始口播",
+          "sourceTimeRangeSeconds": [
+            103.466666667,
+            182.9355
+          ]
         }
       ],
       "relations": [
@@ -345,7 +358,7 @@
           "materialId": "MAT-20261213-workbuddy-settings-wechat"
         }
       ],
-      "notes": "完整原声 未变速"
+      "notes": "完整原声 未变速。六项功能使用0至103.466666667秒；内容复盘使用103.466666667至182.9355秒，接续同一条原声。"
     },
     {
       "id": "MAT-20261213-workbuddy-closing-narration",
@@ -388,13 +401,14 @@
       "usedIn": [
         {
           "projectId": "workbuddy-opening-2026-12-12",
-          "sceneId": "closing",
+          "sceneId": "closing9",
           "repository": "cheeryeee/youiz",
-          "purpose": "WorkBuddy 完整教程结尾口播；讲解从手头任务开始、明确输入交付、检查结果与费用、决定是否固定流程；口播结束后接独立5秒固定片尾",
+          "purpose": "WorkBuddy tutorial complete 完整教程收尾（Closing9）；讲解从手头任务开始、明确输入交付、检查结果与费用、决定是否固定流程；原声结束后接独立5秒固定片尾",
           "sourceTimeRangeSeconds": [
             0,
             20.453875
-          ]
+          ],
+          "projectAsset": "src/Closing9.tsx"
         }
       ],
       "relations": [],
