@@ -285,6 +285,17 @@
           "projectId": "workbuddy-opening-2026-12-12",
           "sceneId": "segment3",
           "purpose": "WorkBuddy准备工作后半段（segment3）"
+        },
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment7",
+          "sourceTimeRangesSeconds": [
+            [
+              2.4,
+              5.7
+            ]
+          ],
+          "purpose": "主对话模型列表和倍率实录"
         }
       ],
       "relations": [
