@@ -5,6 +5,7 @@
 !/audio/README.md
 # Private provenance, migration receipts and temporary files.
 /.local/
+/derived/**/revision/
 *.local.json
 Thumbs.db
 .DS_Store

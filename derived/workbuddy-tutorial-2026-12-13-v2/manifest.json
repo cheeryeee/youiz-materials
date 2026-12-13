@@ -1,0 +1,194 @@
+{
+  "projectId": "workbuddy-tutorial-2026-12-13",
+  "revision": "v2",
+  "files": [
+    {
+      "path": "revision/access-entry.mp4",
+      "bytes": 1728938,
+      "sha256": "94d0920572b3405240986daee90c53cf90ab6845e09f3280dee2fee18a112cb5"
+    },
+    {
+      "path": "revision/assistant-follow.mp4",
+      "bytes": 2234173,
+      "sha256": "f307e3ae62f971561c65517ff4313661773593477f3908594a16a1586bdc7663"
+    },
+    {
+      "path": "revision/basis.png",
+      "bytes": 984703,
+      "sha256": "ad820ef39bf1a61e72d4404138a78b17a1763dea3e547bb8e105bdc3141ffecf"
+    },
+    {
+      "path": "revision/codebuddy-official.svg",
+      "bytes": 4186,
+      "sha256": "149baa45b9f9370c15f20d599afe381aa138e4fc13acf503f435c571ac93ecf5"
+    },
+    {
+      "path": "revision/connectors.mp4",
+      "bytes": 1711478,
+      "sha256": "a999851895b2ba054416d4152d874ea9a05c5ecb2fce5c342aca8544f6ac2114"
+    },
+    {
+      "path": "revision/doc-action.png",
+      "bytes": 28999,
+      "sha256": "061faec8c373f4eeb43c7e3d290e226cd6c80bfc57f4427c5435636b051f263d"
+    },
+    {
+      "path": "revision/doc-cli.png",
+      "bytes": 40109,
+      "sha256": "7bf826936f72339191e01062ae39caf14680f8503ac912313b3a473c815213fe"
+    },
+    {
+      "path": "revision/doc-demo.png",
+      "bytes": 66426,
+      "sha256": "a10964b6f88b0f223b815b3b5d942d989ad181b4fbb10cc85358d273b1585846"
+    },
+    {
+      "path": "revision/doc-example.png",
+      "bytes": 24891,
+      "sha256": "366d815245e8405ac1e5b503ceb78aebcd22a8e2121141fedfc84407fc7d632d"
+    },
+    {
+      "path": "revision/doc-focus.png",
+      "bytes": 46971,
+      "sha256": "13daa1a77f9dda6fce17a13cdeaab6b94de91ca313e4258f603a98b7fffeb67d"
+    },
+    {
+      "path": "revision/doc-idea.png",
+      "bytes": 31144,
+      "sha256": "276fda7d1796dfc401fc9155380bbd639d8632ba6918f6d331b65140e6542b5d"
+    },
+    {
+      "path": "revision/doc-inputs.png",
+      "bytes": 38390,
+      "sha256": "ce71410f7606be4a9c877041e6f7f35032b0cce877c43daa35a214c65c87017f"
+    },
+    {
+      "path": "revision/doc-loop.png",
+      "bytes": 46692,
+      "sha256": "98663e8c1e5fe25200b7b4f715466c7f230e7574546d847a2e4d6f33e404de16"
+    },
+    {
+      "path": "revision/doc-missing.png",
+      "bytes": 40385,
+      "sha256": "b90a33a40721cec5631956cb196dfaf22132989e1c11ff07a8b488a85996c3b5"
+    },
+    {
+      "path": "revision/doc-model.png",
+      "bytes": 23037,
+      "sha256": "66f57b2b6fe676e45a4bf50ec5cf8d090a4033f95cea28aa258d10c356b8aa5e"
+    },
+    {
+      "path": "revision/doc-person.png",
+      "bytes": 21833,
+      "sha256": "8aa785a37c3c2abb9fa477589298ce42e71393c2f1422057faae191fbd09852f"
+    },
+    {
+      "path": "revision/doc-point.png",
+      "bytes": 30636,
+      "sha256": "66728398526f9cab0d6050ab3db597f0030afc16566882be7c928f0920b4f086"
+    },
+    {
+      "path": "revision/doc-reading.png",
+      "bytes": 39505,
+      "sha256": "e5c12e1eea277ceed934af72379c03547ebf15aa14fdbeb916d0cbc4e5586918"
+    },
+    {
+      "path": "revision/doc-schedule.png",
+      "bytes": 36553,
+      "sha256": "d632ae9e5250a2080e1b263eabfef03ec56e494d2b94a0c697b188e9b726173e"
+    },
+    {
+      "path": "revision/links.mp4",
+      "bytes": 3016085,
+      "sha256": "bf7fbfa252127b8c0fa22dec4ca3fca54ee0c063a4553994f3cea447651a2d84"
+    },
+    {
+      "path": "revision/material.png",
+      "bytes": 114327,
+      "sha256": "a4d60dd6efa2a0207abd3e11b642f883fb5dcd60400de673070fc7c0ab78a8da"
+    },
+    {
+      "path": "revision/memory-edit.mp4",
+      "bytes": 931094,
+      "sha256": "2e3e6878855630d1b9943833b56b5c88b9e38fd2eee723c72ba59688608e1311"
+    },
+    {
+      "path": "revision/result.mp4",
+      "bytes": 4050770,
+      "sha256": "a805e141033f94a095d8b855fb257ca4544757c6360872e3511c6d0747b2e64f"
+    },
+    {
+      "path": "revision/setup.mp4",
+      "bytes": 954894,
+      "sha256": "a8317832622ff144da45780f6b73927374f7f5f5403aceaa37d4a05900be1814"
+    },
+    {
+      "path": "revision/source-action.mp4",
+      "bytes": 547009,
+      "sha256": "6e85746732ebf16deb619f753882567d1d6ba90a76909fcd83caede76be10b95"
+    },
+    {
+      "path": "revision/source-example.mp4",
+      "bytes": 710179,
+      "sha256": "6faff0be5418a9a60493b7d1fd00d9b239a24d8d4f7f1bcdc8697fca4c614fc6"
+    },
+    {
+      "path": "revision/source-name.mp4",
+      "bytes": 621676,
+      "sha256": "6079c30623ac7f6fc92f92ac1146a0feb30fb4edada1d6e66b582eab065e83b6"
+    },
+    {
+      "path": "revision/task-result.mp4",
+      "bytes": 5892226,
+      "sha256": "34f8cd66ed8bf948006a4b37112c999777d89028cfcdcb5f5b5cb40ea9285601"
+    },
+    {
+      "path": "revision/task.mp4",
+      "bytes": 1549112,
+      "sha256": "535014be75de494d5a8b88179075fc103ed6a39d5f92d2e97d5c967190695f3a"
+    },
+    {
+      "path": "revision/verify.png",
+      "bytes": 44358,
+      "sha256": "b05300f439567f2cd8f5f5cd661ef28c27238124d80561d31f3c2bd3a68823ba"
+    },
+    {
+      "path": "revision/workbuddy-official.svg",
+      "bytes": 4142,
+      "sha256": "10ccbc099e7bc3d5ff12c315c4edd7b21386aa7166c1ec19997b3d55010d5c7d"
+    }
+  ],
+  "logos": [
+    {
+      "path": "revision/workbuddy-official.svg",
+      "url": "https://assets.workbuddy.cn/web/workbuddy/5be26cfd913638ae96eb8a40f563b6db02c68f77/assets/logo.svg",
+      "page": "https://www.workbuddy.cn/"
+    },
+    {
+      "path": "revision/codebuddy-official.svg",
+      "url": "https://download.codebuddy.cn/web/website/c3e784ac2eb7d9ce0dfade72df9b02c0905f8a71/assets/logo.svg",
+      "page": "https://www.codebuddy.cn/"
+    }
+  ],
+  "recordings": [
+    "MAT-20261212-workbuddy-browser-research-demo",
+    "MAT-20261213-workbuddy-settings-source"
+  ],
+  "sourceMovie": "12月11日_AI模型选择_1080p_最终版.mp4",
+  "sourceMovieRangesSeconds": [
+    [
+      4.82,
+      6.92
+    ],
+    [
+      39.42,
+      43.52
+    ],
+    [
+      223.34,
+      226.64
+    ]
+  ],
+  "documents": "Original transcript and summary excerpts; generated CSV and conditional workflow text are explicitly illustrative",
+  "musicMaterialId": "MAT-20261213-workbuddy-bgm-aint-gonna-stop-me"
+}

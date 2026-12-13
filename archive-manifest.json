@@ -342,8 +342,8 @@
       "materialId": "DERIVED-workbuddy-tutorial-v2",
       "kind": "derived-working-assets",
       "path": ".local/workbuddy-revision-v2-assets.zip",
-      "bytes": 25637004,
-      "sha256": "83d166c2c5ad2f208ec4a22f1fe3d2d43f212591f0bd1bbf77ee7f2fd133db1d",
+      "bytes": 25485799,
+      "sha256": "98013573567d0957e0ec87ebc00189408ef5c50f89439f813e5cc1ae04ac6111",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-13/workbuddy-revision-v2-assets.zip"
     }
