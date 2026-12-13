@@ -9,13 +9,13 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 24,
-  "releaseAssetCount": 14,
-  "releaseAssetBytes": 666954918,
+  "materialCount": 28,
+  "releaseAssetCount": 18,
+  "releaseAssetBytes": 672861839,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 9
+      "materialCount": 12
     },
     {
       "path": "image-catalog.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 5
+      "materialCount": 6
     }
   ],
   "files": [
@@ -274,6 +274,42 @@
       "bytes": 41441,
       "sha256": "a43274b7f288c6f1ed522c5359c789112895fbc2dca7658e55a2c88da10b08e7",
       "storage": "git"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-tutorial-narration-06",
+      "kind": "audio",
+      "path": "audio/MAT-20261213-workbuddy-tutorial-narration-06.mp3",
+      "bytes": 2927018,
+      "sha256": "b253ca3fd35d6cb4c1a1f1dba0726642e68e096137e7907954dfdedf29c0fd4d",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-tutorial-narration-06.mp3"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-settings-wechat",
+      "kind": "video",
+      "path": "videos/MAT-20261213-workbuddy-settings-wechat.mp4",
+      "bytes": 1496938,
+      "sha256": "b3e7e41f1733fd9eb0f66ea5be6dbb88abe23f1305b18eddc69ec7fc6a448f65",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-wechat.mp4"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-settings-memory",
+      "kind": "video",
+      "path": "videos/MAT-20261213-workbuddy-settings-memory.mp4",
+      "bytes": 459955,
+      "sha256": "694dd8b72d18f1cd193c3613d0a972c3c3178aeae25fcd7eec696569685124d7",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-memory.mp4"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-settings-models",
+      "kind": "video",
+      "path": "videos/MAT-20261213-workbuddy-settings-models.mp4",
+      "bytes": 1023010,
+      "sha256": "9f4207f9d498928128a6bcfcbd870e65350476c972a23ce5bb53c75bcfa7cead",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-models.mp4"
     }
   ],
   "updatedOn": "2026-12-12",
@@ -287,8 +323,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 11,
-      "assetCount": 11
+      "materialCount": 15,
+      "assetCount": 15
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-video-materials",
   "description": "个人创作视频案例素材。完整视频存放于 GitHub Releases，与卡片组件目录分开。",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "materials": [
     {
       "id": "MAT-20261204-vibe-code-awards",
@@ -494,6 +494,153 @@
         }
       ],
       "notes": "任务录屏裁剪或CSV原文摘录，人名以原片为准"
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-wechat",
+      "title": "WorkBuddy 微信助理入口",
+      "aliases": [
+        "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "六项功能",
+        "设置",
+        "微信助理入口"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-13",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      },
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-wechat.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-wechat.mp4",
+        "bytes": 1496938,
+        "sha256": "b3e7e41f1733fd9eb0f66ea5be6dbb88abe23f1305b18eddc69ec7fc6a448f65",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 3.8,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-wechat.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment7",
+          "purpose": "微信助理入口"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        }
+      ],
+      "notes": "原始设置录屏片段"
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-memory",
+      "title": "WorkBuddy 记忆设置",
+      "aliases": [
+        "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "六项功能",
+        "设置",
+        "记忆设置"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-13",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      },
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-memory.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-memory.mp4",
+        "bytes": 459955,
+        "sha256": "694dd8b72d18f1cd193c3613d0a972c3c3178aeae25fcd7eec696569685124d7",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 4.666667,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-memory.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment7",
+          "purpose": "记忆设置"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        }
+      ],
+      "notes": "原始设置录屏片段"
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-models",
+      "title": "WorkBuddy 模型列表",
+      "aliases": [
+        "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "六项功能",
+        "设置",
+        "模型列表"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "archivedOn": "2026-12-13",
+      "source": {
+        "kind": "cropped-source",
+        "originalFilename": "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4"
+      },
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-models.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-models.mp4",
+        "bytes": 1023010,
+        "sha256": "9f4207f9d498928128a6bcfcbd870e65350476c972a23ce5bb53c75bcfa7cead",
+        "width": 1388,
+        "height": 864,
+        "durationSeconds": 5.1,
+        "container": "mp4",
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-models.mp4",
+        "videoCodec": "h264",
+        "fps": 30,
+        "audioCodec": null
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment7",
+          "purpose": "模型列表"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        }
+      ],
+      "notes": "原始设置录屏片段"
     }
   ]
 }

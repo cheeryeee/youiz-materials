@@ -28,6 +28,10 @@
 | `MAT-20261212-workbuddy-audio-usage` | WorkBuddy 录音任务消耗记录 | 图片 | [image-catalog.json](image-catalog.json) |
 | `MAT-20261212-workbuddy-audio-commitment` | WorkBuddy 待办第3条 承诺 | 图片 | [image-catalog.json](image-catalog.json) |
 | `MAT-20261212-workbuddy-audio-fields` | WorkBuddy 待办第2条 未提及 | 图片 | [image-catalog.json](image-catalog.json) |
+| `MAT-20261213-workbuddy-tutorial-narration-06` | WorkBuddy 六项功能与内容复盘口播 | 音频 | [audio-catalog.json](audio-catalog.json) |
+| `MAT-20261213-workbuddy-settings-wechat` | WorkBuddy 微信助理入口 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261213-workbuddy-settings-memory` | WorkBuddy 记忆设置 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261213-workbuddy-settings-models` | WorkBuddy 模型列表 | 视频 | [catalog.json](catalog.json) |
 
 每条素材保留 ID、别名、标签、SHA256、来源、版本关系与使用场景。QQ2005 最终图在六轮成品展示和 GPT 对照两处复用；“六轮”依据用户说明，不把同图标成另一份独立生成结果。
 
