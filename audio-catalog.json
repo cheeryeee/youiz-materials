@@ -426,7 +426,9 @@
         "背景音乐",
         "WorkBuddy",
         "用户提供",
-        "低音量"
+        "低音量",
+        "备选配乐",
+        "纯音乐"
       ],
       "kind": "audio",
       "status": "archived",
@@ -458,7 +460,13 @@
           "sourceSpeed": 1
         }
       ],
-      "notes": "用户提供的制作素材 不改变原文件 按 SHA256 调取"
+      "notes": "用户提供的制作素材 不改变原文件 按 SHA256 调取 作为后续视频的备选背景音乐 按具体视频选用",
+      "selection": {
+        "role": "background-music",
+        "availability": "candidate",
+        "default": false,
+        "mixingPreference": "低音量 人声优先 不盖过口播"
+      }
     }
   ]
 }
