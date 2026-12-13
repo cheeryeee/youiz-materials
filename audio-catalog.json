@@ -346,6 +346,59 @@
         }
       ],
       "notes": "完整原声 未变速"
+    },
+    {
+      "id": "MAT-20261213-workbuddy-closing-narration",
+      "title": "WorkBuddy 完整教程收尾原始口播",
+      "aliases": [
+        "7音频.MP3",
+        "WorkBuddy收尾口播",
+        "WorkBuddy完整教程结尾"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "原始口播",
+        "收尾",
+        "完整教程"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "createdOn": "2026-12-13",
+      "archivedOn": "2026-12-13",
+      "source": {
+        "kind": "user-provided-local-audio",
+        "originalFilename": "7音频.MP3",
+        "description": "用户在当前制作对话上传的收尾原声。按 SHA256 识别；与旧同名文件和开头音频区分，未重编码。"
+      },
+      "media": {
+        "path": "audio/MAT-20261213-workbuddy-closing-narration.mp3",
+        "filename": "MAT-20261213-workbuddy-closing-narration.mp3",
+        "bytes": 327312,
+        "sha256": "705695bef7813b6da222bec00762d13b96a7598e0359a66a1a4b8df2b97cc87d",
+        "durationSeconds": 20.453875,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 128000,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-closing-narration.mp3"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "closing",
+          "repository": "cheeryeee/youiz",
+          "purpose": "WorkBuddy 完整教程结尾口播；讲解从手头任务开始、明确输入交付、检查结果与费用、决定是否固定流程；口播结束后接独立5秒固定片尾",
+          "sourceTimeRangeSeconds": [
+            0,
+            20.453875
+          ]
+        }
+      ],
+      "relations": [],
+      "notes": "完整原声保留，未变速、未重新配音。该素材本身不包含5秒固定片尾；与开头音频虽然时长及字节数相同，但 SHA256 和语音内容不同。领取相关文章的入口以原声为准，不据此编造群号或二维码。"
     }
   ]
 }

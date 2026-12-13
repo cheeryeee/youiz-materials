@@ -9,9 +9,9 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 29,
-  "releaseAssetCount": 19,
-  "releaseAssetBytes": 889580310,
+  "materialCount": 30,
+  "releaseAssetCount": 20,
+  "releaseAssetBytes": 889907622,
   "catalogs": [
     {
       "path": "catalog.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 6
+      "materialCount": 7
     }
   ],
   "files": [
@@ -319,6 +319,15 @@
       "sha256": "7de631b13dfe562f9207225c13c1cbfbd9b5e3cc66166441c363cf097b9a2f0d",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-source.mp4"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-closing-narration",
+      "kind": "audio",
+      "path": "audio/MAT-20261213-workbuddy-closing-narration.mp3",
+      "bytes": 327312,
+      "sha256": "705695bef7813b6da222bec00762d13b96a7598e0359a66a1a4b8df2b97cc87d",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-closing-narration.mp3"
     }
   ],
   "updatedOn": "2026-12-13",
@@ -332,8 +341,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 16,
-      "assetCount": 16
+      "materialCount": 17,
+      "assetCount": 17
     }
   ]
 }
