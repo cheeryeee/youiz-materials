@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "collection": "youiz-finished-videos",
+  "updatedAt": "2026-12-13",
+  "videos": [
+    {
+      "id": "FINAL-20261213-workbuddy-tutorial-v2",
+      "title": "WorkBuddy 完整教程 · 修订版",
+      "kind": "finished-video",
+      "status": "published",
+      "publishedOn": "2026-12-13",
+      "version": 2,
+      "tags": [
+        "WorkBuddy",
+        "AI入门",
+        "完整教程",
+        "1080p"
+      ],
+      "poster": {
+        "path": "posters/FINAL-20261213-workbuddy-tutorial-v2.jpg"
+      },
+      "previewUrl": "https://cheeryeee.github.io/youiz/final/2026-12-13/?v=2",
+      "sourceUrl": "https://github.com/cheeryeee/youiz/tree/main/projects/workbuddy-tutorial-2026-12-13",
+      "media": {
+        "filename": "WorkBuddy-.-1080p-.mp4",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-13/WorkBuddy-.-1080p-.mp4",
+        "releaseTag": "materials-2026-12-13",
+        "bytes": 148187197,
+        "sha256": "f96544de17e6e8ab58429eb380bd6d345c186a3172e7763480391de84196815a",
+        "durationSeconds": 467.6666666666667,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "videoCodec": "h264",
+        "audioCodec": "aac"
+      },
+      "description": "从基础设置、浏览器资料收集、录音整理到样例内容复盘。电脑操控部分按片中实际演示与说明理解。"
+    }
+  ]
+}

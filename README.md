@@ -85,3 +85,14 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 12 月 13 日补充归档完整设置原录屏 `MAT-20261213-workbuddy-settings-source`，原文件名为 `Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4`，约 90.28 秒、3468×2160、60fps、无音轨。原片字节完整保留，用于第七段（segment7）；索引中的 `sourceRanges` 标记 Buddy One、跨产品检索、微信助理、记忆与辅助任务模型的安全调取区间，`relations` 连接既有三个裁剪片。以后需要重新选镜头时优先调取完整原片。
 
 12 月 13 日归档完整教程收尾原声 `MAT-20261213-workbuddy-closing-narration`，来自本次上传的 `7音频.MP3`，20.453875 秒。按 SHA256 区分同名文件与开头音频；原声不变速，口播结束后才接独立 5 秒固定片尾。
+
+## 成片归档与个人站展示
+
+按用户 2026-12-13 的要求，以后每次完成的成片也归档到本素材仓库。
+
+- 完整 MP4 上传本仓库的 GitHub Release，不把大视频放进 Git 历史。
+- 在 [finished-videos.json](finished-videos.json) 登记稳定 ID、名称、版本、日期、封面、下载地址、在线预览、源工程、大小、SHA256 与媒体参数。
+- 封面放 posters/；修订版保留版本关系，不覆盖已发布旧版。
+- 核对 Release 上传文件的字节数与 SHA256 后，才标记 published。
+- 个人站后续从该清单读取成片；组件仍以 youiz/library/catalog.json 和 library/videos/manifest.json 为来源。
+- 本次 WorkBuddy 修订版已补归档。个人站改接最新组件目录和成片清单尚待实施。
