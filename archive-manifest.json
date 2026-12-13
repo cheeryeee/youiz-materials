@@ -9,13 +9,13 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 28,
-  "releaseAssetCount": 18,
-  "releaseAssetBytes": 672861839,
+  "materialCount": 29,
+  "releaseAssetCount": 19,
+  "releaseAssetBytes": 889580310,
   "catalogs": [
     {
       "path": "catalog.json",
-      "materialCount": 12
+      "materialCount": 13
     },
     {
       "path": "image-catalog.json",
@@ -310,9 +310,18 @@
       "sha256": "9f4207f9d498928128a6bcfcbd870e65350476c972a23ce5bb53c75bcfa7cead",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-models.mp4"
+    },
+    {
+      "materialId": "MAT-20261213-workbuddy-settings-source",
+      "kind": "video",
+      "path": "videos/MAT-20261213-workbuddy-settings-source.mp4",
+      "bytes": 216718471,
+      "sha256": "7de631b13dfe562f9207225c13c1cbfbd9b5e3cc66166441c363cf097b9a2f0d",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-source.mp4"
     }
   ],
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-13",
   "releases": [
     {
       "tag": "materials-2026-12-11",
@@ -323,8 +332,8 @@
     {
       "tag": "materials-2026-12-12",
       "url": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-12",
-      "materialCount": 15,
-      "assetCount": 15
+      "materialCount": 16,
+      "assetCount": 16
     }
   ]
 }

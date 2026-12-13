@@ -540,6 +540,10 @@
         {
           "type": "paired-with",
           "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        },
+        {
+          "type": "derived-from",
+          "materialId": "MAT-20261213-workbuddy-settings-source"
         }
       ],
       "notes": "原始设置录屏片段"
@@ -589,6 +593,10 @@
         {
           "type": "paired-with",
           "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        },
+        {
+          "type": "derived-from",
+          "materialId": "MAT-20261213-workbuddy-settings-source"
         }
       ],
       "notes": "原始设置录屏片段"
@@ -638,9 +646,118 @@
         {
           "type": "paired-with",
           "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        },
+        {
+          "type": "derived-from",
+          "materialId": "MAT-20261213-workbuddy-settings-source"
         }
       ],
       "notes": "原始设置录屏片段"
+    },
+    {
+      "id": "MAT-20261213-workbuddy-settings-source",
+      "title": "WorkBuddy 六项功能设置 完整原始录屏",
+      "aliases": [
+        "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4",
+        "WorkBuddy 六项功能完整设置录屏",
+        "WorkBuddy 12月13日11点20分录屏"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "入门教程",
+        "六项功能",
+        "设置",
+        "原始录屏",
+        "完整原片",
+        "Buddy One",
+        "跨产品检索",
+        "微信助理",
+        "记忆",
+        "辅助任务模型",
+        "60fps"
+      ],
+      "kind": "video",
+      "status": "archived",
+      "createdOn": "2026-12-13",
+      "archivedOn": "2026-12-13",
+      "source": {
+        "kind": "user-provided-local-video",
+        "originalFilename": "Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4",
+        "description": "用户提供的完整90秒设置录屏；按素材ID另存，原始字节完整保留，未裁剪、未重编码。"
+      },
+      "media": {
+        "path": "videos/MAT-20261213-workbuddy-settings-source.mp4",
+        "filename": "MAT-20261213-workbuddy-settings-source.mp4",
+        "bytes": 216718471,
+        "sha256": "7de631b13dfe562f9207225c13c1cbfbd9b5e3cc66166441c363cf097b9a2f0d",
+        "durationSeconds": 90.283333,
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "width": 3468,
+        "height": 2160,
+        "fps": 60,
+        "videoCodec": "h264",
+        "audioCodec": null,
+        "releaseTag": "materials-2026-12-12",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-12/MAT-20261213-workbuddy-settings-source.mp4"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-opening-2026-12-12",
+          "sceneId": "segment7",
+          "purpose": "六项功能说明中的真实设置操作画面，与仓库卡片组件穿插使用"
+        }
+      ],
+      "relations": [
+        {
+          "type": "paired-with",
+          "materialId": "MAT-20261213-workbuddy-tutorial-narration-06"
+        },
+        {
+          "type": "source-of",
+          "materialId": "MAT-20261213-workbuddy-settings-wechat"
+        },
+        {
+          "type": "source-of",
+          "materialId": "MAT-20261213-workbuddy-settings-memory"
+        },
+        {
+          "type": "source-of",
+          "materialId": "MAT-20261213-workbuddy-settings-models"
+        }
+      ],
+      "sourceRanges": [
+        {
+          "name": "记忆设置",
+          "startSeconds": 15.5,
+          "endSeconds": 19.7,
+          "description": "云端记忆、本地记忆与进化、管理云端记忆入口"
+        },
+        {
+          "name": "Agent全应用检索入口",
+          "startSeconds": 21.0,
+          "endSeconds": 27.8,
+          "description": "智能体设置中的跨产品检索入口"
+        },
+        {
+          "name": "Buddy One账号关联",
+          "startSeconds": 34.5,
+          "endSeconds": 39.7,
+          "description": "联合账号弹窗、产品来源和授权确认"
+        },
+        {
+          "name": "模型设置",
+          "startSeconds": 54.0,
+          "endSeconds": 57.5,
+          "description": "自定义模型与辅助任务模型设置"
+        },
+        {
+          "name": "微信助理入口",
+          "startSeconds": 58.0,
+          "endSeconds": 65.0,
+          "description": "助理页的微信助理与其他远程通道"
+        }
+      ],
+      "notes": "完整原片无音轨。sourceRanges为抽帧核对后的安全调取范围。模型页显示辅助任务模型设置，不是完整模型倍率清单；本片没有独立连接器设置、定时任务配置与运行记录或消耗明细。已归档的三个短片保留各自版本与SHA256，通过relations关联本原片。"
     }
   ]
 }

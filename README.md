@@ -32,6 +32,7 @@
 | `MAT-20261213-workbuddy-settings-wechat` | WorkBuddy 微信助理入口 | 视频 | [catalog.json](catalog.json) |
 | `MAT-20261213-workbuddy-settings-memory` | WorkBuddy 记忆设置 | 视频 | [catalog.json](catalog.json) |
 | `MAT-20261213-workbuddy-settings-models` | WorkBuddy 模型列表 | 视频 | [catalog.json](catalog.json) |
+| `MAT-20261213-workbuddy-settings-source` | WorkBuddy 六项功能设置完整原始录屏 · 90.28 秒 | 视频 | [catalog.json](catalog.json) |
 
 每条素材保留 ID、别名、标签、SHA256、来源、版本关系与使用场景。QQ2005 最终图在六轮成品展示和 GPT 对照两处复用；“六轮”依据用户说明，不把同图标成另一份独立生成结果。
 
@@ -79,3 +80,5 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 12 月 12 日后续批次用于 WorkBuddy 准备工作后半段（segment3）：浏览器设置与资料收集、模型选择两段原始录屏。配套 `2音频.MP3` 已核对 SHA256，复用 `MAT-20261212-workbuddy-tutorial-narration-02`，不重复上传。本批仅归档原始素材，不含成片预览。
 
 12 月 12 日浏览器操控段落（segment4）新增 `3音频.MP3`，完整原声约 59.12 秒，ID 为 `MAT-20261212-workbuddy-tutorial-narration-03`。配套画面复用 `MAT-20261212-workbuddy-browser-research-demo`，不重复上传旧录屏。索引已登记双向配对和使用段落；本批仅归档原始素材。
+
+12 月 13 日补充归档完整设置原录屏 `MAT-20261213-workbuddy-settings-source`，原文件名为 `Generic PnP Monitor (Area) 2026-12-13 11.20 AM.mp4`，约 90.28 秒、3468×2160、60fps、无音轨。原片字节完整保留，用于第七段（segment7）；索引中的 `sourceRanges` 标记 Buddy One、跨产品检索、微信助理、记忆与辅助任务模型的安全调取区间，`relations` 连接既有三个裁剪片。以后需要重新选镜头时优先调取完整原片。
