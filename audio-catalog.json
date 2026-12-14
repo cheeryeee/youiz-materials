@@ -504,8 +504,9 @@
       "usedIn": [
         {
           "projectId": "workbuddy-tutorial-2026-12-14",
-          "revision": "in-progress",
-          "purpose": "分段重剪 开头使用已确认白色协作便签卡 随后以真实录屏为主"
+          "revision": "screenfocus-v3",
+          "finishedVideoId": "FINAL-20261214-workbuddy-tutorial-screenfocus",
+          "purpose": "全片新版口播 自然语速 删除三处重复起句"
         }
       ],
       "notes": "新版音频以本文件为准 不再沿用旧MP4提取的气口剪辑版本"

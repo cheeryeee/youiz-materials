@@ -96,3 +96,10 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 - 核对 Release 上传文件的字节数与 SHA256 后，才标记 published。
 - 个人站后续从该清单读取成片；组件仍以 youiz/library/catalog.json 和 library/videos/manifest.json 为来源。
 - 本次 WorkBuddy 修订版已补归档。个人站改接最新组件目录和成片清单尚待实施。
+
+
+## 2026-12-14 WorkBuddy 录屏聚焦版
+
+[在线预览](https://cheeryeee.github.io/youiz/final/2026-12-14/) · [1080p成片](https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-tutorial-screenfocus-1080p.mp4) · [使用素材包](https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-retake-20261214-used-assets.zip) · [制作源工程](https://github.com/cheeryeee/youiz/tree/main/projects/workbuddy-tutorial-2026-12-14)
+
+成片 ID `FINAL-20261214-workbuddy-tutorial-screenfocus`。原始口播 ID `MAT-20261214-workbuddy-tutorial-narration`。用到的文档、派生画面、已确认开头与片尾均在素材包中；原始录屏按 productions/workbuddy-tutorial-2026-12-14.json 中的稳定 ID 调取。
