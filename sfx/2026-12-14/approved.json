@@ -1,0 +1,1078 @@
+{
+  "date": "2026-12-14",
+  "review": {
+    "reviewId": "youiz-sfx-review-20261214",
+    "savedAt": "2026-12-14T11:21:01.954Z",
+    "approvedIds": [
+      "W01",
+      "W03",
+      "W04",
+      "R01",
+      "R02",
+      "R03",
+      "P01",
+      "P02",
+      "P03",
+      "C01",
+      "I01",
+      "I02",
+      "D01",
+      "D02",
+      "T01"
+    ],
+    "items": [
+      {
+        "id": "W01",
+        "title": "whoosh low by MeanRaccoon",
+        "sourceId": 830856,
+        "sourceUrl": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+        "sha256": "2fbcd98f985805dee17af191595b28916900cc1f7f4266eb46e4c4567af8f12f",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:19.877Z"
+      },
+      {
+        "id": "W02",
+        "title": "Analog Bass, Sweeps, and FX-001 by CVLTIV8R",
+        "sourceId": 810485,
+        "sourceUrl": "https://freesound.org/people/CVLTIV8R/sounds/810485/",
+        "sha256": "17ba3dcc623d9ed3912c9be88d95d52acd7a977b0e3c1c21f9392b422d610dae",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:29.259Z"
+      },
+      {
+        "id": "W03",
+        "title": "fast simple chop 5.aif by dave.des",
+        "sourceId": 127197,
+        "sourceUrl": "https://freesound.org/people/dave.des/sounds/127197/",
+        "sha256": "e4da07a66b03e11fbb03b563f14a436ffa46bd56c7d0acf689b9b787b9e7466c",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:31.752Z"
+      },
+      {
+        "id": "W04",
+        "title": "quick woosh by florianreichelt",
+        "sourceId": 683101,
+        "sourceUrl": "https://freesound.org/people/florianreichelt/sounds/683101/",
+        "sha256": "3319e044194b8185671ff8d3a2c9660d101fbae67ea31c2f6460e9cf6c1eac9d",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:33.434Z"
+      },
+      {
+        "id": "R01",
+        "title": "Riser sound effect short.wav by syntheffects",
+        "sourceId": 685256,
+        "sourceUrl": "https://freesound.org/people/syntheffects/sounds/685256/",
+        "sha256": "1a48f213348b8b362844c6ba1f87cf30dc69873e16c8cfb58d9211dc2348f726",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:34.531Z"
+      },
+      {
+        "id": "R02",
+        "title": "Short Glitch Riser SFX by Diim_1",
+        "sourceId": 867126,
+        "sourceUrl": "https://freesound.org/people/Diim_1/sounds/867126/",
+        "sha256": "31b5fe61e250ba92969534571cd49b9adf03aeba84e414848c72490ca6685ae3",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:39.484Z"
+      },
+      {
+        "id": "R03",
+        "title": "Echo Chromatic Riser.wav by DylanTheFish",
+        "sourceId": 464250,
+        "sourceUrl": "https://freesound.org/people/DylanTheFish/sounds/464250/",
+        "sha256": "eddbd97fa6b6b247eea8c7eac26f5f0ce74bb24a0b67e2bcf56535948595dce0",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:45.671Z"
+      },
+      {
+        "id": "P01",
+        "title": "Plop! by Breviceps",
+        "sourceId": 447910,
+        "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447910/",
+        "sha256": "111dffa2efb3e0fbac32f7228f8815de33d46e319c5d36c79c16d5bf513fa067",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:47.313Z"
+      },
+      {
+        "id": "P02",
+        "title": "ppop.wav by Narjara",
+        "sourceId": 527522,
+        "sourceUrl": "https://freesound.org/people/Narjara/sounds/527522/",
+        "sha256": "137d5dc1bbcf5d7b6d9817db30b02eeba656854f0cdd1d5c920f3723c5831350",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:48.581Z"
+      },
+      {
+        "id": "P03",
+        "title": "Pop in sfx by Sadiquecat",
+        "sourceId": 824189,
+        "sourceUrl": "https://freesound.org/people/Sadiquecat/sounds/824189/",
+        "sha256": "1a46d4cbaeda1855ba8a6f5e39cce167e4e2d7d4567823ce37e3f6d4e623ed6f",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:50.075Z"
+      },
+      {
+        "id": "C01",
+        "title": "Mouse_Click_1 by Mediasaur",
+        "sourceId": 788933,
+        "sourceUrl": "https://freesound.org/people/Mediasaur/sounds/788933/",
+        "sha256": "3631b90b807180465afbc326285216491af4ed295c4e91588dccec7958bb4e56",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:51.475Z"
+      },
+      {
+        "id": "C02",
+        "title": "UI Button Click by benzix2",
+        "sourceId": 467951,
+        "sourceUrl": "https://freesound.org/people/benzix2/sounds/467951/",
+        "sha256": "0eed6c7af2f5b373ee8869379e6f44937f6378e45ef03d10aeea9a3c67f8a9d6",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:53.209Z"
+      },
+      {
+        "id": "I01",
+        "title": "Oil Drum Soft Impact.wav by DeVern",
+        "sourceId": 524817,
+        "sourceUrl": "https://freesound.org/people/DeVern/sounds/524817/",
+        "sha256": "01b325170206f4d1375f2e54f4154ff04cce4fe6f1c74042dd640abbf985b25b",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:54.453Z"
+      },
+      {
+        "id": "I02",
+        "title": "Ceramic clack / glass hit by SamsterBirdies",
+        "sourceId": 745291,
+        "sourceUrl": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+        "sha256": "326fb0f3b1cb9db48d3db9c6b6a0b5adbd93f6a0143c262b90f83f223b3a0b65",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:55.983Z"
+      },
+      {
+        "id": "D01",
+        "title": "Soft-Notifications - Bell - Ding-Dong.mp3 by LegitCheese",
+        "sourceId": 571513,
+        "sourceUrl": "https://freesound.org/people/LegitCheese/sounds/571513/",
+        "sha256": "de3aedd444fb21e4c46bb581f069a6e3fdd98afc475d2bf235939a0452e7fcc6",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:57.297Z"
+      },
+      {
+        "id": "D02",
+        "title": "Soft UI Button Click by Jummit",
+        "sourceId": 528561,
+        "sourceUrl": "https://freesound.org/people/Jummit/sounds/528561/",
+        "sha256": "6f7f5551bf02803ca25eccb134388281a1e00e2756faf412082f7dffc5abf22e",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:18:58.317Z"
+      },
+      {
+        "id": "T01",
+        "title": "Keyboard typing by Breviceps",
+        "sourceId": 447909,
+        "sourceUrl": "https://freesound.org/people/Breviceps/sounds/447909/",
+        "sha256": "9777520f7b6a68f2b33104ee908437a78c434fb643a3038fab3fbdf235a848c5",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:19:02.809Z"
+      },
+      {
+        "id": "T02",
+        "title": "Data Reveal Sound by Sky_Motion",
+        "sourceId": 511418,
+        "sourceUrl": "https://freesound.org/people/Sky_Motion/sounds/511418/",
+        "sha256": "ee5efda7f3c694ed633ed4f10ace0cd7da88010553ccaafab95a66629afe2b66",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:19:05.355Z"
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "SFX-20261214-w01-fs830856",
+      "title": "快速切镜 · whoosh low by MeanRaccoon",
+      "aliases": [
+        "W01",
+        "whoosh low by MeanRaccoon"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Whoosh",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "MeanRaccoon",
+        "sourceId": 830856,
+        "url": "https://freesound.org/people/MeanRaccoon/sounds/830856/",
+        "downloadUrl": "https://cdn.freesound.org/previews/830/830856_10956972-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/W01-830856.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "W01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "快速切镜",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-w01-fs830856.mp3",
+        "path": "audio/SFX-20261214-w01-fs830856.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-w01-fs830856.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 13621,
+        "sha256": "2fbcd98f985805dee17af191595b28916900cc1f7f4266eb46e4c4567af8f12f",
+        "durationSeconds": 0.47458,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-w03-fs127197",
+      "title": "短促动作 · fast simple chop 5.aif by dave.des",
+      "aliases": [
+        "W03",
+        "fast simple chop 5.aif by dave.des"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Whoosh",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "dave.des",
+        "sourceId": 127197,
+        "url": "https://freesound.org/people/dave.des/sounds/127197/",
+        "downloadUrl": "https://cdn.freesound.org/previews/127/127197_162543-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/W03-127197.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "W03",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "短促动作",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-w03-fs127197.mp3",
+        "path": "audio/SFX-20261214-w03-fs127197.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-w03-fs127197.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 12679,
+        "sha256": "e4da07a66b03e11fbb03b563f14a436ffa46bd56c7d0acf689b9b787b9e7466c",
+        "durationSeconds": 0.5,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-w04-fs683101",
+      "title": "转场或画面推近 · quick woosh by florianreichelt",
+      "aliases": [
+        "W04",
+        "quick woosh by florianreichelt"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Whoosh",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "florianreichelt",
+        "sourceId": 683101,
+        "url": "https://freesound.org/people/florianreichelt/sounds/683101/",
+        "downloadUrl": "https://cdn.freesound.org/previews/683/683101_6253486-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/W04-683101.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "W04",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "转场或画面推近",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-w04-fs683101.mp3",
+        "path": "audio/SFX-20261214-w04-fs683101.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-w04-fs683101.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 45312,
+        "sha256": "3319e044194b8185671ff8d3a2c9660d101fbae67ea31c2f6460e9cf6c1eac9d",
+        "durationSeconds": 2.052979,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-r01-fs685256",
+      "title": "揭晓前蓄力 · Riser sound effect short.wav by syntheffects",
+      "aliases": [
+        "R01",
+        "Riser sound effect short.wav by syntheffects"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Riser",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "syntheffects",
+        "sourceId": 685256,
+        "url": "https://freesound.org/people/syntheffects/sounds/685256/",
+        "downloadUrl": "https://cdn.freesound.org/previews/685/685256_12265588-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/R01-685256.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "R01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "揭晓前蓄力",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-r01-fs685256.mp3",
+        "path": "audio/SFX-20261214-r01-fs685256.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-r01-fs685256.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 69603,
+        "sha256": "1a48f213348b8b362844c6ba1f87cf30dc69873e16c8cfb58d9211dc2348f726",
+        "durationSeconds": 3.046893,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-r02-fs867126",
+      "title": "两秒左右的预告 · Short Glitch Riser SFX by Diim_1",
+      "aliases": [
+        "R02",
+        "Short Glitch Riser SFX by Diim_1"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Riser",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Diim_1",
+        "sourceId": 867126,
+        "url": "https://freesound.org/people/Diim_1/sounds/867126/",
+        "downloadUrl": "https://cdn.freesound.org/previews/867/867126_18601704-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/R02-867126.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "R02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "两秒左右的预告",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-r02-fs867126.mp3",
+        "path": "audio/SFX-20261214-r02-fs867126.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-r02-fs867126.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 67152,
+        "sha256": "31b5fe61e250ba92969534571cd49b9adf03aeba84e414848c72490ca6685ae3",
+        "durationSeconds": 2.833104,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-r03-fs464250",
+      "title": "较长蓄力 对比备选 · Echo Chromatic Riser.wav by DylanTheFish",
+      "aliases": [
+        "R03",
+        "Echo Chromatic Riser.wav by DylanTheFish"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Riser",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "DylanTheFish",
+        "sourceId": 464250,
+        "url": "https://freesound.org/people/DylanTheFish/sounds/464250/",
+        "downloadUrl": "https://cdn.freesound.org/previews/464/464250_7482766-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/R03-464250.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "R03",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "较长蓄力 对比备选",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-r03-fs464250.mp3",
+        "path": "audio/SFX-20261214-r03-fs464250.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-r03-fs464250.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 204024,
+        "sha256": "eddbd97fa6b6b247eea8c7eac26f5f0ce74bb24a0b67e2bcf56535948595dce0",
+        "durationSeconds": 9.5,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-p01-fs447910",
+      "title": "文字或小图标弹出 · Plop! by Breviceps",
+      "aliases": [
+        "P01",
+        "Plop! by Breviceps"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Pop",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Breviceps",
+        "sourceId": 447910,
+        "url": "https://freesound.org/people/Breviceps/sounds/447910/",
+        "downloadUrl": "https://cdn.freesound.org/previews/447/447910_9159316-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/P01-447910.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "P01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "文字或小图标弹出",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-p01-fs447910.mp3",
+        "path": "audio/SFX-20261214-p01-fs447910.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-p01-fs447910.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 7411,
+        "sha256": "111dffa2efb3e0fbac32f7228f8815de33d46e319c5d36c79c16d5bf513fa067",
+        "durationSeconds": 0.24254,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-p02-fs527522",
+      "title": "卡片出现 · ppop.wav by Narjara",
+      "aliases": [
+        "P02",
+        "ppop.wav by Narjara"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Pop",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Narjara",
+        "sourceId": 527522,
+        "url": "https://freesound.org/people/Narjara/sounds/527522/",
+        "downloadUrl": "https://cdn.freesound.org/previews/527/527522_11664626-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/P02-527522.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "P02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "卡片出现",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-p02-fs527522.mp3",
+        "path": "audio/SFX-20261214-p02-fs527522.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-p02-fs527522.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 3653,
+        "sha256": "137d5dc1bbcf5d7b6d9817db30b02eeba656854f0cdd1d5c920f3723c5831350",
+        "durationSeconds": 0.082902,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 1
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-p03-fs824189",
+      "title": "强调词出现 · Pop in sfx by Sadiquecat",
+      "aliases": [
+        "P03",
+        "Pop in sfx by Sadiquecat"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Pop",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Sadiquecat",
+        "sourceId": 824189,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/824189/",
+        "downloadUrl": "https://cdn.freesound.org/previews/824/824189_5287430-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/P03-824189.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "P03",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "强调词出现",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-p03-fs824189.mp3",
+        "path": "audio/SFX-20261214-p03-fs824189.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-p03-fs824189.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 15216,
+        "sha256": "1a46d4cbaeda1855ba8a6f5e39cce167e4e2d7d4567823ce37e3f6d4e623ed6f",
+        "durationSeconds": 0.556229,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-c01-fs788933",
+      "title": "按钮点击 · Mouse_Click_1 by Mediasaur",
+      "aliases": [
+        "C01",
+        "Mouse_Click_1 by Mediasaur"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Click",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Mediasaur",
+        "sourceId": 788933,
+        "url": "https://freesound.org/people/Mediasaur/sounds/788933/",
+        "downloadUrl": "https://cdn.freesound.org/previews/788/788933_10164671-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/C01-788933.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "C01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "按钮点击",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-c01-fs788933.mp3",
+        "path": "audio/SFX-20261214-c01-fs788933.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-c01-fs788933.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 5636,
+        "sha256": "3631b90b807180465afbc326285216491af4ed295c4e91588dccec7958bb4e56",
+        "durationSeconds": 0.126259,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 1
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-i01-fs524817",
+      "title": "重点落下 · Oil Drum Soft Impact.wav by DeVern",
+      "aliases": [
+        "I01",
+        "Oil Drum Soft Impact.wav by DeVern"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Impact",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "DeVern",
+        "sourceId": 524817,
+        "url": "https://freesound.org/people/DeVern/sounds/524817/",
+        "downloadUrl": "https://cdn.freesound.org/previews/524/524817_2866779-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/I01-524817.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "I01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "重点落下",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-i01-fs524817.mp3",
+        "path": "audio/SFX-20261214-i01-fs524817.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-i01-fs524817.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 22753,
+        "sha256": "01b325170206f4d1375f2e54f4154ff04cce4fe6f1c74042dd640abbf985b25b",
+        "durationSeconds": 0.977392,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-i02-fs745291",
+      "title": "转折强调 · Ceramic clack / glass hit by SamsterBirdies",
+      "aliases": [
+        "I02",
+        "Ceramic clack / glass hit by SamsterBirdies"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Impact",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "SamsterBirdies",
+        "sourceId": 745291,
+        "url": "https://freesound.org/people/SamsterBirdies/sounds/745291/",
+        "downloadUrl": "https://cdn.freesound.org/previews/745/745291_5487341-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/I02-745291.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "I02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "转折强调",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-i02-fs745291.mp3",
+        "path": "audio/SFX-20261214-i02-fs745291.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-i02-fs745291.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 12003,
+        "sha256": "326fb0f3b1cb9db48d3db9c6b6a0b5adbd93f6a0143c262b90f83f223b3a0b65",
+        "durationSeconds": 0.391837,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-d01-fs571513",
+      "title": "完成或提示 · Soft-Notifications - Bell - Ding-Dong.mp3 by LegitCheese",
+      "aliases": [
+        "D01",
+        "Soft-Notifications - Bell - Ding-Dong.mp3 by LegitCheese"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Ding",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "LegitCheese",
+        "sourceId": 571513,
+        "url": "https://freesound.org/people/LegitCheese/sounds/571513/",
+        "downloadUrl": "https://cdn.freesound.org/previews/571/571513_2226836-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/D01-571513.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "D01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "完成或提示",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-d01-fs571513.mp3",
+        "path": "audio/SFX-20261214-d01-fs571513.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-d01-fs571513.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 15144,
+        "sha256": "de3aedd444fb21e4c46bb581f069a6e3fdd98afc475d2bf235939a0452e7fcc6",
+        "durationSeconds": 0.800958,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 24000,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-d02-fs528561",
+      "title": "逐项点亮 · Soft UI Button Click by Jummit",
+      "aliases": [
+        "D02",
+        "Soft UI Button Click by Jummit"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Tick",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Jummit",
+        "sourceId": 528561,
+        "url": "https://freesound.org/people/Jummit/sounds/528561/",
+        "downloadUrl": "https://cdn.freesound.org/previews/528/528561_10360410-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/D02-528561.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "D02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "逐项点亮",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-d02-fs528561.mp3",
+        "path": "audio/SFX-20261214-d02-fs528561.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-d02-fs528561.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 7513,
+        "sha256": "6f7f5551bf02803ca25eccb134388281a1e00e2756faf412082f7dffc5abf22e",
+        "durationSeconds": 0.238413,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 1
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    },
+    {
+      "id": "SFX-20261214-t01-fs447909",
+      "title": "录屏中打字 · Keyboard typing by Breviceps",
+      "aliases": [
+        "T01",
+        "Keyboard typing by Breviceps"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "Typing",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "freesound-official-hq-mp3-preview",
+        "author": "Breviceps",
+        "sourceId": 447909,
+        "url": "https://freesound.org/people/Breviceps/sounds/447909/",
+        "downloadUrl": "https://cdn.freesound.org/previews/447/447909_9159316-hq.mp3"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verifiedOn": "2026-12-14",
+        "evidence": "sfx/2026-12-14/evidence/T01-447909.html"
+      },
+      "review": {
+        "batch": "20261214-1",
+        "candidateId": "T01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:21:01.954Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "录屏中打字",
+        "mixing": "实际混音时低于人声 仅配合明确动作或转折 勿连续堆叠",
+        "default": false
+      },
+      "media": {
+        "filename": "SFX-20261214-t01-fs447909.mp3",
+        "path": "audio/SFX-20261214-t01-fs447909.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-t01-fs447909.mp3",
+        "releaseTag": "sfx-2026-12-14",
+        "bytes": 97129,
+        "sha256": "9777520f7b6a68f2b33104ee908437a78c434fb643a3038fab3fbdf235a848c5",
+        "durationSeconds": 3.803061,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2
+      },
+      "notes": "保留官方网站下载的HQ MP3原字节 不是无损WAV 试听版响度处理不写入原文件"
+    }
+  ]
+}
