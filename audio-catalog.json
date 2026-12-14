@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-audio-materials",
   "description": "视频制作使用的原始口播等音频素材。完整音频存放于 GitHub Releases。",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "materials": [
     {
       "id": "MAT-20261211-ai-model-choice-narration",
@@ -467,6 +467,48 @@
         "default": false,
         "mixingPreference": "低音量 人声优先 不盖过口播"
       }
+    },
+    {
+      "id": "MAT-20261214-workbuddy-tutorial-narration",
+      "title": "WorkBuddy 教程新版完整口播 12月14日",
+      "aliases": [
+        "12月14日.MP3",
+        "WorkBuddy新版口播"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "完整口播",
+        "新版配音",
+        "2026-12-14"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "user-provided-local-audio",
+        "originalFilename": "12月14日.MP3",
+        "description": "用户指定替换旧口播的完整音频 原文件不变速不改写"
+      },
+      "media": {
+        "filename": "MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "path": "audio/MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/MAT-20261214-workbuddy-tutorial-narration.mp3",
+        "releaseTag": "materials-2026-12-14",
+        "bytes": 6693666,
+        "sha256": "a2b556aa85c0363c0a617719c4ae8ffcd14cb539774992160b7aba54c75dc78a",
+        "durationSeconds": 418.351,
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "audioCodec": "mp3"
+      },
+      "usedIn": [
+        {
+          "projectId": "workbuddy-tutorial-2026-12-14",
+          "revision": "in-progress",
+          "purpose": "分段重剪 开头使用已确认白色协作便签卡 随后以真实录屏为主"
+        }
+      ],
+      "notes": "新版音频以本文件为准 不再沿用旧MP4提取的气口剪辑版本"
     }
   ]
 }
