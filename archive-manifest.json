@@ -9,7 +9,7 @@
   },
   "releaseTag": "materials-2026-12-11",
   "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/materials-2026-12-11",
-  "materialCount": 47,
+  "materialCount": 61,
   "releaseAssetCount": 20,
   "releaseAssetBytes": 889907622,
   "catalogs": [
@@ -23,7 +23,7 @@
     },
     {
       "path": "audio-catalog.json",
-      "materialCount": 24
+      "materialCount": 38
     }
   ],
   "files": [
@@ -499,6 +499,132 @@
       "sha256": "9777520f7b6a68f2b33104ee908437a78c434fb643a3038fab3fbdf235a848c5",
       "storage": "github-release-and-local",
       "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14/SFX-20261214-t01-fs447909.mp3"
+    },
+    {
+      "materialId": "SFX-20261214-w05-fs60013",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-w05-fs60013.ogg",
+      "bytes": 10571,
+      "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w05-fs60013.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-w06-fs393811",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-w06-fs393811.ogg",
+      "bytes": 5347,
+      "sha256": "c11a75cb96a451390240cdcc8c9eb28e32795f7d89c8393aad0a2fb89d5dce11",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w06-fs393811.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-w08-fs169867",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-w08-fs169867.ogg",
+      "bytes": 18716,
+      "sha256": "07ccb23fb559531c429aacf113b2e81000c6585a7daf0d61aea596c16cbd59e9",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w08-fs169867.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-w10-fs786514",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-w10-fs786514.ogg",
+      "bytes": 4518,
+      "sha256": "7652326c21bc767dae3491474e8548f9a989c9eba7b42dd4ddc8f3f1d749b91c",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w10-fs786514.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-w11-fs816262",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-w11-fs816262.ogg",
+      "bytes": 6884,
+      "sha256": "a3eb75614b94d8c07685ce05867724af5a0e7ccb9c58517c6791007ec12ad0f5",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w11-fs816262.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-k02-fs202230",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-k02-fs202230.ogg",
+      "bytes": 5494,
+      "sha256": "0151c6d3810009ccb83300833956c2e8d17c9a36909c845c6065e40b215d97f2",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k02-fs202230.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-k03-fs258269",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-k03-fs258269.ogg",
+      "bytes": 7982,
+      "sha256": "1833370e9af7c5ea1072d4addcf89d8a610b13ed814bc23d1429c9f64d22afdf",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k03-fs258269.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-k05-fs634690",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-k05-fs634690.ogg",
+      "bytes": 5168,
+      "sha256": "1135bcdf76ef278938943ea2496336e6be586c2b19a9c652076d75fe21196362",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k05-fs634690.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-k06-fs349504",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-k06-fs349504.ogg",
+      "bytes": 30968,
+      "sha256": "0845b985edbfd8f4a294da75228135bef9193a2f168bbed6b85d2a9cf054f9e7",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k06-fs349504.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-k07-fs671105",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-k07-fs671105.ogg",
+      "bytes": 6288,
+      "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k07-fs671105.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-a01-fs859482",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-a01-fs859482.ogg",
+      "bytes": 17180,
+      "sha256": "22fb67a53f8335427e523531ad80720c9fbb963b70d1fff5112e095c0dd91e01",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a01-fs859482.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-a02-fs396161",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-a02-fs396161.ogg",
+      "bytes": 90382,
+      "sha256": "b771fed01012714ef72da44721abf9a94a9699af32e5bc93db65333052d078c4",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a02-fs396161.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-a04-fs177242",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-a04-fs177242.ogg",
+      "bytes": 55152,
+      "sha256": "374f5c6c54992e29340eae57b40a40d665d33fa8da622321d7a0b73c76ec3515",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a04-fs177242.ogg"
+    },
+    {
+      "materialId": "SFX-20261214-a05-fs222517",
+      "kind": "sound-effect",
+      "path": "audio/SFX-20261214-a05-fs222517.ogg",
+      "bytes": 32394,
+      "sha256": "83e7e5223d345e247f19338b9344f43b5dfe5cfcc0bf8dcf512dd71445e4dd9c",
+      "storage": "github-release-and-local",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a05-fs222517.ogg"
     }
   ],
   "updatedOn": "2026-12-14",

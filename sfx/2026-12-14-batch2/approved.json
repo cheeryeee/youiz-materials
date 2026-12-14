@@ -1,0 +1,1081 @@
+{
+  "date": "2026-12-14",
+  "review": {
+    "reviewId": "youiz-sfx-review-20261214-batch2",
+    "savedAt": "2026-12-14T11:30:22.616Z",
+    "approvedIds": [
+      "W05",
+      "W06",
+      "W08",
+      "W10",
+      "W11",
+      "K02",
+      "K03",
+      "K05",
+      "K06",
+      "K07",
+      "A01",
+      "A02",
+      "A04",
+      "A05"
+    ],
+    "items": [
+      {
+        "id": "W05",
+        "title": "whoosh / qubodup",
+        "sourceId": 60013,
+        "sourceUrl": "https://freesound.org/people/qubodup/sounds/60013/",
+        "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:16.228Z"
+      },
+      {
+        "id": "W06",
+        "title": "fs393811 / deleted_user_6479820",
+        "sourceId": 393811,
+        "sourceUrl": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+        "sha256": "c11a75cb96a451390240cdcc8c9eb28e32795f7d89c8393aad0a2fb89d5dce11",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:18.123Z"
+      },
+      {
+        "id": "W07",
+        "title": "fs-264777-swoosh / Shinplaster",
+        "sourceId": 264777,
+        "sourceUrl": "https://freesound.org/people/Shinplaster/sounds/264777/",
+        "sha256": "66a856a61cf6feba4746b9dcb121933c3944789e3566128bbd007053b8a4f402",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:24.131Z"
+      },
+      {
+        "id": "W08",
+        "title": "fs-169867-swoosh / Halgrimm",
+        "sourceId": 169867,
+        "sourceUrl": "https://freesound.org/people/Halgrimm/sounds/169867/",
+        "sha256": "07ccb23fb559531c429aacf113b2e81000c6585a7daf0d61aea596c16cbd59e9",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:27.636Z"
+      },
+      {
+        "id": "W09",
+        "title": "fs-702773-swipe-wav / LilMati",
+        "sourceId": 702773,
+        "sourceUrl": "https://freesound.org/people/LilMati/sounds/702773/",
+        "sha256": "630af78bda741cd12745fe0c055074b347d00a561e6200656f9f2e5b8e246698",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:29.336Z"
+      },
+      {
+        "id": "W10",
+        "title": "fs-786514-swoosh-v2 / migoreng1",
+        "sourceId": 786514,
+        "sourceUrl": "https://freesound.org/people/migoreng1/sounds/786514/",
+        "sha256": "7652326c21bc767dae3491474e8548f9a989c9eba7b42dd4ddc8f3f1d749b91c",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:32.263Z"
+      },
+      {
+        "id": "W11",
+        "title": "fs-816262-broomstick-whoosh-3-quiet-okm1 / Sadiquecat",
+        "sourceId": 816262,
+        "sourceUrl": "https://freesound.org/people/Sadiquecat/sounds/816262/",
+        "sha256": "a3eb75614b94d8c07685ce05867724af5a0e7ccb9c58517c6791007ec12ad0f5",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:34.245Z"
+      },
+      {
+        "id": "K01",
+        "title": "fs323738 / Reitanna",
+        "sourceId": 323738,
+        "sourceUrl": "https://freesound.org/people/Reitanna/sounds/323738/",
+        "sha256": "adcd15c148f4ffffa94649d15bff5f184263680ad4dc94b53e174912a18e1431",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:36.909Z"
+      },
+      {
+        "id": "K02",
+        "title": "fs202230 / deraj",
+        "sourceId": 202230,
+        "sourceUrl": "https://freesound.org/people/deraj/sounds/202230/",
+        "sha256": "0151c6d3810009ccb83300833956c2e8d17c9a36909c845c6065e40b215d97f2",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:39.530Z"
+      },
+      {
+        "id": "K03",
+        "title": "fs-258269-mouth-pop / jcallison",
+        "sourceId": 258269,
+        "sourceUrl": "https://freesound.org/people/jcallison/sounds/258269/",
+        "sha256": "1833370e9af7c5ea1072d4addcf89d8a610b13ed814bc23d1429c9f64d22afdf",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:41.277Z"
+      },
+      {
+        "id": "K04",
+        "title": "fs-514833-user-interface-menu-sounds-wav / oussamaben",
+        "sourceId": 514833,
+        "sourceUrl": "https://freesound.org/people/oussamaben/sounds/514833/",
+        "sha256": "a742d02acf4f25566bcce2c88a3512ab38323b9720a0722eff35e7c728c6c329",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:44.519Z"
+      },
+      {
+        "id": "K05",
+        "title": "fs-634690-lil-pip / adh.dreaming",
+        "sourceId": 634690,
+        "sourceUrl": "https://freesound.org/people/adh.dreaming/sounds/634690/",
+        "sha256": "1135bcdf76ef278938943ea2496336e6be586c2b19a9c652076d75fe21196362",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:48.285Z"
+      },
+      {
+        "id": "K06",
+        "title": "fs-349504-triangle-open-04 / cabled_mess",
+        "sourceId": 349504,
+        "sourceUrl": "https://freesound.org/people/cabled_mess/sounds/349504/",
+        "sha256": "0845b985edbfd8f4a294da75228135bef9193a2f168bbed6b85d2a9cf054f9e7",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:52.754Z"
+      },
+      {
+        "id": "K07",
+        "title": "click / adh.dreaming",
+        "sourceId": 671105,
+        "sourceUrl": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+        "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:54.380Z"
+      },
+      {
+        "id": "A01",
+        "title": "riser / BeaconStudio",
+        "sourceId": 859482,
+        "sourceUrl": "https://freesound.org/people/BeaconStudio/sounds/859482/",
+        "sha256": "22fb67a53f8335427e523531ad80720c9fbb963b70d1fff5112e095c0dd91e01",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:29:57.504Z"
+      },
+      {
+        "id": "A02",
+        "title": "fs-396161-scary-hits-risers-001 / Xinematix",
+        "sourceId": 396161,
+        "sourceUrl": "https://freesound.org/people/Xinematix/sounds/396161/",
+        "sha256": "b771fed01012714ef72da44721abf9a94a9699af32e5bc93db65333052d078c4",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:30:04.910Z"
+      },
+      {
+        "id": "A03",
+        "title": "fs-174363-rewind / kasa90",
+        "sourceId": 174363,
+        "sourceUrl": "https://freesound.org/people/kasa90/sounds/174363/",
+        "sha256": "d70d273421dbf6fcb329bb7860b25e6bd7bcdcbd10776181db3e59da1afcb8b5",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:30:10.123Z"
+      },
+      {
+        "id": "A04",
+        "title": "fs-177242-cinematic-impact / deleted_user_3277771",
+        "sourceId": 177242,
+        "sourceUrl": "https://freesound.org/people/deleted_user_3277771/sounds/177242/",
+        "sha256": "374f5c6c54992e29340eae57b40a40d665d33fa8da622321d7a0b73c76ec3515",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:30:14.579Z"
+      },
+      {
+        "id": "A05",
+        "title": "fs-222517-dramatic-hit / qubodup",
+        "sourceId": 222517,
+        "sourceUrl": "https://freesound.org/people/qubodup/sounds/222517/",
+        "sha256": "83e7e5223d345e247f19338b9344f43b5dfe5cfcc0bf8dcf512dd71445e4dd9c",
+        "status": "keep",
+        "note": "",
+        "updatedAt": "2026-12-14T11:30:16.412Z"
+      },
+      {
+        "id": "A06",
+        "title": "fs-402451-fast-forward / plasterbrain",
+        "sourceId": 402451,
+        "sourceUrl": "https://freesound.org/people/plasterbrain/sounds/402451/",
+        "sha256": "f65d78be4b4a3626d0f9e3ece277d858417698df5758c3c56af4abbf04cbfb04",
+        "status": "drop",
+        "note": "",
+        "updatedAt": "2026-12-14T11:30:18.342Z"
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "SFX-20261214-w05-fs60013",
+      "title": "短扫风过渡 · whoosh / qubodup",
+      "aliases": [
+        "W05",
+        "whoosh / qubodup"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "转场",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "qubodup",
+        "sourceId": 60013,
+        "url": "https://freesound.org/people/qubodup/sounds/60013/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/kit/whoosh.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "W05",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "短扫风过渡",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-w05-fs60013.ogg",
+        "path": "audio/SFX-20261214-w05-fs60013.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w05-fs60013.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 10571,
+        "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+        "durationSeconds": 0.426188,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-w06-fs393811",
+      "title": "极短扫风 · fs393811 / deleted_user_6479820",
+      "aliases": [
+        "W06",
+        "fs393811 / deleted_user_6479820"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "转场",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "deleted_user_6479820",
+        "sourceId": 393811,
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/whoosh/fs393811.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "W06",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "极短扫风",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-w06-fs393811.ogg",
+        "path": "audio/SFX-20261214-w06-fs393811.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w06-fs393811.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 5347,
+        "sha256": "c11a75cb96a451390240cdcc8c9eb28e32795f7d89c8393aad0a2fb89d5dce11",
+        "durationSeconds": 0.172479,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-w08-fs169867",
+      "title": "镜头推进 · fs-169867-swoosh / Halgrimm",
+      "aliases": [
+        "W08",
+        "fs-169867-swoosh / Halgrimm"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "转场",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "Halgrimm",
+        "sourceId": 169867,
+        "url": "https://freesound.org/people/Halgrimm/sounds/169867/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/whoosh/fs-169867-swoosh.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "W08",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "镜头推进",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-w08-fs169867.ogg",
+        "path": "audio/SFX-20261214-w08-fs169867.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w08-fs169867.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 18716,
+        "sha256": "07ccb23fb559531c429aacf113b2e81000c6585a7daf0d61aea596c16cbd59e9",
+        "durationSeconds": 2.136,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-w10-fs786514",
+      "title": "短促切镜 · fs-786514-swoosh-v2 / migoreng1",
+      "aliases": [
+        "W10",
+        "fs-786514-swoosh-v2 / migoreng1"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "转场",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "migoreng1",
+        "sourceId": 786514,
+        "url": "https://freesound.org/people/migoreng1/sounds/786514/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/transition/fs-786514-swoosh-v2.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "W10",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "短促切镜",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-w10-fs786514.ogg",
+        "path": "audio/SFX-20261214-w10-fs786514.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w10-fs786514.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 4518,
+        "sha256": "7652326c21bc767dae3491474e8548f9a989c9eba7b42dd4ddc8f3f1d749b91c",
+        "durationSeconds": 0.299979,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-w11-fs816262",
+      "title": "轻扫风切换 · fs-816262-broomstick-whoosh-3-quiet-okm1 / Sadiquecat",
+      "aliases": [
+        "W11",
+        "fs-816262-broomstick-whoosh-3-quiet-okm1 / Sadiquecat"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "转场",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "Sadiquecat",
+        "sourceId": 816262,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/816262/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "W11",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "轻扫风切换",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-w11-fs816262.ogg",
+        "path": "audio/SFX-20261214-w11-fs816262.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-w11-fs816262.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 6884,
+        "sha256": "a3eb75614b94d8c07685ce05867724af5a0e7ccb9c58517c6791007ec12ad0f5",
+        "durationSeconds": 0.361229,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-k02-fs202230",
+      "title": "标题落位 · fs202230 / deraj",
+      "aliases": [
+        "K02",
+        "fs202230 / deraj"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "卡片",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "deraj",
+        "sourceId": 202230,
+        "url": "https://freesound.org/people/deraj/sounds/202230/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/pop/fs202230.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "K02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "标题落位",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-k02-fs202230.ogg",
+        "path": "audio/SFX-20261214-k02-fs202230.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k02-fs202230.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 5494,
+        "sha256": "0151c6d3810009ccb83300833956c2e8d17c9a36909c845c6065e40b215d97f2",
+        "durationSeconds": 0.196375,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-k03-fs258269",
+      "title": "口腔弹出点缀 · fs-258269-mouth-pop / jcallison",
+      "aliases": [
+        "K03",
+        "fs-258269-mouth-pop / jcallison"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "卡片",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "jcallison",
+        "sourceId": 258269,
+        "url": "https://freesound.org/people/jcallison/sounds/258269/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/pop/fs-258269-mouth-pop.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "K03",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "口腔弹出点缀",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-k03-fs258269.ogg",
+        "path": "audio/SFX-20261214-k03-fs258269.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k03-fs258269.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 7982,
+        "sha256": "1833370e9af7c5ea1072d4addcf89d8a610b13ed814bc23d1429c9f64d22afdf",
+        "durationSeconds": 0.262354,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-k05-fs634690",
+      "title": "小提示出现 · fs-634690-lil-pip / adh.dreaming",
+      "aliases": [
+        "K05",
+        "fs-634690-lil-pip / adh.dreaming"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "卡片",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "adh.dreaming",
+        "sourceId": 634690,
+        "url": "https://freesound.org/people/adh.dreaming/sounds/634690/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/ding/fs-634690-lil-pip.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "K05",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "小提示出现",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-k05-fs634690.ogg",
+        "path": "audio/SFX-20261214-k05-fs634690.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k05-fs634690.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 5168,
+        "sha256": "1135bcdf76ef278938943ea2496336e6be586c2b19a9c652076d75fe21196362",
+        "durationSeconds": 0.058021,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-k06-fs349504",
+      "title": "完成提示铃 · fs-349504-triangle-open-04 / cabled_mess",
+      "aliases": [
+        "K06",
+        "fs-349504-triangle-open-04 / cabled_mess"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "卡片",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "cabled_mess",
+        "sourceId": 349504,
+        "url": "https://freesound.org/people/cabled_mess/sounds/349504/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/ding/fs-349504-triangle-open-04.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "K06",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "完成提示铃",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-k06-fs349504.ogg",
+        "path": "audio/SFX-20261214-k06-fs349504.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k06-fs349504.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 30968,
+        "sha256": "0845b985edbfd8f4a294da75228135bef9193a2f168bbed6b85d2a9cf054f9e7",
+        "durationSeconds": 3.544521,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-k07-fs671105",
+      "title": "轻点击落位 · click / adh.dreaming",
+      "aliases": [
+        "K07",
+        "click / adh.dreaming"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "卡片",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "adh.dreaming",
+        "sourceId": 671105,
+        "url": "https://freesound.org/people/adh.dreaming/sounds/671105/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/kit/click.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "K07",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "轻点击落位",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-k07-fs671105.ogg",
+        "path": "audio/SFX-20261214-k07-fs671105.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-k07-fs671105.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 6288,
+        "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+        "durationSeconds": 0.092229,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-a01-fs859482",
+      "title": "揭晓前蓄力 · riser / BeaconStudio",
+      "aliases": [
+        "A01",
+        "riser / BeaconStudio"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "气氛",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "BeaconStudio",
+        "sourceId": 859482,
+        "url": "https://freesound.org/people/BeaconStudio/sounds/859482/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/kit/riser.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "A01",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "揭晓前蓄力",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-a01-fs859482.ogg",
+        "path": "audio/SFX-20261214-a01-fs859482.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a01-fs859482.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 17180,
+        "sha256": "22fb67a53f8335427e523531ad80720c9fbb963b70d1fff5112e095c0dd91e01",
+        "durationSeconds": 2.014271,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-a02-fs396161",
+      "title": "悬念蓄力 对比备选 · fs-396161-scary-hits-risers-001 / Xinematix",
+      "aliases": [
+        "A02",
+        "fs-396161-scary-hits-risers-001 / Xinematix"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "气氛",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "Xinematix",
+        "sourceId": 396161,
+        "url": "https://freesound.org/people/Xinematix/sounds/396161/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/riser/fs-396161-scary-hits-risers-001.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "A02",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "悬念蓄力 对比备选",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-a02-fs396161.ogg",
+        "path": "audio/SFX-20261214-a02-fs396161.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a02-fs396161.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 90382,
+        "sha256": "b771fed01012714ef72da44721abf9a94a9699af32e5bc93db65333052d078c4",
+        "durationSeconds": 5.968313,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-a04-fs177242",
+      "title": "转折冲击 · fs-177242-cinematic-impact / deleted_user_3277771",
+      "aliases": [
+        "A04",
+        "fs-177242-cinematic-impact / deleted_user_3277771"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "气氛",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "deleted_user_3277771",
+        "sourceId": 177242,
+        "url": "https://freesound.org/people/deleted_user_3277771/sounds/177242/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/impact/fs-177242-cinematic-impact.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "A04",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "转折冲击",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-a04-fs177242.ogg",
+        "path": "audio/SFX-20261214-a04-fs177242.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a04-fs177242.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 55152,
+        "sha256": "374f5c6c54992e29340eae57b40a40d665d33fa8da622321d7a0b73c76ec3515",
+        "durationSeconds": 3.996875,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 2
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "SFX-20261214-a05-fs222517",
+      "title": "戏剧强调 对比备选 · fs-222517-dramatic-hit / qubodup",
+      "aliases": [
+        "A05",
+        "fs-222517-dramatic-hit / qubodup"
+      ],
+      "tags": [
+        "音效",
+        "用户已确认",
+        "气氛",
+        "口播包装"
+      ],
+      "kind": "audio",
+      "subtype": "sound-effect",
+      "status": "archived",
+      "createdOn": "2026-12-14",
+      "archivedOn": "2026-12-14",
+      "source": {
+        "kind": "cc0-redistribution-ogg",
+        "author": "qubodup",
+        "sourceId": 222517,
+        "url": "https://freesound.org/people/qubodup/sounds/222517/",
+        "downloadUrl": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/3d83d987d658601d8a1269eb691622bdcd427335/skills/sound-effects/sfx/impact/fs-222517-dramatic-hit.ogg",
+        "mirrorCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+        "processing": "CC0 redistribution OGG; upstream trimmed and normalized from HQ previews"
+      },
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "verification": "Upstream redistribution manifest declares CC0; original Freesound currently returns 403 and was not independently reverified",
+        "evidence": "sfx/2026-12-14-batch2/evidence/LICENSES.md"
+      },
+      "review": {
+        "batch": "20261214-2",
+        "candidateId": "A05",
+        "decision": "keep",
+        "savedAt": "2026-12-14T11:30:22.616Z",
+        "note": ""
+      },
+      "usage": {
+        "suggestedUse": "戏剧强调 对比备选",
+        "mixing": "按口播音效规范配合动作 人声优先",
+        "default": false,
+        "standard": "https://github.com/cheeryeee/youiz/blob/main/skills/youiz-remotion-output/references/narration-sfx.md"
+      },
+      "media": {
+        "filename": "SFX-20261214-a05-fs222517.ogg",
+        "path": "audio/SFX-20261214-a05-fs222517.ogg",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/sfx-2026-12-14-batch2/SFX-20261214-a05-fs222517.ogg",
+        "releaseTag": "sfx-2026-12-14-batch2",
+        "bytes": 32394,
+        "sha256": "83e7e5223d345e247f19338b9344f43b5dfe5cfcc0bf8dcf512dd71445e4dd9c",
+        "durationSeconds": 3.978167,
+        "container": "ogg",
+        "audioCodec": "vorbis",
+        "sampleRateHz": 48000,
+        "channels": 1
+      },
+      "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    }
+  ]
+}
