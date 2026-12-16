@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-audio-materials",
   "description": "视频制作使用的原始口播等音频素材。完整音频存放于 GitHub Releases。",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "materials": [
     {
       "id": "MAT-20261211-ai-model-choice-narration",
@@ -2234,6 +2234,258 @@
         "channels": 1
       },
       "notes": "保留下载的分发OGG字节 不是原始无损文件 原站授权本次未独立复核"
+    },
+    {
+      "id": "MAT-20261216-bgm-deep-noise",
+      "title": "Deep Noise",
+      "aliases": [
+        "低频悬念"
+      ],
+      "tags": [
+        "背景音乐",
+        "低频悬念",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-16",
+      "version": "1.0.0",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "originalFilename": "Deep Noise.mp3",
+        "page": "https://incompetech.com/music/royalty-free/full_list.html",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20Noise.mp3",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/"
+      },
+      "media": {
+        "path": "audio/MAT-20261216-bgm-deep-noise.mp3",
+        "filename": "MAT-20261216-bgm-deep-noise.mp3",
+        "bytes": 6200420,
+        "sha256": "baabdaa380359995aec86d3b31ae884b73e83597f15d11da96c0dc9283d5f595",
+        "durationSeconds": 152.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 326337,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-deep-noise.mp3",
+        "releaseTag": "audio-2026-12-16"
+      },
+      "usage": {
+        "scene": "低频悬念",
+        "cue": "问题或反差刚提出时轻铺，关键结论前退掉。"
+      },
+      "usedIn": [
+        {
+          "projectId": "nasdaq-audio-demo",
+          "purpose": "开场悬念",
+          "sourceTimeRangesSeconds": [
+            [
+              0,
+              6.25
+            ]
+          ]
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261216-bgm-investigations",
+      "title": "Investigations",
+      "aliases": [
+        "轻节奏转章"
+      ],
+      "tags": [
+        "背景音乐",
+        "轻节奏转章",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-16",
+      "version": "1.0.0",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "originalFilename": "Investigations.mp3",
+        "page": "https://incompetech.com/music/royalty-free/full_list.html",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/"
+      },
+      "media": {
+        "path": "audio/MAT-20261216-bgm-investigations.mp3",
+        "filename": "MAT-20261216-bgm-investigations.mp3",
+        "bytes": 3745876,
+        "sha256": "699f7a3cd227dfe5c1e88099b45af57202bfe9d56f86b8b43e4252b65dd96768",
+        "durationSeconds": 93.473673,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 320593,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-investigations.mp3",
+        "releaseTag": "audio-2026-12-16"
+      },
+      "usage": {
+        "scene": "轻节奏转章",
+        "cue": "句子说完之后借一小节进新主题，也适合轻松的小插曲。"
+      },
+      "usedIn": [
+        {
+          "projectId": "nasdaq-audio-demo",
+          "purpose": "轻节奏转章",
+          "sourceTimeRangesSeconds": [
+            [
+              0,
+              1.8
+            ]
+          ]
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261216-bgm-touching-moments-pulse",
+      "title": "Touching Moments One - Pulse",
+      "aliases": [
+        "自白与回忆"
+      ],
+      "tags": [
+        "背景音乐",
+        "自白与回忆",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-16",
+      "version": "1.0.0",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "originalFilename": "Touching Moments One - Pulse.mp3",
+        "page": "https://incompetech.com/music/royalty-free/full_list.html",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20One%20-%20Pulse.mp3",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/"
+      },
+      "media": {
+        "path": "audio/MAT-20261216-bgm-touching-moments-pulse.mp3",
+        "filename": "MAT-20261216-bgm-touching-moments-pulse.mp3",
+        "bytes": 3432113,
+        "sha256": "8ec8d857699353c7deeaaf48aaf68c84c85de1a6c79741eb889f26f1348c21fc",
+        "durationSeconds": 102.50449,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 267860,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-touching-moments-pulse.mp3",
+        "releaseTag": "audio-2026-12-16"
+      },
+      "usage": {
+        "scene": "自白与回忆",
+        "cue": "真诚自述或回顾经历时轻铺，情绪落句保留原声。"
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261216-bgm-carefree",
+      "title": "Carefree",
+      "aliases": [
+        "生活快剪"
+      ],
+      "tags": [
+        "背景音乐",
+        "生活快剪",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-16",
+      "version": "1.0.0",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "originalFilename": "Carefree.mp3",
+        "page": "https://incompetech.com/music/royalty-free/full_list.html",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/"
+      },
+      "media": {
+        "path": "audio/MAT-20261216-bgm-carefree.mp3",
+        "filename": "MAT-20261216-bgm-carefree.mp3",
+        "bytes": 6566713,
+        "sha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311",
+        "durationSeconds": 205.078639,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 256163,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-carefree.mp3",
+        "releaseTag": "audio-2026-12-16"
+      },
+      "usage": {
+        "scene": "生活快剪",
+        "cue": "无口播的生活或操作蒙太奇可顺着拍点剪，回口播时压低或退场。"
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261216-bgm-long-road-ahead",
+      "title": "Long Road Ahead",
+      "aliases": [
+        "收尾与回望"
+      ],
+      "tags": [
+        "背景音乐",
+        "收尾与回望",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "archivedOn": "2026-12-16",
+      "version": "1.0.0",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "originalFilename": "Long Road Ahead.mp3",
+        "page": "https://incompetech.com/music/royalty-free/full_list.html",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/"
+      },
+      "media": {
+        "path": "audio/MAT-20261216-bgm-long-road-ahead.mp3",
+        "filename": "MAT-20261216-bgm-long-road-ahead.mp3",
+        "bytes": 5847166,
+        "sha256": "91997574f6b18918a6e93e543c42b047ae7179d2643b2a4d706e5338ad75eef7",
+        "durationSeconds": 146.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "bitRateBitsPerSecond": 320392,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-long-road-ahead.mp3",
+        "releaseTag": "audio-2026-12-16"
+      },
+      "usage": {
+        "scene": "收尾与回望",
+        "cue": "取有推进感的一段，从最后一句后抬起，按固定片尾的起点收住。"
+      },
+      "usedIn": [],
+      "relations": []
     }
   ]
 }

@@ -103,3 +103,7 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 [在线预览](https://cheeryeee.github.io/youiz/final/2026-12-14/) · [1080p成片](https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-tutorial-screenfocus-1080p.mp4) · [使用素材包](https://github.com/cheeryeee/youiz-materials/releases/download/materials-2026-12-14/WorkBuddy-retake-20261214-used-assets.zip) · [制作源工程](https://github.com/cheeryeee/youiz/tree/main/projects/workbuddy-tutorial-2026-12-14)
 
 成片 ID `FINAL-20261214-workbuddy-tutorial-screenfocus`。原始口播 ID `MAT-20261214-workbuddy-tutorial-narration`。用到的文档、派生画面、已确认开头与片尾均在素材包中；原始录屏按 productions/workbuddy-tutorial-2026-12-14.json 中的稳定 ID 调取。
+
+## 叙事配乐
+
+[配乐试听、署名与使用时机](audio/narrative-audio.md) · [音频索引](audio-catalog.json)
