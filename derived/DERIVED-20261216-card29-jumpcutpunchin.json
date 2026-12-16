@@ -1,0 +1,16 @@
+{
+  "id": "DERIVED-20261216-card29-jumpcutpunchin",
+  "version": "1.0.0",
+  "source": "video-shotcraft/JumpCutPunchIn and approved Youiz adaptation",
+  "assets": [
+    {
+      "name": "UI-JumpCutPunchIn-v1.0.0.zip",
+      "size": 1029365,
+      "sha256": "db201cfb1bc6550d2853593cae782333ccf842479591874169cf38cd3ff14d00",
+      "storage": "github-release",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card29-jumpcutpunchin-v1.0.0/UI-JumpCutPunchIn-v1.0.0.zip"
+    }
+  ],
+  "releaseUrl": "https://github.com/cheeryeee/youiz-materials/releases/tag/card29-jumpcutpunchin-v1.0.0",
+  "component": "https://github.com/cheeryeee/youiz/tree/main/components/projects/UI-JumpCutPunchIn"
+}
