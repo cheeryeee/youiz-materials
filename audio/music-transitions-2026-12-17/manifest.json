@@ -1,0 +1,63 @@
+[
+  {
+    "id": "DERIVED-20261217-music-01-beat",
+    "version": "1.0.0",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-transitions-2026-12-17/01-beat.mp3",
+    "bytes": 708902,
+    "sha256": "5dc5ab418175167f4c1c4fc8bc305b4a4d8c448fe076781c4e9879bab2e108f3",
+    "sourceIds": [
+      "MAT-20261217-bulk-kevin-cool-blast",
+      "MAT-20261217-bulk-kevin-exit-the-premises"
+    ],
+    "transitionSeconds": [
+      10.095,
+      12
+    ]
+  },
+  {
+    "id": "DERIVED-20261217-music-02-fade",
+    "version": "1.0.0",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-transitions-2026-12-17/02-fade.mp3",
+    "bytes": 706395,
+    "sha256": "12f772ec6ae6ae2e846c15a00dc026286c16a681e25417e2a5f2bb01d74594f5",
+    "sourceIds": [
+      "MAT-20261217-bulk-chris-cylinder-two",
+      "MAT-20261217-bulk-shane-precious-memories"
+    ],
+    "transitionSeconds": [
+      8,
+      14
+    ]
+  },
+  {
+    "id": "DERIVED-20261217-music-03-pause",
+    "version": "1.0.0",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-transitions-2026-12-17/03-pause.mp3",
+    "bytes": 649552,
+    "sha256": "e4f40441deec0072836c2f67e0074d9920496c70bdfd239611db54d663645239",
+    "sourceIds": [
+      "MAT-20261217-bgm-light-thought-var-1",
+      "MAT-20261217-bulk-kevin-private-eye"
+    ],
+    "transitionSeconds": [
+      10,
+      10.227
+    ]
+  },
+  {
+    "id": "DERIVED-20261217-music-all",
+    "version": "1.0.0",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-transitions-2026-12-17/all.mp3",
+    "bytes": 2124112,
+    "sha256": "e5f9aa699628f297b3e47400bd346b918a9b62c8b1dc56da37fd1100777cee59",
+    "sourceIds": [
+      "MAT-20261217-bulk-kevin-cool-blast",
+      "MAT-20261217-bulk-kevin-exit-the-premises",
+      "MAT-20261217-bulk-chris-cylinder-two",
+      "MAT-20261217-bulk-shane-precious-memories",
+      "MAT-20261217-bgm-light-thought-var-1",
+      "MAT-20261217-bulk-kevin-private-eye"
+    ],
+    "transitionSeconds": null
+  }
+]
