@@ -111,3 +111,5 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 ## 多类型音乐扩充 · 2026-12-17
 
 [20 首音乐分类、试听与使用场景](audio/music-2026-12-17/README.md)
+
+[145 首配乐与同调转场检索](audio/music-bulk-2026-12-17/README.md)

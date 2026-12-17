@@ -1,0 +1,3627 @@
+[
+  {
+    "id": "MAT-20261216-bgm-deep-noise",
+    "title": "Deep Noise",
+    "artist": "Kevin MacLeod",
+    "style": "低频悬念",
+    "cue": "问题或反差刚提出时轻铺，关键结论前退掉。",
+    "key": "C# major",
+    "windows": [
+      [
+        27.36,
+        "C# major"
+      ],
+      [
+        72.96,
+        "C# major"
+      ],
+      [
+        115.52,
+        "C# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-deep-noise.mp3",
+    "source": "https://incompetech.com/music/royalty-free/full_list.html"
+  },
+  {
+    "id": "MAT-20261216-bgm-investigations",
+    "title": "Investigations",
+    "artist": "Kevin MacLeod",
+    "style": "轻节奏转章",
+    "cue": "句子说完之后借一小节进新主题，也适合轻松的小插曲。",
+    "key": null,
+    "windows": [
+      [
+        16.825,
+        "E minor"
+      ],
+      [
+        44.867,
+        "E minor"
+      ],
+      [
+        69.474,
+        "G minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-investigations.mp3",
+    "source": "https://incompetech.com/music/royalty-free/full_list.html"
+  },
+  {
+    "id": "MAT-20261216-bgm-touching-moments-pulse",
+    "title": "Touching Moments One - Pulse",
+    "artist": "Kevin MacLeod",
+    "style": "自白与回忆",
+    "cue": "真诚自述或回顾经历时轻铺，情绪落句保留原声。",
+    "key": "A major",
+    "windows": [
+      [
+        18.451,
+        "A major"
+      ],
+      [
+        49.202,
+        "A major"
+      ],
+      [
+        77.903,
+        "A major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-touching-moments-pulse.mp3",
+    "source": "https://incompetech.com/music/royalty-free/full_list.html"
+  },
+  {
+    "id": "MAT-20261216-bgm-carefree",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "style": "生活快剪",
+    "cue": "无口播的生活或操作蒙太奇可顺着拍点剪，回口播时压低或退场。",
+    "key": null,
+    "windows": [
+      [
+        36.914,
+        "C major"
+      ],
+      [
+        98.438,
+        "F major"
+      ],
+      [
+        155.86,
+        "F major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-carefree.mp3",
+    "source": "https://incompetech.com/music/royalty-free/full_list.html"
+  },
+  {
+    "id": "MAT-20261216-bgm-long-road-ahead",
+    "title": "Long Road Ahead",
+    "artist": "Kevin MacLeod",
+    "style": "收尾与回望",
+    "cue": "取有推进感的一段，从最后一句后抬起，按固定片尾的起点收住。",
+    "key": "A major",
+    "windows": [
+      [
+        26.28,
+        "A major"
+      ],
+      [
+        70.08,
+        "A major"
+      ],
+      [
+        110.96,
+        "A major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/audio-2026-12-16/MAT-20261216-bgm-long-road-ahead.mp3",
+    "source": "https://incompetech.com/music/royalty-free/full_list.html"
+  },
+  {
+    "id": "MAT-20261217-bgm-cipher",
+    "title": "Cipher",
+    "artist": "Kevin MacLeod",
+    "style": "科技律动",
+    "cue": "AI工具揭晓、产品能力演示",
+    "key": null,
+    "windows": [
+      [
+        41.616,
+        "E major"
+      ],
+      [
+        110.976,
+        "E major"
+      ],
+      [
+        175.712,
+        "B major"
+      ]
+    ],
+    "bpm": "150",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-cipher.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844"
+  },
+  {
+    "id": "MAT-20261217-bgm-wallpaper",
+    "title": "Wallpaper",
+    "artist": "Kevin MacLeod",
+    "style": "电子轻快",
+    "cue": "轻松的工具介绍、操作过程",
+    "key": null,
+    "windows": [
+      [
+        39.6,
+        "G major"
+      ],
+      [
+        105.6,
+        "A# major"
+      ],
+      [
+        167.2,
+        "G major"
+      ]
+    ],
+    "bpm": "92",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-wallpaper.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843"
+  },
+  {
+    "id": "MAT-20261217-bgm-easy-lemon",
+    "title": "Easy Lemon",
+    "artist": "Kevin MacLeod",
+    "style": "轻松日常",
+    "cue": "通俗讲解、生活分享",
+    "key": null,
+    "windows": [
+      [
+        22.736,
+        "A major"
+      ],
+      [
+        60.629,
+        "D major"
+      ],
+      [
+        95.997,
+        "D major"
+      ]
+    ],
+    "bpm": "82",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-easy-lemon.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076"
+  },
+  {
+    "id": "MAT-20261217-bgm-light-thought-var-1",
+    "title": "Light Thought var 1",
+    "artist": "Kevin MacLeod",
+    "style": "温和电钢琴",
+    "cue": "教程说明、稳定的口播背景",
+    "key": "G major",
+    "windows": [
+      [
+        29.233,
+        "G major"
+      ],
+      [
+        77.955,
+        "G major"
+      ],
+      [
+        123.429,
+        "G major"
+      ]
+    ],
+    "bpm": "133",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-light-thought-var-1.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200006"
+  },
+  {
+    "id": "MAT-20261217-bgm-dream-culture",
+    "title": "Dream Culture",
+    "artist": "Kevin MacLeod",
+    "style": "梦幻温暖",
+    "cue": "回忆、个人感受、柔和转场",
+    "key": "D major",
+    "windows": [
+      [
+        38.571,
+        "D major"
+      ],
+      [
+        102.857,
+        "D major"
+      ],
+      [
+        162.857,
+        "D major"
+      ]
+    ],
+    "bpm": "70",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-dream-culture.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300046"
+  },
+  {
+    "id": "MAT-20261217-bgm-gymnopedie-no-1",
+    "title": "Gymnopedie No. 1",
+    "artist": "Kevin MacLeod",
+    "style": "沉思钢琴",
+    "cue": "思考、停顿、遗憾或回望",
+    "key": "D major",
+    "windows": [
+      [
+        33.662,
+        "D major"
+      ],
+      [
+        89.766,
+        "D major"
+      ],
+      [
+        142.13,
+        "D major"
+      ]
+    ],
+    "bpm": "77",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-gymnopedie-no-1.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787"
+  },
+  {
+    "id": "MAT-20261217-bgm-sneaky-snitch",
+    "title": "Sneaky Snitch",
+    "artist": "Kevin MacLeod",
+    "style": "诙谐悬疑",
+    "cue": "小反转、偷偷操作、调侃",
+    "key": "D major",
+    "windows": [
+      [
+        24.579,
+        "D major"
+      ],
+      [
+        65.545,
+        "D major"
+      ],
+      [
+        103.779,
+        "D major"
+      ]
+    ],
+    "bpm": "87",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-sneaky-snitch.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772"
+  },
+  {
+    "id": "MAT-20261217-bgm-fluffing-a-duck",
+    "title": "Fluffing a Duck",
+    "artist": "Kevin MacLeod",
+    "style": "卡通喜剧",
+    "cue": "翻车、滑稽动作、短笑点",
+    "key": null,
+    "windows": [
+      [
+        12.117,
+        "E major"
+      ],
+      [
+        32.311,
+        "D major"
+      ],
+      [
+        43.314,
+        "E major"
+      ]
+    ],
+    "bpm": "122",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-fluffing-a-duck.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768"
+  },
+  {
+    "id": "MAT-20261217-bgm-local-forecast-elevator",
+    "title": "Local Forecast - Elevator",
+    "artist": "Kevin MacLeod",
+    "style": "等待与冷幽默",
+    "cue": "等待加载、尴尬停顿、无聊流程",
+    "key": "C major",
+    "windows": [
+      [
+        34.046,
+        "C major"
+      ],
+      [
+        90.79,
+        "C major"
+      ],
+      [
+        143.751,
+        "C major"
+      ]
+    ],
+    "bpm": "82",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-local-forecast-elevator.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012"
+  },
+  {
+    "id": "MAT-20261217-bgm-funkorama",
+    "title": "Funkorama",
+    "artist": "Kevin MacLeod",
+    "style": "放克律动",
+    "cue": "过程快剪、轻松展示成果",
+    "key": "D major",
+    "windows": [
+      [
+        36.25,
+        "D major"
+      ],
+      [
+        96.665,
+        "D major"
+      ],
+      [
+        153.053,
+        "D major"
+      ]
+    ],
+    "bpm": "101",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-funkorama.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474"
+  },
+  {
+    "id": "MAT-20261217-bgm-ether-disco",
+    "title": "Ether Disco",
+    "artist": "Kevin MacLeod",
+    "style": "复古迪斯科",
+    "cue": "生活快剪、节拍转场",
+    "key": "C major",
+    "windows": [
+      [
+        31.692,
+        "C major"
+      ],
+      [
+        84.513,
+        "C major"
+      ],
+      [
+        133.813,
+        "C major"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-ether-disco.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100237"
+  },
+  {
+    "id": "MAT-20261217-bgm-floating-cities",
+    "title": "Floating Cities",
+    "artist": "Kevin MacLeod",
+    "style": "未来氛围",
+    "cue": "未来科技、抽象概念、无口播画面",
+    "key": "C minor",
+    "windows": [
+      [
+        33.12,
+        "C minor"
+      ],
+      [
+        88.32,
+        "C minor"
+      ],
+      [
+        139.84,
+        "C minor"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-floating-cities.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600018"
+  },
+  {
+    "id": "MAT-20261217-bgm-prelude-and-action",
+    "title": "Prelude and Action",
+    "artist": "Kevin MacLeod",
+    "style": "紧张推进",
+    "cue": "倒计时、挑战、冲突升级",
+    "key": null,
+    "windows": [
+      [
+        17.782,
+        "E minor"
+      ],
+      [
+        47.418,
+        "E minor"
+      ],
+      [
+        74.787,
+        "A major"
+      ]
+    ],
+    "bpm": "132",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-prelude-and-action.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100887"
+  },
+  {
+    "id": "MAT-20261217-bgm-echoes-of-time",
+    "title": "Echoes of Time",
+    "artist": "Kevin MacLeod",
+    "style": "神秘暗色",
+    "cue": "未知问题、历史谜团、风险铺垫",
+    "key": null,
+    "windows": [
+      [
+        51.314,
+        "G minor"
+      ],
+      [
+        136.836,
+        "D major"
+      ],
+      [
+        216.657,
+        "G minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-echoes-of-time.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300029"
+  },
+  {
+    "id": "MAT-20261217-bgm-virtutes-instrumenti",
+    "title": "Virtutes Instrumenti",
+    "artist": "Kevin MacLeod",
+    "style": "古典历史",
+    "cue": "历史背景、人物经历、时代氛围",
+    "key": null,
+    "windows": [
+      [
+        47.16,
+        "D major"
+      ],
+      [
+        125.76,
+        "G major"
+      ],
+      [
+        199.12,
+        "G major"
+      ]
+    ],
+    "bpm": "56",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-virtutes-instrumenti.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100801"
+  },
+  {
+    "id": "MAT-20261217-bgm-long-note-one",
+    "title": "Long note One",
+    "artist": "Kevin MacLeod",
+    "style": "弦乐悬念",
+    "cue": "长线疑问、压力、结论前的铺垫",
+    "key": null,
+    "windows": [
+      [
+        79.2,
+        "G major"
+      ],
+      [
+        211.2,
+        "C# major"
+      ],
+      [
+        334.4,
+        "F minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-long-note-one.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100418"
+  },
+  {
+    "id": "MAT-20261217-bgm-darkest-child",
+    "title": "Darkest Child",
+    "artist": "Kevin MacLeod",
+    "style": "诡异不安",
+    "cue": "反常现象、危险、离奇故事",
+    "key": null,
+    "windows": [
+      [
+        42.949,
+        "G major"
+      ],
+      [
+        114.53,
+        "G major"
+      ],
+      [
+        181.34,
+        "C minor"
+      ]
+    ],
+    "bpm": "128",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-darkest-child.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783"
+  },
+  {
+    "id": "MAT-20261217-bgm-impact-prelude",
+    "title": "Impact Prelude",
+    "artist": "Kevin MacLeod",
+    "style": "节奏铺陈",
+    "cue": "论点铺开、过程推进、章节引入",
+    "key": null,
+    "windows": [
+      [
+        36.524,
+        "D minor"
+      ],
+      [
+        97.398,
+        "E minor"
+      ],
+      [
+        154.213,
+        "E minor"
+      ]
+    ],
+    "bpm": "80",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-impact-prelude.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100617"
+  },
+  {
+    "id": "MAT-20261217-bgm-that-zen-moment",
+    "title": "That Zen Moment",
+    "artist": "Kevin MacLeod",
+    "style": "平静冥想",
+    "cue": "放松、缓慢思考、自然空镜",
+    "key": null,
+    "windows": [
+      [
+        108.312,
+        "F# minor"
+      ],
+      [
+        288.831,
+        "A major"
+      ],
+      [
+        457.315,
+        "A major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-that-zen-moment.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2400001"
+  },
+  {
+    "id": "MAT-20261217-bgm-mining-by-moonlight",
+    "title": "Mining by Moonlight",
+    "artist": "Kevin MacLeod",
+    "style": "轻快爵士",
+    "cue": "工作过程、日常剪辑、轻松讲解",
+    "key": null,
+    "windows": [
+      [
+        36.647,
+        "G major"
+      ],
+      [
+        97.724,
+        "D# minor"
+      ],
+      [
+        154.73,
+        "D# major"
+      ]
+    ],
+    "bpm": "160",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-mining-by-moonlight.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200089"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-scheming-weasel-faster-version",
+    "title": "Scheming Weasel (faster version)",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": "C minor",
+    "windows": [
+      [
+        16.033,
+        "C minor"
+      ],
+      [
+        42.754,
+        "C minor"
+      ],
+      [
+        65.071,
+        "C minor"
+      ]
+    ],
+    "bpm": "168",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-scheming-weasel-faster-version.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100085"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-sneaky",
+    "title": "Sneaky",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": null,
+    "windows": [
+      [
+        27.154,
+        "G major"
+      ],
+      [
+        72.411,
+        "G minor"
+      ],
+      [
+        114.651,
+        "A# major"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-sneaky.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100750"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-marty-gots-a-plan",
+    "title": "Marty Gots a Plan",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": null,
+    "windows": [
+      [
+        30.24,
+        "C major"
+      ],
+      [
+        80.64,
+        "C major"
+      ],
+      [
+        127.68,
+        "G minor"
+      ]
+    ],
+    "bpm": "140",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-marty-gots-a-plan.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500015"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-sneaky-adventure",
+    "title": "Sneaky Adventure",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": "A major",
+    "windows": [
+      [
+        13.2,
+        "A major"
+      ],
+      [
+        35.2,
+        "A major"
+      ],
+      [
+        49.333,
+        "A major"
+      ]
+    ],
+    "bpm": "107",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-sneaky-adventure.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100644"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-cheery-monday",
+    "title": "Cheery Monday",
+    "artist": "Kevin MacLeod",
+    "style": "轻松",
+    "cue": "日常口播",
+    "key": null,
+    "windows": [
+      [
+        14.426,
+        "D minor"
+      ],
+      [
+        38.471,
+        "C major"
+      ],
+      [
+        56.147,
+        "C major"
+      ]
+    ],
+    "bpm": "102",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-cheery-monday.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700065"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-dark-walk",
+    "title": "Dark Walk",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        15.439,
+        "G major"
+      ],
+      [
+        41.171,
+        "C major"
+      ],
+      [
+        61.773,
+        "G major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-dark-walk.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100468"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-jaunty-gumption",
+    "title": "Jaunty Gumption",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": "C major",
+    "windows": [
+      [
+        21.304,
+        "C major"
+      ],
+      [
+        56.811,
+        "C major"
+      ],
+      [
+        89.951,
+        "C major"
+      ]
+    ],
+    "bpm": "146",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-jaunty-gumption.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300017"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-monkeys-spinning-monkeys",
+    "title": "Monkeys Spinning Monkeys",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": null,
+    "windows": [
+      [
+        22.5,
+        "C major"
+      ],
+      [
+        60.0,
+        "A# minor"
+      ],
+      [
+        95.0,
+        "E minor"
+      ]
+    ],
+    "bpm": "144",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-monkeys-spinning-monkeys.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-the-descent",
+    "title": "The Descent",
+    "artist": "Kevin MacLeod",
+    "style": "紧张",
+    "cue": "冲突或挑战升级",
+    "key": null,
+    "windows": [
+      [
+        34.507,
+        "B major"
+      ],
+      [
+        92.018,
+        "B minor"
+      ],
+      [
+        145.695,
+        "G major"
+      ]
+    ],
+    "bpm": "103",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-the-descent.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200094"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-hitman",
+    "title": "Hitman",
+    "artist": "Kevin MacLeod",
+    "style": "紧张",
+    "cue": "冲突或挑战升级",
+    "key": null,
+    "windows": [
+      [
+        36.136,
+        "F minor"
+      ],
+      [
+        96.364,
+        "E minor"
+      ],
+      [
+        152.576,
+        "C major"
+      ]
+    ],
+    "bpm": "76",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-hitman.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300013"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-bit-quest",
+    "title": "Bit Quest",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": null,
+    "windows": [
+      [
+        34.56,
+        "D major"
+      ],
+      [
+        92.16,
+        "E minor"
+      ],
+      [
+        145.92,
+        "D major"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-bit-quest.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-quirky-dog",
+    "title": "Quirky Dog",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": null,
+    "windows": [
+      [
+        26.725,
+        "B major"
+      ],
+      [
+        71.268,
+        "B major"
+      ],
+      [
+        112.841,
+        "E major"
+      ]
+    ],
+    "bpm": "155",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-quirky-dog.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500053"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-the-show-must-be-go",
+    "title": "The Show Must Be Go",
+    "artist": "Kevin MacLeod",
+    "style": "轻松",
+    "cue": "日常口播",
+    "key": "E minor",
+    "windows": [
+      [
+        38.88,
+        "E minor"
+      ],
+      [
+        103.68,
+        "E minor"
+      ],
+      [
+        164.16,
+        "E minor"
+      ]
+    ],
+    "bpm": "110",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-the-show-must-be-go.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500068"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-cool-vibes",
+    "title": "Cool Vibes",
+    "artist": "Kevin MacLeod",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": null,
+    "windows": [
+      [
+        39.296,
+        "G major"
+      ],
+      [
+        104.79,
+        "D minor"
+      ],
+      [
+        165.918,
+        "D major"
+      ]
+    ],
+    "bpm": "83",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-cool-vibes.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100863"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-relent",
+    "title": "Relent",
+    "artist": "Kevin MacLeod",
+    "style": "沉思",
+    "cue": "反思和回忆",
+    "key": null,
+    "windows": [
+      [
+        31.54,
+        "D major"
+      ],
+      [
+        84.106,
+        "G minor"
+      ],
+      [
+        133.168,
+        "G minor"
+      ]
+    ],
+    "bpm": "56",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-relent.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100777"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-past-sadness",
+    "title": "Past Sadness",
+    "artist": "Kevin MacLeod",
+    "style": "沉思",
+    "cue": "反思和回忆",
+    "key": "G major",
+    "windows": [
+      [
+        38.4,
+        "G major"
+      ],
+      [
+        102.4,
+        "G major"
+      ],
+      [
+        162.133,
+        "G major"
+      ]
+    ],
+    "bpm": "72",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-past-sadness.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900007"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-rains-will-fall",
+    "title": "Rains Will Fall",
+    "artist": "Kevin MacLeod",
+    "style": "沉思",
+    "cue": "反思和回忆",
+    "key": null,
+    "windows": [
+      [
+        40.024,
+        "E minor"
+      ],
+      [
+        106.729,
+        "G major"
+      ],
+      [
+        168.988,
+        "E minor"
+      ]
+    ],
+    "bpm": "85",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-rains-will-fall.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100723"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-heartwarming",
+    "title": "Heartwarming",
+    "artist": "Kevin MacLeod",
+    "style": "温暖",
+    "cue": "成长与收尾",
+    "key": "F# major",
+    "windows": [
+      [
+        12.955,
+        "F# major"
+      ],
+      [
+        34.548,
+        "F# major"
+      ],
+      [
+        47.974,
+        "F# major"
+      ]
+    ],
+    "bpm": "82",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-heartwarming.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100207"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-nothing-broken",
+    "title": "Nothing Broken",
+    "artist": "Kevin MacLeod",
+    "style": "温暖",
+    "cue": "成长与收尾",
+    "key": null,
+    "windows": [
+      [
+        29.871,
+        "G major"
+      ],
+      [
+        79.656,
+        "C major"
+      ],
+      [
+        126.122,
+        "C major"
+      ]
+    ],
+    "bpm": "158",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-nothing-broken.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100509"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-adding-the-sun",
+    "title": "Adding the Sun",
+    "artist": "Kevin MacLeod",
+    "style": "温暖",
+    "cue": "成长与收尾",
+    "key": "C major",
+    "windows": [
+      [
+        31.685,
+        "C major"
+      ],
+      [
+        84.493,
+        "C major"
+      ],
+      [
+        133.78,
+        "C major"
+      ]
+    ],
+    "bpm": "90",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-adding-the-sun.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900041"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-senbazuru",
+    "title": "Senbazuru",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": null,
+    "windows": [
+      [
+        16.92,
+        "E minor"
+      ],
+      [
+        45.12,
+        "E minor"
+      ],
+      [
+        70.0,
+        "G major"
+      ]
+    ],
+    "bpm": "48",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-senbazuru.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100821"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-winter-reflections",
+    "title": "Winter Reflections",
+    "artist": "Kevin MacLeod",
+    "style": "沉思",
+    "cue": "反思和回忆",
+    "key": null,
+    "windows": [
+      [
+        25.56,
+        "D minor"
+      ],
+      [
+        68.16,
+        "C major"
+      ],
+      [
+        107.92,
+        "G major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-winter-reflections.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100580"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-deliberate-thought",
+    "title": "Deliberate Thought",
+    "artist": "Kevin MacLeod",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": "A major",
+    "windows": [
+      [
+        31.93,
+        "A major"
+      ],
+      [
+        85.148,
+        "A major"
+      ],
+      [
+        134.817,
+        "A major"
+      ]
+    ],
+    "bpm": "69",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-deliberate-thought.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100261"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-windswept",
+    "title": "Windswept",
+    "artist": "Kevin MacLeod",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": null,
+    "windows": [
+      [
+        37.492,
+        "B major"
+      ],
+      [
+        99.98,
+        "E major"
+      ],
+      [
+        158.301,
+        "E major"
+      ]
+    ],
+    "bpm": "79",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-windswept.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100757"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-exit-the-premises",
+    "title": "Exit the Premises",
+    "artist": "Kevin MacLeod",
+    "style": "摇滚",
+    "cue": "强节奏展示",
+    "key": "E minor",
+    "windows": [
+      [
+        37.8,
+        "E minor"
+      ],
+      [
+        100.8,
+        "E minor"
+      ],
+      [
+        159.6,
+        "E minor"
+      ]
+    ],
+    "bpm": "128",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-exit-the-premises.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500029"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-andreas-theme",
+    "title": "Andreas Theme",
+    "artist": "Kevin MacLeod",
+    "style": "电子",
+    "cue": "科技与产品演示",
+    "key": "D minor",
+    "windows": [
+      [
+        39.12,
+        "D minor"
+      ],
+      [
+        104.32,
+        "D minor"
+      ],
+      [
+        165.173,
+        "D minor"
+      ]
+    ],
+    "bpm": "90",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-andreas-theme.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700080"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-basement-floor",
+    "title": "Basement Floor",
+    "artist": "Kevin MacLeod",
+    "style": "电子",
+    "cue": "科技与产品演示",
+    "key": "D major",
+    "windows": [
+      [
+        19.099,
+        "D major"
+      ],
+      [
+        50.931,
+        "D major"
+      ],
+      [
+        80.64,
+        "D major"
+      ]
+    ],
+    "bpm": "98",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-basement-floor.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100538"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-one-sly-move",
+    "title": "One Sly Move",
+    "artist": "Kevin MacLeod",
+    "style": "律动",
+    "cue": "步骤推进",
+    "key": null,
+    "windows": [
+      [
+        29.103,
+        "G minor"
+      ],
+      [
+        77.608,
+        "C minor"
+      ],
+      [
+        122.88,
+        "C minor"
+      ]
+    ],
+    "bpm": "95",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-one-sly-move.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100521"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-voxel-revolution",
+    "title": "Voxel Revolution",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": "F# minor",
+    "windows": [
+      [
+        23.37,
+        "F# minor"
+      ],
+      [
+        62.321,
+        "F# minor"
+      ],
+      [
+        98.675,
+        "F# minor"
+      ]
+    ],
+    "bpm": "122",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-voxel-revolution.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000025"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-itty-bitty-8-bit",
+    "title": "Itty Bitty 8 Bit",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": null,
+    "windows": [
+      [
+        34.877,
+        "D major"
+      ],
+      [
+        93.005,
+        "E minor"
+      ],
+      [
+        147.259,
+        "E major"
+      ]
+    ],
+    "bpm": "108",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-itty-bitty-8-bit.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100764"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-takeover-of-the-8-bit-synths",
+    "title": "Takeover of the 8-bit Synths",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": null,
+    "windows": [
+      [
+        38.4,
+        "G major"
+      ],
+      [
+        102.4,
+        "D major"
+      ],
+      [
+        162.133,
+        "G major"
+      ]
+    ],
+    "bpm": "90",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-takeover-of-the-8-bit-synths.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100461"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-level-up",
+    "title": "Level Up",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": null,
+    "windows": [
+      [
+        39.411,
+        "G minor"
+      ],
+      [
+        105.095,
+        "D minor"
+      ],
+      [
+        166.4,
+        "G minor"
+      ]
+    ],
+    "bpm": "114",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-level-up.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500023"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-c-funk",
+    "title": "C-Funk",
+    "artist": "Kevin MacLeod",
+    "style": "放克",
+    "cue": "操作快剪",
+    "key": null,
+    "windows": [
+      [
+        30.646,
+        "E minor"
+      ],
+      [
+        81.723,
+        "E minor"
+      ],
+      [
+        129.395,
+        "F minor"
+      ]
+    ],
+    "bpm": "117",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-c-funk.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100001"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-stealth-groover",
+    "title": "Stealth Groover",
+    "artist": "Kevin MacLeod",
+    "style": "放克",
+    "cue": "操作快剪",
+    "key": "C major",
+    "windows": [
+      [
+        36.0,
+        "C major"
+      ],
+      [
+        96.0,
+        "C major"
+      ],
+      [
+        152.0,
+        "C major"
+      ]
+    ],
+    "bpm": "68",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-stealth-groover.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100690"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-kings-of-tara",
+    "title": "Kings of Tara",
+    "artist": "Kevin MacLeod",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": "E minor",
+    "windows": [
+      [
+        39.868,
+        "E minor"
+      ],
+      [
+        106.315,
+        "E minor"
+      ],
+      [
+        168.332,
+        "E minor"
+      ]
+    ],
+    "bpm": "94",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-kings-of-tara.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500071"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-your-call",
+    "title": "Your Call",
+    "artist": "Kevin MacLeod",
+    "style": "轻松",
+    "cue": "日常口播",
+    "key": null,
+    "windows": [
+      [
+        40.32,
+        "G minor"
+      ],
+      [
+        107.52,
+        "G minor"
+      ],
+      [
+        170.24,
+        "C major"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-your-call.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500010"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-zazie",
+    "title": "Zazie",
+    "artist": "Kevin MacLeod",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": null,
+    "windows": [
+      [
+        38.4,
+        "E minor"
+      ],
+      [
+        102.4,
+        "E major"
+      ],
+      [
+        162.133,
+        "E minor"
+      ]
+    ],
+    "bpm": "90",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-zazie.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700062"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-vicious",
+    "title": "Vicious",
+    "artist": "Kevin MacLeod",
+    "style": "紧张",
+    "cue": "冲突或挑战升级",
+    "key": null,
+    "windows": [
+      [
+        40.5,
+        "E minor"
+      ],
+      [
+        108.0,
+        "F minor"
+      ],
+      [
+        171.0,
+        "F minor"
+      ]
+    ],
+    "bpm": "80",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-vicious.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600026"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-private-eye",
+    "title": "Private Eye",
+    "artist": "Kevin MacLeod",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": "G major",
+    "windows": [
+      [
+        13.653,
+        "G major"
+      ],
+      [
+        36.407,
+        "G major"
+      ],
+      [
+        51.849,
+        "G major"
+      ]
+    ],
+    "bpm": "132",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-private-eye.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100767"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-cool-blast",
+    "title": "Cool Blast",
+    "artist": "Kevin MacLeod",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": "E minor",
+    "windows": [
+      [
+        13.779,
+        "E minor"
+      ],
+      [
+        36.743,
+        "E minor"
+      ],
+      [
+        52.548,
+        "E minor"
+      ]
+    ],
+    "bpm": "124",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-cool-blast.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100281"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-rock-hybrid",
+    "title": "Rock Hybrid",
+    "artist": "Kevin MacLeod",
+    "style": "摇滚",
+    "cue": "强节奏展示",
+    "key": "G major",
+    "windows": [
+      [
+        23.462,
+        "G major"
+      ],
+      [
+        62.565,
+        "G major"
+      ],
+      [
+        99.062,
+        "G major"
+      ]
+    ],
+    "bpm": "116",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-rock-hybrid.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100094"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-highlight-reel",
+    "title": "Highlight Reel",
+    "artist": "Kevin MacLeod",
+    "style": "摇滚",
+    "cue": "强节奏展示",
+    "key": null,
+    "windows": [
+      [
+        31.673,
+        "C major"
+      ],
+      [
+        84.461,
+        "C minor"
+      ],
+      [
+        133.73,
+        "C minor"
+      ]
+    ],
+    "bpm": "90",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-highlight-reel.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100205"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-delay-rock",
+    "title": "Delay Rock",
+    "artist": "Kevin MacLeod",
+    "style": "摇滚",
+    "cue": "强节奏展示",
+    "key": "E minor",
+    "windows": [
+      [
+        32.22,
+        "E minor"
+      ],
+      [
+        85.921,
+        "E minor"
+      ],
+      [
+        136.041,
+        "E minor"
+      ]
+    ],
+    "bpm": "112",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-delay-rock.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100262"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-hotrock",
+    "title": "Hotrock",
+    "artist": "Kevin MacLeod",
+    "style": "摇滚",
+    "cue": "强节奏展示",
+    "key": null,
+    "windows": [
+      [
+        36.836,
+        "E minor"
+      ],
+      [
+        98.23,
+        "E minor"
+      ],
+      [
+        155.531,
+        "F minor"
+      ]
+    ],
+    "bpm": "124",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-hotrock.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100201"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-hidden-wonders",
+    "title": "Hidden Wonders",
+    "artist": "Kevin MacLeod",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": "C major",
+    "windows": [
+      [
+        32.328,
+        "C major"
+      ],
+      [
+        86.208,
+        "C major"
+      ],
+      [
+        136.496,
+        "C major"
+      ]
+    ],
+    "bpm": "75",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-hidden-wonders.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-disco-medusae",
+    "title": "Disco Medusae",
+    "artist": "Kevin MacLeod",
+    "style": "舞曲",
+    "cue": "卡点快剪",
+    "key": "D major",
+    "windows": [
+      [
+        39.819,
+        "D major"
+      ],
+      [
+        106.184,
+        "D major"
+      ],
+      [
+        168.125,
+        "D major"
+      ]
+    ],
+    "bpm": "115",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-disco-medusae.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500041"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-overcast",
+    "title": "Overcast",
+    "artist": "Kevin MacLeod",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": null,
+    "windows": [
+      [
+        41.04,
+        "G minor"
+      ],
+      [
+        109.44,
+        "F minor"
+      ],
+      [
+        173.28,
+        "G minor"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-overcast.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200002"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-adeste-fideles-shorter",
+    "title": "Adeste Fideles (Shorter)",
+    "artist": "Kevin MacLeod",
+    "style": "节庆",
+    "cue": "节日场景",
+    "key": null,
+    "windows": [
+      [
+        15.269,
+        "A major"
+      ],
+      [
+        40.717,
+        "F# minor"
+      ],
+      [
+        60.827,
+        "D major"
+      ]
+    ],
+    "bpm": "105",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-adeste-fideles-shorter.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100022"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-cattails",
+    "title": "Cattails",
+    "artist": "Kevin MacLeod",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": null,
+    "windows": [
+      [
+        28.613,
+        "F# minor"
+      ],
+      [
+        76.301,
+        "F# minor"
+      ],
+      [
+        120.81,
+        "D major"
+      ]
+    ],
+    "bpm": "77",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-cattails.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100743"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-southern-gothic",
+    "title": "Southern Gothic",
+    "artist": "Kevin MacLeod",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": "G minor",
+    "windows": [
+      [
+        26.486,
+        "G minor"
+      ],
+      [
+        70.629,
+        "G minor"
+      ],
+      [
+        111.829,
+        "G minor"
+      ]
+    ],
+    "bpm": "126",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-southern-gothic.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300004"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-glitter-blast",
+    "title": "Glitter Blast",
+    "artist": "Kevin MacLeod",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": "G major",
+    "windows": [
+      [
+        31.995,
+        "G major"
+      ],
+      [
+        85.32,
+        "G major"
+      ],
+      [
+        135.09,
+        "G major"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-glitter-blast.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900001"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-folk-round",
+    "title": "Folk Round",
+    "artist": "Kevin MacLeod",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": "D minor",
+    "windows": [
+      [
+        33.061,
+        "D minor"
+      ],
+      [
+        88.163,
+        "D minor"
+      ],
+      [
+        139.592,
+        "D minor"
+      ]
+    ],
+    "bpm": "98",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-folk-round.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100357"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ghost-dance",
+    "title": "Ghost Dance",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        13.187,
+        "D minor"
+      ],
+      [
+        35.165,
+        "D minor"
+      ],
+      [
+        49.261,
+        "D major"
+      ]
+    ],
+    "bpm": "67",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ghost-dance.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100573"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-classic-horror-2",
+    "title": "Classic Horror 2",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": "D minor",
+    "windows": [
+      [
+        13.536,
+        "D minor"
+      ],
+      [
+        36.096,
+        "D minor"
+      ],
+      [
+        51.201,
+        "D minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-classic-horror-2.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100470"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-wagner-bridal-chorus-piano",
+    "title": "Wagner Bridal Chorus - piano",
+    "artist": "Kevin MacLeod",
+    "style": "钢琴",
+    "cue": "自白与回望",
+    "key": "A# major",
+    "windows": [
+      [
+        18.428,
+        "A# major"
+      ],
+      [
+        49.142,
+        "A# major"
+      ],
+      [
+        77.809,
+        "A# major"
+      ]
+    ],
+    "bpm": "60",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-wagner-bridal-chorus-piano.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100022"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-meditation-impromptu-01",
+    "title": "Meditation Impromptu 01",
+    "artist": "Kevin MacLeod",
+    "style": "钢琴",
+    "cue": "自白与回望",
+    "key": null,
+    "windows": [
+      [
+        38.308,
+        "C# major"
+      ],
+      [
+        102.153,
+        "C# major"
+      ],
+      [
+        161.743,
+        "G# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-meditation-impromptu-01.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100163"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ghost-processional",
+    "title": "Ghost Processional",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        18.724,
+        "G major"
+      ],
+      [
+        49.931,
+        "G major"
+      ],
+      [
+        79.058,
+        "G minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ghost-processional.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100219"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ghost-processional-digitally-processed",
+    "title": "Ghost Processional (digitally processed)",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        19.147,
+        "G major"
+      ],
+      [
+        51.06,
+        "G major"
+      ],
+      [
+        80.845,
+        "G minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ghost-processional-digitally-processed.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100220"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-texture-for-violincello-and-pianoforte-no-2",
+    "title": "Texture for Violincello and Pianoforte No. 2",
+    "artist": "Kevin MacLeod",
+    "style": "古典",
+    "cue": "人物与时代背景",
+    "key": null,
+    "windows": [
+      [
+        33.12,
+        "B major"
+      ],
+      [
+        88.32,
+        "B major"
+      ],
+      [
+        139.84,
+        "E major"
+      ]
+    ],
+    "bpm": "55",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-texture-for-violincello-and-pianoforte-no-2.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100505"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-march-of-the-spoons",
+    "title": "March of the Spoons",
+    "artist": "Kevin MacLeod",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": "G minor",
+    "windows": [
+      [
+        33.544,
+        "G minor"
+      ],
+      [
+        89.449,
+        "G minor"
+      ],
+      [
+        141.628,
+        "G minor"
+      ]
+    ],
+    "bpm": "85",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-march-of-the-spoons.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700008"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-at-launch",
+    "title": "At Launch",
+    "artist": "Kevin MacLeod",
+    "style": "史诗",
+    "cue": "大事件与高潮",
+    "key": null,
+    "windows": [
+      [
+        33.311,
+        "G minor"
+      ],
+      [
+        88.828,
+        "G major"
+      ],
+      [
+        140.645,
+        "G minor"
+      ]
+    ],
+    "bpm": "102",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-at-launch.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100539"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-exciting-trailer",
+    "title": "Exciting Trailer",
+    "artist": "Kevin MacLeod",
+    "style": "史诗",
+    "cue": "大事件与高潮",
+    "key": null,
+    "windows": [
+      [
+        13.5,
+        "C minor"
+      ],
+      [
+        36.0,
+        "G minor"
+      ],
+      [
+        51.0,
+        "C minor"
+      ]
+    ],
+    "bpm": "180",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-exciting-trailer.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100494"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-egmont-overture-finale",
+    "title": "Egmont Overture Finale",
+    "artist": "Kevin MacLeod",
+    "style": "古典",
+    "cue": "人物与时代背景",
+    "key": "C major",
+    "windows": [
+      [
+        18.678,
+        "C major"
+      ],
+      [
+        49.807,
+        "C major"
+      ],
+      [
+        78.862,
+        "C major"
+      ]
+    ],
+    "bpm": "150",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-egmont-overture-finale.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200070"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-hall-of-the-mountain-king",
+    "title": "Hall of the Mountain King",
+    "artist": "Kevin MacLeod",
+    "style": "古典",
+    "cue": "人物与时代背景",
+    "key": null,
+    "windows": [
+      [
+        27.524,
+        "F# minor"
+      ],
+      [
+        73.398,
+        "F# minor"
+      ],
+      [
+        116.213,
+        "F# major"
+      ]
+    ],
+    "bpm": "160",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-hall-of-the-mountain-king.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200072"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-too-cool",
+    "title": "Too Cool",
+    "artist": "Kevin MacLeod",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": null,
+    "windows": [
+      [
+        32.67,
+        "F minor"
+      ],
+      [
+        87.12,
+        "E minor"
+      ],
+      [
+        137.94,
+        "F minor"
+      ]
+    ],
+    "bpm": "80",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-too-cool.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600068"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ibn-al-noor",
+    "title": "Ibn Al-Noor",
+    "artist": "Kevin MacLeod",
+    "style": "民族",
+    "cue": "地域文化",
+    "key": "G major",
+    "windows": [
+      [
+        39.269,
+        "G major"
+      ],
+      [
+        104.717,
+        "G major"
+      ],
+      [
+        165.802,
+        "G major"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ibn-al-noor.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100706"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-the-other-side-of-the-door",
+    "title": "The Other Side of the Door",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        30.195,
+        "D minor"
+      ],
+      [
+        80.519,
+        "D major"
+      ],
+      [
+        127.489,
+        "D minor"
+      ]
+    ],
+    "bpm": "95",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-the-other-side-of-the-door.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100744"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ave-marimba",
+    "title": "Ave Marimba",
+    "artist": "Kevin MacLeod",
+    "style": "民族",
+    "cue": "地域文化",
+    "key": null,
+    "windows": [
+      [
+        30.549,
+        "G major"
+      ],
+      [
+        81.463,
+        "D major"
+      ],
+      [
+        128.983,
+        "G major"
+      ]
+    ],
+    "bpm": "70",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ave-marimba.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700024"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-finding-movement",
+    "title": "Finding Movement",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": null,
+    "windows": [
+      [
+        20.88,
+        "E minor"
+      ],
+      [
+        55.68,
+        "G major"
+      ],
+      [
+        88.16,
+        "G major"
+      ]
+    ],
+    "bpm": "70",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-finding-movement.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100693"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-ripples",
+    "title": "Ripples",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": null,
+    "windows": [
+      [
+        36.967,
+        "G major"
+      ],
+      [
+        98.58,
+        "G major"
+      ],
+      [
+        156.085,
+        "C major"
+      ]
+    ],
+    "bpm": "57",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-ripples.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100691"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-shenyang",
+    "title": "Shenyang",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": "A major",
+    "windows": [
+      [
+        27.249,
+        "A major"
+      ],
+      [
+        72.665,
+        "A major"
+      ],
+      [
+        115.052,
+        "A major"
+      ]
+    ],
+    "bpm": "130",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-shenyang.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600066"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-monkoto",
+    "title": "Monkoto",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": "A major",
+    "windows": [
+      [
+        13.708,
+        "A major"
+      ],
+      [
+        36.555,
+        "A major"
+      ],
+      [
+        52.157,
+        "A major"
+      ]
+    ],
+    "bpm": "156",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-monkoto.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100432"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-bossabossa",
+    "title": "BossaBossa",
+    "artist": "Kevin MacLeod",
+    "style": "拉丁",
+    "cue": "旅途与明快转场",
+    "key": "C major",
+    "windows": [
+      [
+        30.101,
+        "C major"
+      ],
+      [
+        80.268,
+        "C major"
+      ],
+      [
+        127.091,
+        "C major"
+      ]
+    ],
+    "bpm": "77",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-bossabossa.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600055"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-carnivale-intrigue",
+    "title": "Carnivale Intrigue",
+    "artist": "Kevin MacLeod",
+    "style": "拉丁",
+    "cue": "旅途与明快转场",
+    "key": "E minor",
+    "windows": [
+      [
+        35.924,
+        "E minor"
+      ],
+      [
+        95.798,
+        "E minor"
+      ],
+      [
+        151.68,
+        "E minor"
+      ]
+    ],
+    "bpm": "95",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-carnivale-intrigue.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500028"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-no-frills-salsa-alternate",
+    "title": "No Frills Salsa - Alternate",
+    "artist": "Kevin MacLeod",
+    "style": "拉丁",
+    "cue": "旅途与明快转场",
+    "key": "C major",
+    "windows": [
+      [
+        15.8,
+        "C major"
+      ],
+      [
+        42.132,
+        "C major"
+      ],
+      [
+        63.775,
+        "C major"
+      ]
+    ],
+    "bpm": "144",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-no-frills-salsa-alternate.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100134"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-no-frills-salsa",
+    "title": "No Frills Salsa",
+    "artist": "Kevin MacLeod",
+    "style": "拉丁",
+    "cue": "旅途与明快转场",
+    "key": null,
+    "windows": [
+      [
+        30.104,
+        "G major"
+      ],
+      [
+        80.276,
+        "C major"
+      ],
+      [
+        127.104,
+        "C major"
+      ]
+    ],
+    "bpm": "144",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-no-frills-salsa.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100133"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-mountain-emperor",
+    "title": "Mountain Emperor",
+    "artist": "Kevin MacLeod",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": "F minor",
+    "windows": [
+      [
+        36.0,
+        "F minor"
+      ],
+      [
+        96.0,
+        "F minor"
+      ],
+      [
+        152.0,
+        "F minor"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-mountain-emperor.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700012"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-miami-nights-extended-theme",
+    "title": "Miami Nights - Extended Theme",
+    "artist": "Kevin MacLeod",
+    "style": "复古",
+    "cue": "旧设备与年代回忆",
+    "key": null,
+    "windows": [
+      [
+        36.206,
+        "C minor"
+      ],
+      [
+        96.549,
+        "C minor"
+      ],
+      [
+        152.869,
+        "G minor"
+      ]
+    ],
+    "bpm": "105",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-miami-nights-extended-theme.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700078"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-impact-moderato",
+    "title": "Impact Moderato",
+    "artist": "Kevin MacLeod",
+    "style": "律动",
+    "cue": "步骤推进",
+    "key": null,
+    "windows": [
+      [
+        13.608,
+        "E minor"
+      ],
+      [
+        36.288,
+        "E minor"
+      ],
+      [
+        51.6,
+        "G minor"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-impact-moderato.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618"
+  },
+  {
+    "id": "MAT-20261217-bulk-kevin-bump-in-the-night",
+    "title": "Bump in the Night",
+    "artist": "Kevin MacLeod",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        20.068,
+        "E minor"
+      ],
+      [
+        53.515,
+        "G minor"
+      ],
+      [
+        84.731,
+        "F minor"
+      ]
+    ],
+    "bpm": "113",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-kevin-bump-in-the-night.mp3",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100789"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-one",
+    "title": "Cylinder One",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        31.711,
+        "C# major"
+      ],
+      [
+        84.562,
+        "C# major"
+      ],
+      [
+        133.889,
+        "G# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-one.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-two",
+    "title": "Cylinder Two",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "C major",
+    "windows": [
+      [
+        41.019,
+        "C major"
+      ],
+      [
+        109.383,
+        "C major"
+      ],
+      [
+        173.189,
+        "C major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-two.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-three",
+    "title": "Cylinder Three",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        29.947,
+        "D# major"
+      ],
+      [
+        79.858,
+        "D# major"
+      ],
+      [
+        126.442,
+        "G minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-three.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-four",
+    "title": "Cylinder Four",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        31.819,
+        "B major"
+      ],
+      [
+        84.851,
+        "E major"
+      ],
+      [
+        134.348,
+        "B major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-four.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-five",
+    "title": "Cylinder Five",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        31.247,
+        "A# minor"
+      ],
+      [
+        83.324,
+        "D# major"
+      ],
+      [
+        131.93,
+        "D# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-five.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-six",
+    "title": "Cylinder Six",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "D# major",
+    "windows": [
+      [
+        19.026,
+        "D# major"
+      ],
+      [
+        50.735,
+        "D# major"
+      ],
+      [
+        80.33,
+        "D# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-six.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-eight",
+    "title": "Cylinder Eight",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        61.01,
+        "G# major"
+      ],
+      [
+        162.692,
+        "F minor"
+      ],
+      [
+        257.596,
+        "C# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-eight.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cylinder-nine",
+    "title": "Cylinder Nine",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "F minor",
+    "windows": [
+      [
+        58.121,
+        "F minor"
+      ],
+      [
+        154.99,
+        "F minor"
+      ],
+      [
+        245.401,
+        "F minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cylinder-nine.m4a",
+    "source": "https://chriszabriskie.com/cylinders/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-heliograph",
+    "title": "Heliograph",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        61.114,
+        "B major"
+      ],
+      [
+        162.971,
+        "A major"
+      ],
+      [
+        258.037,
+        "A major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-heliograph.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-candlepower",
+    "title": "Candlepower",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "F# major",
+    "windows": [
+      [
+        61.231,
+        "F# major"
+      ],
+      [
+        163.283,
+        "F# major"
+      ],
+      [
+        258.531,
+        "F# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-candlepower.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-cgi-snake",
+    "title": "CGI Snake",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "C# major",
+    "windows": [
+      [
+        70.359,
+        "C# major"
+      ],
+      [
+        187.625,
+        "C# major"
+      ],
+      [
+        297.072,
+        "C# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-cgi-snake.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-wonder-cycle",
+    "title": "Wonder Cycle",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        62.28,
+        "A# major"
+      ],
+      [
+        166.08,
+        "D# major"
+      ],
+      [
+        262.96,
+        "A# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-wonder-cycle.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-oxygen-garden",
+    "title": "Oxygen Garden",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": "C# major",
+    "windows": [
+      [
+        65.381,
+        "C# major"
+      ],
+      [
+        174.35,
+        "C# major"
+      ],
+      [
+        276.055,
+        "C# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-oxygen-garden.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-divider",
+    "title": "Divider",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        36.325,
+        "D# major"
+      ],
+      [
+        96.866,
+        "D# major"
+      ],
+      [
+        153.372,
+        "G# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-divider.m4a",
+    "source": "https://chriszabriskie.com/divider/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-the-temperature-of-the-air-on-the-bow-of-the-kaleetan",
+    "title": "The Temperature of the Air on the Bow of the Kaleetan",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        47.555,
+        "G# major"
+      ],
+      [
+        126.814,
+        "C# major"
+      ],
+      [
+        200.789,
+        "G# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-the-temperature-of-the-air-on-the-bow-of-the-kaleetan.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-john-stockton-slow-drag",
+    "title": "John Stockton Slow Drag",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        51.033,
+        "D minor"
+      ],
+      [
+        136.088,
+        "D minor"
+      ],
+      [
+        215.472,
+        "F major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-john-stockton-slow-drag.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-there-s-probably-no-time",
+    "title": "There's Probably No Time",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        56.174,
+        "G# minor"
+      ],
+      [
+        149.797,
+        "F minor"
+      ],
+      [
+        237.178,
+        "F minor"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-there-s-probably-no-time.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-nirvanavevo",
+    "title": "NirvanaVEVO",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        34.423,
+        "C major"
+      ],
+      [
+        91.795,
+        "C major"
+      ],
+      [
+        145.342,
+        "G major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-nirvanavevo.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-the-49th-street-galleria",
+    "title": "The 49th Street Galleria",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        42.519,
+        "G minor"
+      ],
+      [
+        113.384,
+        "G minor"
+      ],
+      [
+        179.525,
+        "D# major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-the-49th-street-galleria.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-chris-that-kid-in-fourth-grade-who-really-liked-the-denver-broncos",
+    "title": "That Kid in Fourth Grade Who Really Liked the Denver Broncos",
+    "artist": "Chris Zabriskie",
+    "style": "纪录片氛围",
+    "cue": "长叙述与慢镜头",
+    "key": null,
+    "windows": [
+      [
+        47.409,
+        "B minor"
+      ],
+      [
+        126.424,
+        "D major"
+      ],
+      [
+        200.172,
+        "D major"
+      ]
+    ],
+    "bpm": null,
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-chris-that-kid-in-fourth-grade-who-really-liked-the-denver-broncos.m4a",
+    "source": "https://chriszabriskie.com/uvp/"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-all-the-tea-in-china",
+    "title": "All The Tea In China",
+    "artist": "Shane Ivers",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": null,
+    "windows": [
+      [
+        28.83,
+        "G# major"
+      ],
+      [
+        76.881,
+        "C# major"
+      ],
+      [
+        121.728,
+        "G# major"
+      ]
+    ],
+    "bpm": "83",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-all-the-tea-in-china.mp3",
+    "source": "https://www.silvermansound.com/free-music/all-the-tea-in-china"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-monsieur-miaow",
+    "title": "Monsieur Miaow",
+    "artist": "Shane Ivers",
+    "style": "喜剧",
+    "cue": "调侃或翻车",
+    "key": null,
+    "windows": [
+      [
+        41.464,
+        "C major"
+      ],
+      [
+        110.571,
+        "C major"
+      ],
+      [
+        175.071,
+        "E minor"
+      ]
+    ],
+    "bpm": "98",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-monsieur-miaow.mp3",
+    "source": "https://www.silvermansound.com/free-music/monsieur-miaow"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-precious-memories",
+    "title": "Precious Memories",
+    "artist": "Shane Ivers",
+    "style": "钢琴",
+    "cue": "自白与回望",
+    "key": "C major",
+    "windows": [
+      [
+        42.98,
+        "C major"
+      ],
+      [
+        114.613,
+        "C major"
+      ],
+      [
+        181.471,
+        "C major"
+      ]
+    ],
+    "bpm": "85",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-precious-memories.mp3",
+    "source": "https://www.silvermansound.com/free-music/precious-memories"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-imperial-china-cinematic",
+    "title": "Imperial China Cinematic",
+    "artist": "Shane Ivers",
+    "style": "东方",
+    "cue": "历史文化片段",
+    "key": null,
+    "windows": [
+      [
+        36.288,
+        "G major"
+      ],
+      [
+        96.768,
+        "G major"
+      ],
+      [
+        153.216,
+        "E minor"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-imperial-china-cinematic.mp3",
+    "source": "https://www.silvermansound.com/free-music/imperial-china-cinematic"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-tea-bag-rag",
+    "title": "Tea Bag Rag",
+    "artist": "Shane Ivers",
+    "style": "爵士",
+    "cue": "松弛的工作日常",
+    "key": "G major",
+    "windows": [
+      [
+        20.4,
+        "G major"
+      ],
+      [
+        54.4,
+        "G major"
+      ],
+      [
+        86.133,
+        "G major"
+      ]
+    ],
+    "bpm": "180",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-tea-bag-rag.mp3",
+    "source": "https://www.silvermansound.com/free-music/tea-bag-rag"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-al-andalus",
+    "title": "Al Andalus",
+    "artist": "Shane Ivers",
+    "style": "民族",
+    "cue": "地域文化",
+    "key": "E minor",
+    "windows": [
+      [
+        36.649,
+        "E minor"
+      ],
+      [
+        97.729,
+        "E minor"
+      ],
+      [
+        154.738,
+        "E minor"
+      ]
+    ],
+    "bpm": "136",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-al-andalus.mp3",
+    "source": "https://www.silvermansound.com/free-music/al-andalus"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-the-rise-of-heroes",
+    "title": "The Rise Of Heroes",
+    "artist": "Shane Ivers",
+    "style": "史诗",
+    "cue": "大事件与高潮",
+    "key": null,
+    "windows": [
+      [
+        36.18,
+        "G major"
+      ],
+      [
+        96.48,
+        "E minor"
+      ],
+      [
+        152.76,
+        "G major"
+      ]
+    ],
+    "bpm": "80",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-the-rise-of-heroes.mp3",
+    "source": "https://www.silvermansound.com/free-music/the-rise-of-heroes"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-back-to-cool",
+    "title": "Back To Cool",
+    "artist": "Shane Ivers",
+    "style": "放克",
+    "cue": "操作快剪",
+    "key": "E minor",
+    "windows": [
+      [
+        27.415,
+        "E minor"
+      ],
+      [
+        73.108,
+        "E minor"
+      ],
+      [
+        115.754,
+        "E minor"
+      ]
+    ],
+    "bpm": "104",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-back-to-cool.mp3",
+    "source": "https://www.silvermansound.com/free-music/back-to-cool"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-building-inspiration",
+    "title": "Building Inspiration",
+    "artist": "Shane Ivers",
+    "style": "电子",
+    "cue": "科技与产品演示",
+    "key": "C# major",
+    "windows": [
+      [
+        38.323,
+        "C# major"
+      ],
+      [
+        102.194,
+        "C# major"
+      ],
+      [
+        161.806,
+        "C# major"
+      ]
+    ],
+    "bpm": "124",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-building-inspiration.mp3",
+    "source": "https://www.silvermansound.com/free-music/building-inspiration"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-breathe",
+    "title": "Breathe",
+    "artist": "Shane Ivers",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": "F# minor",
+    "windows": [
+      [
+        36.864,
+        "F# minor"
+      ],
+      [
+        98.304,
+        "F# minor"
+      ],
+      [
+        155.648,
+        "F# minor"
+      ]
+    ],
+    "bpm": "150",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-breathe.mp3",
+    "source": "https://www.silvermansound.com/free-music/breathe"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-chasing-tales",
+    "title": "Chasing Tales",
+    "artist": "Shane Ivers",
+    "style": "游戏",
+    "cue": "复古电脑与小游戏",
+    "key": "E minor",
+    "windows": [
+      [
+        77.423,
+        "E minor"
+      ],
+      [
+        206.462,
+        "E minor"
+      ],
+      [
+        326.899,
+        "E minor"
+      ]
+    ],
+    "bpm": "77",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-chasing-tales.mp3",
+    "source": "https://www.silvermansound.com/free-music/chasing-tales"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-robotertanz",
+    "title": "Robotertanz",
+    "artist": "Shane Ivers",
+    "style": "舞曲",
+    "cue": "卡点快剪",
+    "key": null,
+    "windows": [
+      [
+        40.184,
+        "D minor"
+      ],
+      [
+        107.156,
+        "D minor"
+      ],
+      [
+        169.664,
+        "C major"
+      ]
+    ],
+    "bpm": "140",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-robotertanz.mp3",
+    "source": "https://www.silvermansound.com/free-music/robotertanz"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-vhs-dreams",
+    "title": "VHS Dreams",
+    "artist": "Shane Ivers",
+    "style": "复古",
+    "cue": "旧设备与年代回忆",
+    "key": null,
+    "windows": [
+      [
+        32.149,
+        "D major"
+      ],
+      [
+        85.73,
+        "G major"
+      ],
+      [
+        135.74,
+        "D major"
+      ]
+    ],
+    "bpm": "86",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-vhs-dreams.mp3",
+    "source": "https://www.silvermansound.com/free-music/vhs-dreams"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-moments",
+    "title": "Moments",
+    "artist": "Shane Ivers",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": null,
+    "windows": [
+      [
+        26.568,
+        "G major"
+      ],
+      [
+        70.848,
+        "D major"
+      ],
+      [
+        112.176,
+        "G major"
+      ]
+    ],
+    "bpm": "100",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-moments.mp3",
+    "source": "https://www.silvermansound.com/free-music/moments"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-observe",
+    "title": "Observe",
+    "artist": "Shane Ivers",
+    "style": "氛围",
+    "cue": "思考与空镜",
+    "key": null,
+    "windows": [
+      [
+        218.25,
+        "D# major"
+      ],
+      [
+        582.0,
+        "C major"
+      ],
+      [
+        921.5,
+        "D# major"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-observe.mp3",
+    "source": "https://www.silvermansound.com/free-music/observe"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-overlander",
+    "title": "Overlander",
+    "artist": "Shane Ivers",
+    "style": "民谣",
+    "cue": "个人故事",
+    "key": "G major",
+    "windows": [
+      [
+        26.923,
+        "G major"
+      ],
+      [
+        71.794,
+        "G major"
+      ],
+      [
+        113.674,
+        "G major"
+      ]
+    ],
+    "bpm": "70",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-overlander.mp3",
+    "source": "https://www.silvermansound.com/free-music/overlander"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-pagan-cross",
+    "title": "Pagan Cross",
+    "artist": "Shane Ivers",
+    "style": "民族",
+    "cue": "地域文化",
+    "key": "D minor",
+    "windows": [
+      [
+        36.688,
+        "D minor"
+      ],
+      [
+        97.835,
+        "D minor"
+      ],
+      [
+        154.906,
+        "D minor"
+      ]
+    ],
+    "bpm": "68",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-pagan-cross.mp3",
+    "source": "https://www.silvermansound.com/free-music/pagan-cross"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-the-other-place",
+    "title": "The Other Place",
+    "artist": "Shane Ivers",
+    "style": "悬疑",
+    "cue": "提出疑问或揭示风险",
+    "key": null,
+    "windows": [
+      [
+        37.978,
+        "C major"
+      ],
+      [
+        101.275,
+        "G minor"
+      ],
+      [
+        160.352,
+        "C# minor"
+      ]
+    ],
+    "bpm": "91",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-the-other-place.mp3",
+    "source": "https://www.silvermansound.com/free-music/the-other-place"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-sports-fm",
+    "title": "Sports FM",
+    "artist": "Shane Ivers",
+    "style": "运动",
+    "cue": "挑战与冲刺",
+    "key": "G major",
+    "windows": [
+      [
+        40.86,
+        "G major"
+      ],
+      [
+        108.96,
+        "G major"
+      ],
+      [
+        172.52,
+        "G major"
+      ]
+    ],
+    "bpm": "120",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-sports-fm.mp3",
+    "source": "https://www.silvermansound.com/free-music/sports-fm"
+  },
+  {
+    "id": "MAT-20261217-bulk-shane-two-guns-one-destiny",
+    "title": "Two Guns, One Destiny",
+    "artist": "Shane Ivers",
+    "style": "电影",
+    "cue": "戏剧性揭晓",
+    "key": null,
+    "windows": [
+      [
+        43.276,
+        "D major"
+      ],
+      [
+        115.401,
+        "D minor"
+      ],
+      [
+        182.719,
+        "D major"
+      ]
+    ],
+    "bpm": "143",
+    "url": "https://github.com/cheeryeee/youiz-materials/releases/download/music-bulk-2026-12-17/MAT-20261217-bulk-shane-two-guns-one-destiny.mp3",
+    "source": "https://www.silvermansound.com/free-music/two-guns-one-destiny"
+  }
+]
