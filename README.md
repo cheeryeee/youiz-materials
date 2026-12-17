@@ -107,3 +107,7 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 ## 叙事配乐
 
 [配乐试听、署名与使用时机](audio/narrative-audio.md) · [音频索引](audio-catalog.json)
+
+## 多类型音乐扩充 · 2026-12-17
+
+[20 首音乐分类、试听与使用场景](audio/music-2026-12-17/README.md)

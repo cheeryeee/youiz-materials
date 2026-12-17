@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "collection": "youiz-personal-audio-materials",
   "description": "视频制作使用的原始口播等音频素材。完整音频存放于 GitHub Releases。",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "materials": [
     {
       "id": "MAT-20261211-ai-model-choice-narration",
@@ -2483,6 +2483,1306 @@
       "usage": {
         "scene": "收尾与回望",
         "cue": "取有推进感的一段，从最后一句后抬起，按固定片尾的起点收住。"
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-cipher",
+      "title": "Cipher",
+      "aliases": [
+        "科技律动"
+      ],
+      "tags": [
+        "背景音乐",
+        "科技律动",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3",
+        "originalFilename": "Cipher2.mp3",
+        "isrc": "USUAN1100844",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-cipher.mp3",
+        "filename": "MAT-20261217-bgm-cipher.mp3",
+        "bytes": 9252699,
+        "sha256": "d3d0614535a61d748e2fd8d5117fc4d781022a7624794802a2462d8af3fdd522",
+        "durationSeconds": 231.2,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-cipher.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "cipher-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/cipher-preview.mp3",
+        "bytes": 441666,
+        "sha256": "24b2422c143c0e1c1890712568aad5b7aedb28e6753c45049e291577567daa8a",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "科技律动",
+        "cue": "AI工具揭晓、产品能力演示",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Synths, Electric Piano, Percussion, Strings",
+        "feel": "Bright, Grooving, Uplifting",
+        "bpm": "150",
+        "description": "I've been told this is R&B, but could be a few other things. It is certainly pretty neat. Warning: Very sticky hook."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-wallpaper",
+      "title": "Wallpaper",
+      "aliases": [
+        "电子轻快"
+      ],
+      "tags": [
+        "背景音乐",
+        "电子轻快",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3",
+        "originalFilename": "Wallpaper.mp3",
+        "isrc": "USUAN1100843",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-wallpaper.mp3",
+        "filename": "MAT-20261217-bgm-wallpaper.mp3",
+        "bytes": 8804339,
+        "sha256": "9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96",
+        "durationSeconds": 220.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-wallpaper.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "wallpaper-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/wallpaper-preview.mp3",
+        "bytes": 441640,
+        "sha256": "812bd51fc093254ca761f9cf04cb483aaf5ed498956be239e83b3e5af8394d0c",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "电子轻快",
+        "cue": "轻松的工具介绍、操作过程",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Synths, Drum Kit, Guitar",
+        "feel": "Bouncy, Bright, Calming, Uplifting",
+        "bpm": "92",
+        "description": "Very very clean mix that is non-offensive on almost all fronts. Good spectral distribution - nice lows and highs. 2 catchy synth lines sort of fight for attention, leaving you to ignore them both after a while."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-easy-lemon",
+      "title": "Easy Lemon",
+      "aliases": [
+        "轻松日常"
+      ],
+      "tags": [
+        "背景音乐",
+        "轻松日常",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3",
+        "originalFilename": "Easy Lemon.mp3",
+        "isrc": "USUAN1200076",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-easy-lemon.mp3",
+        "filename": "MAT-20261217-bgm-easy-lemon.mp3",
+        "bytes": 5057420,
+        "sha256": "2486b8ecfe4575f9ab31613a2c03c2ee45e6e5280301d05b4dd7237c9e1c2531",
+        "durationSeconds": 126.311361,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-easy-lemon.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "easy-lemon-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/easy-lemon-preview.mp3",
+        "bytes": 441648,
+        "sha256": "78effba661d70491044215796dd6129243be3810db2aaa399b5f07aa34ef3765",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "轻松日常",
+        "cue": "通俗讲解、生活分享",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Guitar, Bass, Drum Kit, Celesta, Marimba",
+        "feel": "Bright, Calming, Relaxed",
+        "bpm": "82",
+        "description": "Super non-offending little piece. Takes voice-over very well. Available in several lengths."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-light-thought-var-1",
+      "title": "Light Thought var 1",
+      "aliases": [
+        "温和电钢琴"
+      ],
+      "tags": [
+        "背景音乐",
+        "温和电钢琴",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200006",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Light%20Thought%20var%201.mp3",
+        "originalFilename": "Light Thought var 1.mp3",
+        "isrc": "USUAN1200006",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-light-thought-var-1.mp3",
+        "filename": "MAT-20261217-bgm-light-thought-var-1.mp3",
+        "bytes": 6501471,
+        "sha256": "648957823d64878102177d5af952135da6f0d675e41adca5c1003333c2c9ce97",
+        "durationSeconds": 162.406009,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-light-thought-var-1.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "light-thought-var-1-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/light-thought-var-1-preview.mp3",
+        "bytes": 441656,
+        "sha256": "5672262102a394857c1dc41b2937305462f8c71a7e62b38dbc2e2aa4047232cb",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "温和电钢琴",
+        "cue": "教程说明、稳定的口播背景",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Electric Piano",
+        "feel": "Bright, Calming, Relaxed",
+        "bpm": "133",
+        "description": "This is the slower of a pair of pieces. Useful for non-obtrusive backgrounds to ads or film sequences with voice-overs. No surprises."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-dream-culture",
+      "title": "Dream Culture",
+      "aliases": [
+        "梦幻温暖"
+      ],
+      "tags": [
+        "背景音乐",
+        "梦幻温暖",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300046",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3",
+        "originalFilename": "Dream Culture.mp3",
+        "isrc": "USUAN1300046",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-dream-culture.mp3",
+        "filename": "MAT-20261217-bgm-dream-culture.mp3",
+        "bytes": 8576659,
+        "sha256": "f12cbb52bd4b92bd6cf8a343645567c119627e9cbf98108a3eb6ac2cc275ee46",
+        "durationSeconds": 214.285714,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-dream-culture.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "dream-culture-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/dream-culture-preview.mp3",
+        "bytes": 441675,
+        "sha256": "e512c9b8e0be030429f03e5c154eabe52891762fb4a264ffe756ee5ea8cddd4e",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "梦幻温暖",
+        "cue": "回忆、个人感受、柔和转场",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Piano, Percussion",
+        "feel": "Calming, Relaxed, Uplifting",
+        "bpm": "70",
+        "description": "Dreamy watery piano bits over a tight percussion with some reverse effects to add to the dreamlike state of things."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-gymnopedie-no-1",
+      "title": "Gymnopedie No. 1",
+      "aliases": [
+        "沉思钢琴"
+      ],
+      "tags": [
+        "背景音乐",
+        "沉思钢琴",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3",
+        "originalFilename": "Gymnopedie No 1.mp3",
+        "isrc": "USUAN1100787",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-gymnopedie-no-1.mp3",
+        "filename": "MAT-20261217-bgm-gymnopedie-no-1.mp3",
+        "bytes": 7487656,
+        "sha256": "8cba6bb3da51066ad39520ec218a327bb6222d8fb32bc52f28a1e90b67756f70",
+        "durationSeconds": 187.012993,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-gymnopedie-no-1.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "gymnopedie-no-1-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/gymnopedie-no-1-preview.mp3",
+        "bytes": 441707,
+        "sha256": "19606eeec13e0abd61147700785e00ee9ac87b838956bfb3d44c26b73ab9dc0d",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "沉思钢琴",
+        "cue": "思考、停顿、遗憾或回望",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Piano",
+        "feel": "Calming, Relaxed, Uplifting",
+        "bpm": "77",
+        "description": "Elegant and slightly dark, the simplicity of the piano melody is light and touching, with a feeling of pensive restraint. It is beautiful accompaniment to the close of a drama, or of a midday reverie. Composed by Erik Satie."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-sneaky-snitch",
+      "title": "Sneaky Snitch",
+      "aliases": [
+        "诙谐悬疑"
+      ],
+      "tags": [
+        "背景音乐",
+        "诙谐悬疑",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+        "originalFilename": "Sneaky Snitch.mp3",
+        "isrc": "USUAN1100772",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-sneaky-snitch.mp3",
+        "filename": "MAT-20261217-bgm-sneaky-snitch.mp3",
+        "bytes": 5466943,
+        "sha256": "db1710333d68a215277f77e4e17e1a64bf4ed38f87c70f8d0f56b16b6aa4f884",
+        "durationSeconds": 136.551723,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-sneaky-snitch.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "sneaky-snitch-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/sneaky-snitch-preview.mp3",
+        "bytes": 441633,
+        "sha256": "208b2333642e23bf055a6a7310062384abea7e1703d03bf947f8c8298a774d17",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "诙谐悬疑",
+        "cue": "小反转、偷偷操作、调侃",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Oboe, Strings, Snare Drum",
+        "feel": "Bouncy, Dark, Humorous, Mysterious",
+        "bpm": "87",
+        "description": "An oboe and a snare drum dance a tantalizing number with the whimsical plucks of a string quartet. The staccato nature of the music suggests walking on tiptoes, while the nasal notes of the oboe flits about almost imperceptibly. In the final minute, the string quartet plays a simple rhythm, before the oboe and snare drum crescendo to the finale."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-fluffing-a-duck",
+      "title": "Fluffing a Duck",
+      "aliases": [
+        "卡通喜剧"
+      ],
+      "tags": [
+        "背景音乐",
+        "卡通喜剧",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+        "originalFilename": "Fluffing a Duck.mp3",
+        "isrc": "USUAN1100768",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-fluffing-a-duck.mp3",
+        "filename": "MAT-20261217-bgm-fluffing-a-duck.mp3",
+        "bytes": 2696840,
+        "sha256": "cb23b1833c35e391de10d998d6a40cfc760565ce31d23014c86025523ca8239b",
+        "durationSeconds": 67.314375,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-fluffing-a-duck.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "fluffing-a-duck-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/fluffing-a-duck-preview.mp3",
+        "bytes": 441635,
+        "sha256": "b48f7db1712dbbea1feda06c916b3a85b46681655721b0d40e20c6b162553b7b",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "卡通喜剧",
+        "cue": "翻车、滑稽动作、短笑点",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Tuba, Flute, Trombones, Bass Clarinet, Clarinet, Percussion",
+        "feel": "Bouncy, Bright, Humorous",
+        "bpm": "122",
+        "description": "A trombone plays a humorous melody alongside timpanis and a variety of woodwind instruments. This music is suited for a short theme for a comedic piece that relies on visual jokes.  2 Small versions in one file."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-local-forecast-elevator",
+      "title": "Local Forecast - Elevator",
+      "aliases": [
+        "等待与冷幽默"
+      ],
+      "tags": [
+        "背景音乐",
+        "等待与冷幽默",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3",
+        "originalFilename": "Local Forecast - Elevator.mp3",
+        "isrc": "USUAN1300012",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-local-forecast-elevator.mp3",
+        "filename": "MAT-20261217-bgm-local-forecast-elevator.mp3",
+        "bytes": 7570404,
+        "sha256": "8c46b44e65324bc339fbbc3e770611d671f6c74a40f3ec8dd50332c082b25cc9",
+        "durationSeconds": 189.146327,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-local-forecast-elevator.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "local-forecast-elevator-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/local-forecast-elevator-preview.mp3",
+        "bytes": 441650,
+        "sha256": "7144b3cb5bddaa4a2ab79857015b97a8cc9c1fff5d563425fdd2c784f897fea2",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "等待与冷幽默",
+        "cue": "等待加载、尴尬停顿、无聊流程",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Piano, Bass, Drum Kit, Electric Piano, Flute, Trumpet, Percussion, Guitar",
+        "feel": "Bouncy, Bright, Grooving",
+        "bpm": "82",
+        "description": "This tempo has a very should-be-in-a-lift vibe. So I processed it and mixed it to sound like crappy elevator speakers. Why not go all the way?  Available in 2 other versions (original, and slower)."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-funkorama",
+      "title": "Funkorama",
+      "aliases": [
+        "放克律动"
+      ],
+      "tags": [
+        "背景音乐",
+        "放克律动",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3",
+        "originalFilename": "Funkorama.mp3",
+        "isrc": "USUAN1100474",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-funkorama.mp3",
+        "filename": "MAT-20261217-bgm-funkorama.mp3",
+        "bytes": 8199078,
+        "sha256": "6be229815d85a0b99382b944d31098b882702c04ac7ad899e44ab7f8ba89b5ad",
+        "durationSeconds": 201.386145,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-funkorama.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "funkorama-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/funkorama-preview.mp3",
+        "bytes": 441726,
+        "sha256": "8a8d5699ac44c3065dfe787243e6c492d0417be69c528c0a9518355d6cbf3ba1",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "放克律动",
+        "cue": "过程快剪、轻松展示成果",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Guitar, Bass, Drum Kit, Organ, Synth",
+        "feel": "Grooving, Uplifting",
+        "bpm": "101",
+        "description": "Clean audio mix with an interesting electronic drum kit and odd chord progressions. Nice grooving bass line."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-ether-disco",
+      "title": "Ether Disco",
+      "aliases": [
+        "复古迪斯科"
+      ],
+      "tags": [
+        "背景音乐",
+        "复古迪斯科",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100237",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ether%20Disco.mp3",
+        "originalFilename": "Ether Disco.mp3",
+        "isrc": "USUAN1100237",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-ether-disco.mp3",
+        "filename": "MAT-20261217-bgm-ether-disco.mp3",
+        "bytes": 5747593,
+        "sha256": "02f84e8cdd371fc9398ee36132c7e7154742691588a605dcac5dbfe7ff3e2e6d",
+        "durationSeconds": 176.069313,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-ether-disco.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "ether-disco-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/ether-disco-preview.mp3",
+        "bytes": 441678,
+        "sha256": "924e0560167cdc8a52fbd02ab9e6bf5bbca5718738881603f3fb24b8e043ba39",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "复古迪斯科",
+        "cue": "生活快剪、节拍转场",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Drum Kit, Bass, Wah Guitar, Strings, Glockenspiel",
+        "feel": "Driving, Bright",
+        "bpm": "120",
+        "description": "More subdued bassline, and some fun glockenspiel action. Some synth drum hits."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-floating-cities",
+      "title": "Floating Cities",
+      "aliases": [
+        "未来氛围"
+      ],
+      "tags": [
+        "背景音乐",
+        "未来氛围",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600018",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
+        "originalFilename": "Floating Cities.mp3",
+        "isrc": "USUAN1600018",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-floating-cities.mp3",
+        "filename": "MAT-20261217-bgm-floating-cities.mp3",
+        "bytes": 5892113,
+        "sha256": "e7365652410d1fbc8a14d87537855d625c1a5fa8b7de8c626f47c13256ef2ddd",
+        "durationSeconds": 184.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-floating-cities.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "floating-cities-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/floating-cities-preview.mp3",
+        "bytes": 441674,
+        "sha256": "a4bb42dcb37c094d05e7f46d4e93d876bc2b929abfa7c55f3922dedfff782386",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "未来氛围",
+        "cue": "未来科技、抽象概念、无口播画面",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Synths, Percussion",
+        "feel": "Somber, Relaxed, Mystical, Calming",
+        "bpm": "120",
+        "description": "It is the future? It certainly sounds like it... What would I use this for? Probably a video game with non-action gameplay. Certainly a montage of some futuristic film... or maybe one of those sandwiched scenes where a person is walking in the rain, but you don't get any of the sounds of the actual rain... just this piece. No dialog, no voiceover, just walking. Do they have a name for those scenes? They must."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-prelude-and-action",
+      "title": "Prelude and Action",
+      "aliases": [
+        "紧张推进"
+      ],
+      "tags": [
+        "背景音乐",
+        "紧张推进",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100887",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
+        "originalFilename": "Prelude and Action.mp3",
+        "isrc": "USUAN1100887",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-prelude-and-action.mp3",
+        "filename": "MAT-20261217-bgm-prelude-and-action.mp3",
+        "bytes": 3956095,
+        "sha256": "104a25f501951939fe87292b6116fa82f4a4b7be22122805154b316451d4fefd",
+        "durationSeconds": 98.787166,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-prelude-and-action.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "prelude-and-action-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/prelude-and-action-preview.mp3",
+        "bytes": 441638,
+        "sha256": "ec3e8e2be1312fcc0ed3d8c971800a6163e492044967012b79db97749e8d0a65",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "紧张推进",
+        "cue": "倒计时、挑战、冲突升级",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Percussion, Strings",
+        "feel": "Action, Driving, Intense, Suspenseful",
+        "bpm": "132",
+        "description": "Building piece that sets up some sweet, sweet action."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-echoes-of-time",
+      "title": "Echoes of Time",
+      "aliases": [
+        "神秘暗色"
+      ],
+      "tags": [
+        "背景音乐",
+        "神秘暗色",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300029",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time.mp3",
+        "originalFilename": "Echoes of Time.mp3",
+        "isrc": "USUAN1300029",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-echoes-of-time.mp3",
+        "filename": "MAT-20261217-bgm-echoes-of-time.mp3",
+        "bytes": 11408327,
+        "sha256": "be9740a15e0395d4e763d8ea5f8691ee2422924f44a03b12c329ecc4a59cc2a8",
+        "durationSeconds": 285.075624,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-echoes-of-time.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "echoes-of-time-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/echoes-of-time-preview.mp3",
+        "bytes": 441670,
+        "sha256": "7b3b30c0b774803a7b4b72001883e8bb010d9a0a0a0b5fbcaca9a874f3f78f2c",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "神秘暗色",
+        "cue": "未知问题、历史谜团、风险铺垫",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Synths",
+        "feel": "Dark, Mysterious, Unnerving",
+        "bpm": null,
+        "description": "Deep, rich, and thick soundscape with semi-tonal bells."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-virtutes-instrumenti",
+      "title": "Virtutes Instrumenti",
+      "aliases": [
+        "古典历史"
+      ],
+      "tags": [
+        "背景音乐",
+        "古典历史",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100801",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3",
+        "originalFilename": "Virtutes Instrumenti.mp3",
+        "isrc": "USUAN1100801",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-virtutes-instrumenti.mp3",
+        "filename": "MAT-20261217-bgm-virtutes-instrumenti.mp3",
+        "bytes": 10486513,
+        "sha256": "46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670",
+        "durationSeconds": 262.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-virtutes-instrumenti.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "virtutes-instrumenti-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/virtutes-instrumenti-preview.mp3",
+        "bytes": 441692,
+        "sha256": "051984b558001f7e649739989cd9ec36c8f5b6b606460f65fca2faece14c6fd7",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "古典历史",
+        "cue": "历史背景、人物经历、时代氛围",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Viol, Drone",
+        "feel": "Calming, Mystical, Somber, Uplifting",
+        "bpm": "56",
+        "description": "Based on 11th century sacred music, this piece can set you way way back in time almost instantly. Several faster and slower sections are available during this piece."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-long-note-one",
+      "title": "Long note One",
+      "aliases": [
+        "弦乐悬念"
+      ],
+      "tags": [
+        "背景音乐",
+        "弦乐悬念",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100418",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3",
+        "originalFilename": "Long Note One.mp3",
+        "isrc": "USUAN1100418",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-long-note-one.mp3",
+        "filename": "MAT-20261217-bgm-long-note-one.mp3",
+        "bytes": 17761954,
+        "sha256": "665aef3a5eaba25a0108f632e85895516868813a764a58bc203702829ac4c6c1",
+        "durationSeconds": 440.0,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-long-note-one.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "long-note-one-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/long-note-one-preview.mp3",
+        "bytes": 441676,
+        "sha256": "1cabef97e4132d1925b8a9a2f957f6d7d8e7dcf1cfc359a0e0d4a6bedb6dc33d",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "弦乐悬念",
+        "cue": "长线疑问、压力、结论前的铺垫",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Basses, Violins",
+        "feel": "Dark, Intense, Suspenseful, Unnerving",
+        "bpm": null,
+        "description": "Just a very long pad for use under dialog."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-darkest-child",
+      "title": "Darkest Child",
+      "aliases": [
+        "诡异不安"
+      ],
+      "tags": [
+        "背景音乐",
+        "诡异不安",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+        "originalFilename": "Darkest Child.mp3",
+        "isrc": "USUAN1100783",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-darkest-child.mp3",
+        "filename": "MAT-20261217-bgm-darkest-child.mp3",
+        "bytes": 9551329,
+        "sha256": "7591bd67ba227c2a3ffd97a6751c66e0b56d543ba91a6a2699a765191c880518",
+        "durationSeconds": 238.604649,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-darkest-child.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "darkest-child-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/darkest-child-preview.mp3",
+        "bytes": 441664,
+        "sha256": "a849fc8520e791f68d3b884f06b1cb95ed8ff623f7473662e7c408719219cba9",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "诡异不安",
+        "cue": "反常现象、危险、离奇故事",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Harp, Celesta, Cellos, Basses",
+        "feel": "Dark, Eerie, Unnerving",
+        "bpm": "128",
+        "description": "A childlike celeste plays high notes among a barely audible harp and deep bass. In the second minute the disturbing melody is in a lower register, and strings accentuate the discordant sounds before returning to the high register. The music is excellent for a creepy dream sequence or the exposition of an unknown fantasy world. SMARTSOUND"
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-impact-prelude",
+      "title": "Impact Prelude",
+      "aliases": [
+        "节奏铺陈"
+      ],
+      "tags": [
+        "背景音乐",
+        "节奏铺陈",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100617",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
+        "originalFilename": "Impact Prelude.mp3",
+        "isrc": "USUAN1100617",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-impact-prelude.mp3",
+        "filename": "MAT-20261217-bgm-impact-prelude.mp3",
+        "bytes": 8122953,
+        "sha256": "8243572fc2e082252f5286692d639906799eacd1586f55866a42f60d91c4a569",
+        "durationSeconds": 202.912086,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-impact-prelude.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "impact-prelude-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/impact-prelude-preview.mp3",
+        "bytes": 441720,
+        "sha256": "6b6bc13f1f9138ef99b44f3c9e2dc7c826c1ad2463bb361cd2e44e877d76de28",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "节奏铺陈",
+        "cue": "论点铺开、过程推进、章节引入",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Percussion, Guitar, Synths",
+        "feel": "Calming, Grooving, Mysterious",
+        "bpm": "80",
+        "description": "1 of 6. Chill opening theme with lots of percussion bits."
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-that-zen-moment",
+      "title": "That Zen Moment",
+      "aliases": [
+        "平静冥想"
+      ],
+      "tags": [
+        "背景音乐",
+        "平静冥想",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2400001",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/That%20Zen%20Moment.mp3",
+        "originalFilename": "That Zen Moment.mp3",
+        "isrc": "USUAN2400001",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-that-zen-moment.mp3",
+        "filename": "MAT-20261217-bgm-that-zen-moment.mp3",
+        "bytes": 12038401,
+        "sha256": "d796b819607ebb2b9c04a5b5a838d0e167ed66b765ecacf9423fb6c0953853dc",
+        "durationSeconds": 601.730771,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 44100,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-that-zen-moment.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "that-zen-moment-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/that-zen-moment-preview.mp3",
+        "bytes": 441665,
+        "sha256": "deefca8eb837a9d0b33bc61f3af5be0cba9d35eec6da43266556425c9f57e87d",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "平静冥想",
+        "cue": "放松、缓慢思考、自然空镜",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Strings, Bowl Drum",
+        "feel": "Calming, Mystical, Relaxed",
+        "bpm": null,
+        "description": "I picked up a round metal tongue drum from a local music store a while back, and thought the chords were beautiful. End of story! Enjoy the zen. :-)"
+      },
+      "usedIn": [],
+      "relations": []
+    },
+    {
+      "id": "MAT-20261217-bgm-mining-by-moonlight",
+      "title": "Mining by Moonlight",
+      "aliases": [
+        "轻快爵士"
+      ],
+      "tags": [
+        "背景音乐",
+        "轻快爵士",
+        "CC BY 4.0"
+      ],
+      "kind": "audio",
+      "status": "archived",
+      "version": "1.0.0",
+      "archivedOn": "2026-12-17",
+      "source": {
+        "kind": "creator-download",
+        "author": "Kevin MacLeod",
+        "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200089",
+        "originalUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mining%20by%20Moonlight.mp3",
+        "originalFilename": "Mining by Moonlight.mp3",
+        "isrc": "USUAN1200089",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseEvidence": "https://incompetech.com/music/royalty-free/licenses/",
+        "metadataUrl": "https://incompetech.com/music/royalty-free/pieces.json"
+      },
+      "media": {
+        "path": "audio/MAT-20261217-bgm-mining-by-moonlight.mp3",
+        "filename": "MAT-20261217-bgm-mining-by-moonlight.mp3",
+        "bytes": 8148691,
+        "sha256": "683e5638ab2b3017a89d9c9a2ab7a3b516956f9dc5651740fed3508eddd35997",
+        "durationSeconds": 203.592542,
+        "container": "mp3",
+        "audioCodec": "mp3",
+        "sampleRateHz": 48000,
+        "channels": 2,
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/MAT-20261217-bgm-mining-by-moonlight.mp3",
+        "releaseTag": "music-2026-12-17"
+      },
+      "preview": {
+        "filename": "mining-by-moonlight-preview.mp3",
+        "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/music-2026-12-17/mining-by-moonlight-preview.mp3",
+        "bytes": 441645,
+        "sha256": "ad3c061ec8975d717f94851c10577214159f3d61e8bfbdc9ade87d35a5791f64",
+        "sourceRangeSeconds": [
+          12,
+          34
+        ],
+        "processing": "22s excerpt with loudness normalization and fades"
+      },
+      "usage": {
+        "scene": "轻快爵士",
+        "cue": "工作过程、日常剪辑、轻松讲解",
+        "selectionBasis": "Author instrumentation, feel and description; final suitability depends on actual narration and audition."
+      },
+      "authorMetadata": {
+        "instruments": "Electric Piano, Bass, Drum Kit",
+        "feel": "Bouncy, Bright, Grooving, Relaxed",
+        "bpm": "160",
+        "description": "Light, upbeat, cool - useful for video game montages, and telephone on-hold music... and... nearly anything where you need something interesting - but not TOO interesting."
       },
       "usedIn": [],
       "relations": []
