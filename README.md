@@ -115,3 +115,5 @@ Get-FileHash -Algorithm SHA256 audio/*.mp3
 [145 首配乐与同调转场检索](audio/music-bulk-2026-12-17/README.md)
 
 [三种同调音乐转场试听与剪法](audio/music-transitions-2026-12-17/README.md)
+
+[本子在隔壁 · 8 首口播选曲指南与《AI 焦虑》试剪记录](audio/music-reference-2026-12-17/README.md)

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "collection": "music-reference-2026-12-17",
+  "rights": "unverified",
+  "storage": "local-and-draft-release",
+  "releaseTag": "music-reference-2026-12-17",
+  "materials": [
+    {
+      "id": "MAT-20261217-ref-spectral",
+      "version": 1,
+      "title": "Spectral",
+      "artist": "Christoffer Moe Ditlevsen",
+      "tags": [
+        "抛出矛盾",
+        "悬念"
+      ],
+      "cue": "先让观众听完问题，再从曲首淡入。进入解释前收低，避免后半段渐强盖掉答案。",
+      "source": "https://music.163.com/song?id=3440714925",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1DwyXzoEwW/?t=986",
+          "seconds": 986
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-spectral.mp3",
+        "durationSeconds": 141.846349,
+        "bytes": 2270816,
+        "sha256": "08039948e4ff9680183c94dc4a223806968e5e6568c0c2da47edc9df7398c956"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-pico-da-neblina",
+      "version": 1,
+      "title": "Pico da Neblina",
+      "artist": "El Flaco Collective",
+      "tags": [
+        "日常例子",
+        "轻松观察"
+      ],
+      "cue": "从生活场景切入时起拍，跟两三个例子。切到严肃观点前留半秒干声。",
+      "source": "https://music.163.com/song?id=2029288386",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1DwyXzoEwW/?t=350",
+          "seconds": 350
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-pico-da-neblina.mp3",
+        "durationSeconds": 220.174785,
+        "bytes": 3523857,
+        "sha256": "a96cf37bc43e22f0bcaa899ad9be51e054df24033d04768852176f2910c5c72d"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-samba-piano",
+      "version": 1,
+      "title": "Samba Piano",
+      "artist": "El Equipo Del Norte",
+      "tags": [
+        "操作演示",
+        "步骤快剪"
+      ],
+      "cue": "从第一个动作进，按拍点切换操作。讲数字、参数或注意事项时退掉。",
+      "source": "https://music.163.com/song?id=1904724372",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1DwyXzoEwW/?t=842",
+          "seconds": 842
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-samba-piano.mp3",
+        "durationSeconds": 203.838934,
+        "bytes": 3262633,
+        "sha256": "ef216eb5c352f9988058ed53df9b12d5cc46cbf7e729bdf3bf7ad85983f0c9f4"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-qu-nan-fang",
+      "version": 1,
+      "title": "去南方（南方见）",
+      "artist": "烟嗓船长",
+      "tags": [
+        "个人回忆",
+        "旅途空镜"
+      ],
+      "cue": "优先放在无口播的照片、通勤或片尾。当前文件有人声，旁白回来前淡出。",
+      "source": "https://music.163.com/song?id=2735939700",
+      "references": [
+        {
+          "url": "https://www.douyin.com/video/7557597165405719808",
+          "seconds": 240
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-qu-nan-fang.mp3",
+        "durationSeconds": 211.304354,
+        "bytes": 3381933,
+        "sha256": "66aa6636c514ed3926ee1c07472e79395b7fc0f81dd22b9560c336a097bffdec"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-aint-life-grand",
+      "version": 1,
+      "title": "Ain't Life Grand",
+      "artist": "Justin Hurwitz",
+      "tags": [
+        "反差",
+        "轻讽",
+        "自嘲"
+      ],
+      "cue": "反问后接 5–12 秒，配夸张标题或荒诞对比。认真回答时停。",
+      "source": "https://www.bilibili.com/video/BV1uM4y197Br/?p=2&t=341",
+      "references": [
+        {
+          "url": "https://www.douyin.com/video/7557597165405719808",
+          "seconds": 385
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-aint-life-grand.mp3",
+        "durationSeconds": 98.867007,
+        "bytes": 2630541,
+        "sha256": "07aad47229cf3bc05b869ad3c88f5f9f6219a4adaa385614489c7f52a395dc5e"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-where-the-thistle-grows",
+      "version": 1,
+      "title": "Where the Thistle Grows",
+      "artist": "Bonnie Grace",
+      "tags": [
+        "内心独白",
+        "哲学思考"
+      ],
+      "cue": "开头先留干声，讲个人经历时渐入。金句下压低，转到行动建议时恢复，落句随尾奏收束。",
+      "source": "https://music.163.com/song?id=1835106677",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1xZW16eEjR/?t=502",
+          "seconds": 502
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-where-the-thistle-grows.mp3",
+        "durationSeconds": 176.173991,
+        "bytes": 2820014,
+        "sha256": "48fc2f18682251db210e3d7aa4c7f426b5f6b5e1539d7b3b07d9e85562c77790"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-keep-waiting",
+      "version": 1,
+      "title": "Keep Waiting",
+      "artist": "Victor Lundberg",
+      "tags": [
+        "等待",
+        "犹豫",
+        "转向行动"
+      ],
+      "cue": "用前段承接等待与观察。后段明显变响，适合无旁白的行动蒙太奇，接回口播前降音量。",
+      "source": "https://music.163.com/song?id=3424003145",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1SDHy6aEB1/?t=714",
+          "seconds": 714
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-keep-waiting.mp3",
+        "durationSeconds": 214.222404,
+        "bytes": 3428563,
+        "sha256": "2e5c28265171d21aa3aa3aebd709161041dd8a928129af94027319b10c113f06"
+      }
+    },
+    {
+      "id": "MAT-20261217-ref-pico-da-maromba",
+      "version": 1,
+      "title": "Pico Da Maromba",
+      "artist": "El Flaco Collective",
+      "tags": [
+        "清单",
+        "实验",
+        "连续对比"
+      ],
+      "cue": "第一项出现时起拍，保持同一段节奏串起各项。最后一项讲完收掉，让结论单独出来。",
+      "source": "https://music.163.com/song?id=2029288387",
+      "references": [
+        {
+          "url": "https://www.bilibili.com/video/BV1h2aJ6sEYq/?t=134",
+          "seconds": 134
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1YbgC6zEvq/?t=270",
+          "seconds": 270
+        }
+      ],
+      "media": {
+        "filename": "MAT-20261217-ref-pico-da-maromba.mp3",
+        "durationSeconds": 227.605964,
+        "bytes": 3642976,
+        "sha256": "828555300aafc3c692e0b6406cae2f246a22faa5b9a841a821ba8a38d8ab3cde"
+      }
+    }
+  ]
+}
