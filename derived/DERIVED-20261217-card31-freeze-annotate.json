@@ -1,0 +1,80 @@
+{
+  "id": "DERIVED-20261217-card31-freeze-annotate",
+  "version": "1.0.0",
+  "component": "UI-FreezeAnnotate",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "assets": [
+    {
+      "name": "UI-FreezeAnnotate-v1.0.0.zip",
+      "size": 33275733,
+      "sha256": "cd8aa0fbe681675055acb860926b8697b04c331f987adda5f31a9dbd8c300eb6",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/UI-FreezeAnnotate-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 15803669,
+      "sha256": "7fd6e2563a4672766f809a4d8431c73125a6da83ae6e1b100e5f21d359ff59c0",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Tutorial.mp4",
+      "size": 1561897,
+      "sha256": "041adb4f57be94df86b8e20b511348e9cd5b7125de35e3501cd34f9d5feb51c0",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Tutorial.mp4"
+    },
+    {
+      "name": "Process.mp4",
+      "size": 1592047,
+      "sha256": "6e31764ffe86c4766f45f13bce96577e6642d868a6e7d20f22fa8610f9a574aa",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Process.mp4"
+    },
+    {
+      "name": "Selection.mp4",
+      "size": 1567298,
+      "sha256": "37004ac97bfe6edd8656eb292df04dcd239603abfc901db48d3acff2be1084c9",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Selection.mp4"
+    },
+    {
+      "name": "Concept.mp4",
+      "size": 1584889,
+      "sha256": "487e044f9367873b307d4c10d12ccb82e1b82cab20addf6a2be93888c3adeb57",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Concept.mp4"
+    },
+    {
+      "name": "Prompt.mp4",
+      "size": 1571520,
+      "sha256": "e2b585c370c2cc200d85e5c417c41ae8b02f6c2682ddd28c05b2e47d08ba2a82",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Prompt.mp4"
+    },
+    {
+      "name": "Review.mp4",
+      "size": 1566670,
+      "sha256": "8984cff5cb114ca08e499ad19ef0f62f161e624212f1fc904f7710dd61c87b32",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Review.mp4"
+    },
+    {
+      "name": "Risk.mp4",
+      "size": 1601486,
+      "sha256": "593146a29d8564ab57e5f69b5bbfe38cd2a943cb765acb179c81982255b377f5",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Risk.mp4"
+    },
+    {
+      "name": "Priority.mp4",
+      "size": 1614497,
+      "sha256": "b66f5f9694d2422bdece275bdc8d38e4abe7244019796389c4ff68cf9883bb88",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Priority.mp4"
+    },
+    {
+      "name": "Comparison.mp4",
+      "size": 1572437,
+      "sha256": "1eeef9e1fcae213e7619d601579e7b10aab421a347c7eaa5fff4d60dbe0c268c",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Comparison.mp4"
+    },
+    {
+      "name": "Recap.mp4",
+      "size": 1587536,
+      "sha256": "7bc93e89258fb616d6c197c8f71a90855eaaeac2336db2e599e5c3c608a3a50e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card31-freeze-annotate-v1.0.0/Recap.mp4"
+    }
+  ]
+}
