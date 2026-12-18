@@ -1,0 +1,93 @@
+{
+  "id": "DERIVED-20261218-card37-line-carry-transition",
+  "version": "1.0.0",
+  "component": "UI-LineCarryTransition",
+  "approvedVariant": "library-flowbg-190f",
+  "source": "https://github.com/vincentwei1021/video-shotcraft/tree/main/demos/transition/line-carry-transition",
+  "background": {
+    "repository": "cheeryeee/youiz",
+    "path": "components/ui-kit/FlowBg.tsx",
+    "gitBlob": "59691fbbc40b9b46c2c050bb8946766aff0d0dae",
+    "sha256": "c5440691609d40c18f1a696cd8a1affe958c9cbeaf7ba28df6d62bd9fe6e9437",
+    "props": {
+      "theme": "dark",
+      "blur": 150,
+      "opacity": 1.35
+    }
+  },
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-LineCarryTransition-v1.0.0.zip",
+      "size": 5805492,
+      "sha256": "98c33c5247cc579b9f8a7b107dccc879da94691e46e7f232bf1484927251ff9d",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/UI-LineCarryTransition-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 13705066,
+      "sha256": "ea508242c64dced020c34d027fc47a595ee77a991276cba37f72761164ba907e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Export.mp4",
+      "size": 1369417,
+      "sha256": "082eea02987cc5655339c326500f0f94fb0a2c151f1dee6cc222a89ac50a3787",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Export.mp4"
+    },
+    {
+      "name": "Research.mp4",
+      "size": 1390315,
+      "sha256": "58128a0df2ef82a7434890a31eb69a378cce2b2cbbe456e1983a3748f88e6bca",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Research.mp4"
+    },
+    {
+      "name": "Script.mp4",
+      "size": 1377306,
+      "sha256": "cb79754a4b3124e25cc339d1ff6dba90f8dc7a39870a0cbecb911db5d1e61eba",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Script.mp4"
+    },
+    {
+      "name": "Storyboard.mp4",
+      "size": 1355854,
+      "sha256": "307005243299bd59b994c160319855f63888046d499fbe2399e0aadabd39dd0b",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Storyboard.mp4"
+    },
+    {
+      "name": "Solution.mp4",
+      "size": 1373838,
+      "sha256": "fc8bea6508278a37788f5530af3e518c2e7bf73270a366cc1ae3b5fb8bdb5ce9",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Solution.mp4"
+    },
+    {
+      "name": "Test.mp4",
+      "size": 1355372,
+      "sha256": "6740be7be90614419f93060e24e5bda93b642e48d871b2f3126f602fdc7b106f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Test.mp4"
+    },
+    {
+      "name": "Handoff.mp4",
+      "size": 1372628,
+      "sha256": "cb87b0b98558a3979331d8489e9f760567faeffd44f367fb4fb3ed32bf5b6723",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Handoff.mp4"
+    },
+    {
+      "name": "Practice.mp4",
+      "size": 1378084,
+      "sha256": "a0e79ce206506274a016fb270e70c67e3c78845b6978c58ed1fd3240ce3d0d46",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Practice.mp4"
+    },
+    {
+      "name": "Focus.mp4",
+      "size": 1369749,
+      "sha256": "5e9dee811a39be1da3e9933a3dab630e55a4f9c61cf9d410ddab771dc531625b",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Focus.mp4"
+    },
+    {
+      "name": "Action.mp4",
+      "size": 1379119,
+      "sha256": "407166ae73f581175c361ef6826e05ed05bce1f83c25de7097b1549d611cb4c0",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card37-line-carry-transition-v1.0.0/Action.mp4"
+    }
+  ]
+}
