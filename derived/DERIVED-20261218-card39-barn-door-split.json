@@ -1,0 +1,88 @@
+{
+  "id": "DERIVED-20261218-card39-barn-door-split",
+  "version": "1.0.0",
+  "component": "UI-BarnDoorSplit",
+  "approvedVariant": "library-flowbg-150f",
+  "source": "https://github.com/vincentwei1021/video-shotcraft/tree/main/demos/transition/page-turn-transitions",
+  "background": {
+    "component": "FlowBg",
+    "theme": "dark",
+    "blur": 150,
+    "opacity": 1.35
+  },
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-BarnDoorSplit-v1.0.0.zip",
+      "size": 5798815,
+      "sha256": "b0d1a5619ea1e0475f4dded90ce23b97085b5876ae7ecc3d9b73c7e333280205",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/UI-BarnDoorSplit-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 18977129,
+      "sha256": "c4a901102b91d5a3e07503c9a374ee7f4ea37e77c4a239209d7c7b197dc9e55a",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "workflow.mp4",
+      "size": 1924865,
+      "sha256": "08a49727a87a0bb521791743a2f5fcb33fd6119200da37f6fd3efec4fcfe1b0e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/workflow.mp4"
+    },
+    {
+      "name": "ai.mp4",
+      "size": 1890020,
+      "sha256": "abe338dd69bfff09c525f9b6110c802e5fe71d3249fe2835fa58eda99a5ea8de",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/ai.mp4"
+    },
+    {
+      "name": "solution.mp4",
+      "size": 1898196,
+      "sha256": "d41f0c4d17b444e3e8561f8345d70dfc4b636f05d74febf04692a554b560bd0e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/solution.mp4"
+    },
+    {
+      "name": "practice.mp4",
+      "size": 1843818,
+      "sha256": "ffc290cc6e015034b7dcbc303b845c74a9d5118a23fc15fe856fb7c8beea7ac4",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/practice.mp4"
+    },
+    {
+      "name": "script.mp4",
+      "size": 1943681,
+      "sha256": "7275fffb153d24a74de2d6672be52b4af6a410f7a56e6f24c5a797487e1a493c",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/script.mp4"
+    },
+    {
+      "name": "editing.mp4",
+      "size": 1841863,
+      "sha256": "31511c07a2d7500b8fa0bfad72bae4ca812c4ddb2cf57198be3bb1acc160a61c",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/editing.mp4"
+    },
+    {
+      "name": "version.mp4",
+      "size": 1889931,
+      "sha256": "392902dad627c50fad5f59ee8593ab2bd2a10b6e46c02d957ecf544bf6272a6d",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/version.mp4"
+    },
+    {
+      "name": "evidence.mp4",
+      "size": 1929044,
+      "sha256": "a2b1b6a9d85e234d7e16942c1eb5e436a6db2c38a71ee3f41d4cc0e5fbc7301e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/evidence.mp4"
+    },
+    {
+      "name": "execution.mp4",
+      "size": 1890432,
+      "sha256": "d6af719b8e10e7a1bbeada4c2047342bd17e38dbff959496ac1420c174d67c78",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/execution.mp4"
+    },
+    {
+      "name": "outro.mp4",
+      "size": 1941919,
+      "sha256": "36c422c9e39782f8f6025bebb5a2ce9db0678a1146949e7d18384ed02eb40d0f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card39-barn-door-split-v1.0.0/outro.mp4"
+    }
+  ]
+}
