@@ -1,0 +1,82 @@
+{
+  "id": "DERIVED-20261218-card36-gradient-transition",
+  "version": "1.0.0",
+  "component": "UI-GradientTransition",
+  "approvedVariant": "orange-240f",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-GradientTransition-v1.0.0.zip",
+      "size": 5777021,
+      "sha256": "ddfd77aeb77e05d66973d0bc4ae8814aff6fd6bc6d26aba38a15099f5ea9db40",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/UI-GradientTransition-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 95495682,
+      "sha256": "9ce1fa8945f66282f49e70574cc509b25968515ab5e10618227b545870a950f9",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Opening.mp4",
+      "size": 9577757,
+      "sha256": "db6e25c5aa0c8ef06d0d7f1d5a4a35ba97baa36eae34156021f8a7a6e44ed494",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Opening.mp4"
+    },
+    {
+      "name": "Chapter.mp4",
+      "size": 9548678,
+      "sha256": "3d6f652f88b797fa775d4090edb90bb48ba2c7c328c745f51146d2c08c78eb5d",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Chapter.mp4"
+    },
+    {
+      "name": "Concept.mp4",
+      "size": 9551601,
+      "sha256": "6e49d8d71829f8aabe0c00d4b92b90bad53aea9a2ab1e91bdd6179cbdb064b66",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Concept.mp4"
+    },
+    {
+      "name": "Solution.mp4",
+      "size": 9577924,
+      "sha256": "409c4dfcac9a011f92b1cfa03ebdb31156939a7030caec92dfc5615546f73d88",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Solution.mp4"
+    },
+    {
+      "name": "Case.mp4",
+      "size": 9561454,
+      "sha256": "272e40a435d9e127862eb31fd91c1fa850e02931764ca6c8b81fd1325532cca2",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Case.mp4"
+    },
+    {
+      "name": "Argument.mp4",
+      "size": 9519185,
+      "sha256": "f057916d86f0e3a403cc0b6e2ad8e483bf401ec425c5ff35c22ca3e6163b5422",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Argument.mp4"
+    },
+    {
+      "name": "Waiting.mp4",
+      "size": 9561033,
+      "sha256": "84a181f4ef84587aa88dc020ef375804e1f3ee40403f91dc3c01fa6551d0940e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Waiting.mp4"
+    },
+    {
+      "name": "Checklist.mp4",
+      "size": 9521875,
+      "sha256": "ec0b6722fa718b18fe2b6df101d2c54bf581b5ae1a8960a772f486950b1c4132",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Checklist.mp4"
+    },
+    {
+      "name": "Pause.mp4",
+      "size": 9561940,
+      "sha256": "8fee3a0141b01ddd78a718010563cd141190e4a9a1e6b04ba138f247ec63ab4f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Pause.mp4"
+    },
+    {
+      "name": "Recap.mp4",
+      "size": 9529947,
+      "sha256": "b498849443c4f5ccfed2708c0dad72b24d87771b8d490e22167cbc447c567c7b",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card36-gradient-transition-v1.0.0/Recap.mp4"
+    }
+  ]
+}
