@@ -1,0 +1,88 @@
+{
+  "id": "DERIVED-20261218-card38-mosaic-reframe",
+  "version": "1.0.0",
+  "component": "UI-MosaicReframe",
+  "approvedVariant": "library-flowbg-214f",
+  "source": "https://github.com/vincentwei1021/video-shotcraft/tree/main/demos/transition/mosaic-reframe",
+  "background": {
+    "component": "FlowBg",
+    "theme": "dark",
+    "blur": 150,
+    "opacity": 1.35
+  },
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-MosaicReframe-v1.0.0.zip",
+      "size": 9310672,
+      "sha256": "405cdeec4f8bb5965fe1b61fac109011bcaba95803badb6f8a179011510d83f6",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/UI-MosaicReframe-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 108477545,
+      "sha256": "b8c3fbe6c540390e75f1c0be74d701138cccf184d9672c1e8534e8b8b952c177",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "tools.mp4",
+      "size": 3875458,
+      "sha256": "1abffcec8488eb8e909f5de63c6c694c681e407120dd5d288961f7d108640b5e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/tools.mp4"
+    },
+    {
+      "name": "workflow.mp4",
+      "size": 8196672,
+      "sha256": "dea755ab6a9e42d6a50d0175f4a787fa4de6014bd5bdd23bca0fe2bcdf8ed36e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/workflow.mp4"
+    },
+    {
+      "name": "teamwork.mp4",
+      "size": 10408712,
+      "sha256": "4aa14b637e8edfd0d98fe067b209c886c6c80df3e546141c9cc0c647af460d42",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/teamwork.mp4"
+    },
+    {
+      "name": "products.mp4",
+      "size": 10226101,
+      "sha256": "249d7e7cc6083ce06febb54bcac3b5bf647cf101b41ba7921f4214a3481a2e94",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/products.mp4"
+    },
+    {
+      "name": "workspace.mp4",
+      "size": 13169662,
+      "sha256": "8ce341c4aaa95538cc19e90fe04e63a2e613c196bed7c0be6280fa57960fe858",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/workspace.mp4"
+    },
+    {
+      "name": "cities.mp4",
+      "size": 15443049,
+      "sha256": "0a7db9169323aa46b8d3d473e001eb9e0b23d0de6d1394697ede16a252243252",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/cities.mp4"
+    },
+    {
+      "name": "travel.mp4",
+      "size": 13303546,
+      "sha256": "30a4105d83e7784d11a308ea7ecda3f79be45123a94778394ad17af7309f88ba",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/travel.mp4"
+    },
+    {
+      "name": "nature.mp4",
+      "size": 12322133,
+      "sha256": "f40e6f2a6eac307de9cdabb7a281b57dbacfe4406e13a99135084c3b0e8db809",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/nature.mp4"
+    },
+    {
+      "name": "moodboard.mp4",
+      "size": 10000092,
+      "sha256": "9f03173b78fcc039dc71baf928c62d2aae4bfec76d6fea92becf1ac3bfbc590d",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/moodboard.mp4"
+    },
+    {
+      "name": "recap.mp4",
+      "size": 11548736,
+      "sha256": "93c60b8202b39026d50340d3d17194676cdcb8e80117dd7e572f9d35604b7465",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card38-mosaic-reframe-v1.0.0/recap.mp4"
+    }
+  ]
+}
