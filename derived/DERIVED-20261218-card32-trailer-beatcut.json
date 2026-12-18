@@ -1,0 +1,87 @@
+{
+  "id": "DERIVED-20261218-card32-trailer-beatcut",
+  "version": "1.0.0",
+  "component": "UI-TrailerBeatCut",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "finalPreview": "BeatCut-continuous-music.mp4",
+  "assets": [
+    {
+      "name": "UI-TrailerBeatCut-v1.0.0.zip",
+      "size": 15581152,
+      "sha256": "afdfa75a5a685c09f5f7adf8cdba82328ceadcb6568fce28946aeece5f645799",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/UI-TrailerBeatCut-v1.0.0.zip"
+    },
+    {
+      "name": "BeatCut-continuous-music.mp4",
+      "size": 987348,
+      "sha256": "486cdb9f203ca49617d47fd7a40eb6142f1efebdcd127aeaed08d8128425f7b9",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/BeatCut-continuous-music.mp4"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 9594229,
+      "sha256": "f667d5229ad3170448d9e3847d8374274e03960ebd6433f5540d8b2636b63f02",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Results.mp4",
+      "size": 947356,
+      "sha256": "890775782d07ef0f1e26c2eaa25645d34e798d7401cbb9bc67fe8705a52e52de",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Results.mp4"
+    },
+    {
+      "name": "Tutorial.mp4",
+      "size": 969638,
+      "sha256": "f4ca52e0d1dc1ae9e428e047482303bb96b0265b52859d1ee6d07aa525edbc54",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Tutorial.mp4"
+    },
+    {
+      "name": "Case.mp4",
+      "size": 987775,
+      "sha256": "9bfdcbdb7386a33f7c747baca42ea1abb76805a8879c9c1058b0465d4ef96d6f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Case.mp4"
+    },
+    {
+      "name": "Chapter.mp4",
+      "size": 943950,
+      "sha256": "b999a256984c6b390d2f590fc489fee1d022353e608bae625f59836da6ea13e3",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Chapter.mp4"
+    },
+    {
+      "name": "Compare.mp4",
+      "size": 959179,
+      "sha256": "12e1688e72833ec6ff9465ec7123484ef5bb52a44eebb09b6de9853c5edd079f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Compare.mp4"
+    },
+    {
+      "name": "Opinion.mp4",
+      "size": 995887,
+      "sha256": "33ee1de1e267cc2d6e646f5981ab25795b353956e9d9cbcdd30e20a7cf15dd5a",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Opinion.mp4"
+    },
+    {
+      "name": "Overview.mp4",
+      "size": 961927,
+      "sha256": "a2795e020a5e7afd1dace297e436614fb6ba21cb90a1473f7a4649b2a077bef8",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Overview.mp4"
+    },
+    {
+      "name": "Diagnosis.mp4",
+      "size": 919578,
+      "sha256": "014c9ac1cb9f97a824f8ca474ffc445fbba4745561ce5156be0a2f8e20726c0e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Diagnosis.mp4"
+    },
+    {
+      "name": "Checklist.mp4",
+      "size": 985596,
+      "sha256": "6f93f84f8291bc821de8f2b9a9d9a1735e9df5c2f928483634edad0feb316bcf",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Checklist.mp4"
+    },
+    {
+      "name": "Series.mp4",
+      "size": 939495,
+      "sha256": "724b09dd7122d19485bd2b480f5a9ba8a7ace368131185089939eb48b84c0220",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card32-trailer-bumper-v1.0.0/Series.mp4"
+    }
+  ]
+}
