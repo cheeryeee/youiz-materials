@@ -1,0 +1,81 @@
+{
+  "id": "DERIVED-20261218-card34-card-flip-reveal",
+  "version": "1.0.0",
+  "component": "UI-CardFlipReveal",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-CardFlipReveal-v1.0.0.zip",
+      "size": 5787573,
+      "sha256": "ba8b217bf02a7c6c2b63a0d640b24d14d367bd86c19bc01f0e9734df76f7cdb3",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/UI-CardFlipReveal-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 63496077,
+      "sha256": "7931f82bde298e2d8bf229af635c43768677f64e4eb9d7f63f3905f08ff636bb",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Questions.mp4",
+      "size": 6272060,
+      "sha256": "ebd8b0a701504ba0802a8fc3c86562bda127234361bf9966bbce0adb1072f676",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Questions.mp4"
+    },
+    {
+      "name": "Functions.mp4",
+      "size": 6347062,
+      "sha256": "0bbd87daf58e68acc4c83c042204cbf1c1ebd09610f2f89b8ef58f033435c0f1",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Functions.mp4"
+    },
+    {
+      "name": "Myths.mp4",
+      "size": 6514029,
+      "sha256": "1dc50c5a688fac8e96d601a43a3bd577251e6252793b0997e4fc88d850aff0d2",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Myths.mp4"
+    },
+    {
+      "name": "Solutions.mp4",
+      "size": 6393965,
+      "sha256": "7d0e5944049382135018cb2fbbfa0d45aee8a3d58e57e01967bee45c8b74aed5",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Solutions.mp4"
+    },
+    {
+      "name": "BeforeAfter.mp4",
+      "size": 6394177,
+      "sha256": "b012d79badfb2504ab46827ce30b5919e0cc93516fee58ea3e43d57de7565b94",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/BeforeAfter.mp4"
+    },
+    {
+      "name": "Terms.mp4",
+      "size": 6193201,
+      "sha256": "b571a7fda065a084b742adb273ba9f5a36e124c20967b7ceedecb1bb9ed24cf2",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Terms.mp4"
+    },
+    {
+      "name": "Outputs.mp4",
+      "size": 6321533,
+      "sha256": "7ce5e0c0bc6f531ee7c343e6e0dfe46c8025fa5f0ea3a2da36d6a08353c6804a",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Outputs.mp4"
+    },
+    {
+      "name": "Criteria.mp4",
+      "size": 6320245,
+      "sha256": "1c9f0e2ca8152d8e94c47856f794e8ddbeee77f477303d97e1b94f2b690d11ad",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Criteria.mp4"
+    },
+    {
+      "name": "Preview.mp4",
+      "size": 6254769,
+      "sha256": "acd78ac4df630430cb79044bb065f4d10ca1f155d4b19af3ead31a4e4584bfac",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Preview.mp4"
+    },
+    {
+      "name": "Actions.mp4",
+      "size": 6501676,
+      "sha256": "c294eb01f354b9a44ee2b6c9a7ba54ee032a29bcabaf0ba04150e1d89d364739",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card34-card-flip-reveal-v1.0.0/Actions.mp4"
+    }
+  ]
+}
