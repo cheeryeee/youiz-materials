@@ -1,0 +1,81 @@
+{
+  "id": "DERIVED-20261218-card35-card-flock-tumble",
+  "version": "1.0.0",
+  "component": "UI-CardFlockTumble",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-CardFlockTumble-v1.0.0.zip",
+      "size": 5835550,
+      "sha256": "9b6c03b958d2c1fccf9f87f0cae460bd8616171d13c5334302061b29ebb63d6a",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/UI-CardFlockTumble-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 60720174,
+      "sha256": "76ee6affe2733840043d20350319225712d4b86f558521af232e6f73ffa5fbad",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Toolkit.mp4",
+      "size": 6051334,
+      "sha256": "0db24a2887f2ecb8322f16eb3f8d179c1098ee7011ce822940352c06f2546aca",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Toolkit.mp4"
+    },
+    {
+      "name": "Workflow.mp4",
+      "size": 6137120,
+      "sha256": "aeb57713878bd1867be783afc79e639345a5b9a70a1dccb9da8a67e107ba3907",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Workflow.mp4"
+    },
+    {
+      "name": "Deliverables.mp4",
+      "size": 6017816,
+      "sha256": "9230d5168f2148f1353458e5a6b3e403eb3da42143d2f85afaba0a5944a9c837",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Deliverables.mp4"
+    },
+    {
+      "name": "Method.mp4",
+      "size": 6036284,
+      "sha256": "8a34e040567094099a3e046357a30b838fdc14d9c21aebc5614c5e6513c7257f",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Method.mp4"
+    },
+    {
+      "name": "Chapter.mp4",
+      "size": 6062111,
+      "sha256": "8b3a9b2fe2e6a5829d698cb671c14ceeb02e99e8899fb940d9e309bfe5b27477",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Chapter.mp4"
+    },
+    {
+      "name": "CaseSynthesis.mp4",
+      "size": 6057652,
+      "sha256": "55bc4be6365955dca1f2ea0c9fcc0d693868002e774bfc980d3f6698259e36e9",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/CaseSynthesis.mp4"
+    },
+    {
+      "name": "Focus.mp4",
+      "size": 6126131,
+      "sha256": "f73db6af5ce7b14c69f83a6a87a5b9a9245ac2f8e4c273025c11842b8004480c",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Focus.mp4"
+    },
+    {
+      "name": "Selection.mp4",
+      "size": 6073383,
+      "sha256": "2d63a16065cf4ef05b2054533e0a30bf1737f0015569a2fed94387f90eb7b22e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Selection.mp4"
+    },
+    {
+      "name": "Course.mp4",
+      "size": 6116000,
+      "sha256": "9c3ee434e69342126017d8e9bf90b229c00c9c541e43b30b6060c34eeec6c5c8",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Course.mp4"
+    },
+    {
+      "name": "Action.mp4",
+      "size": 6058495,
+      "sha256": "075a47a4dac9cdae891e61b7caaafc1edf721ed636eaf6a2648427a93ce584db",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card35-card-flock-tumble-v1.0.0/Action.mp4"
+    }
+  ]
+}
