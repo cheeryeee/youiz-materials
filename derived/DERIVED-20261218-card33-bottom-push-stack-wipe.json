@@ -1,0 +1,81 @@
+{
+  "id": "DERIVED-20261218-card33-bottom-push-stack-wipe",
+  "version": "1.0.0",
+  "component": "UI-BottomPushStackWipe",
+  "source": "https://github.com/vincentwei1021/video-shotcraft",
+  "finalPreview": "Ten-examples.mp4",
+  "assets": [
+    {
+      "name": "UI-BottomPushStackWipe-v1.0.0.zip",
+      "size": 5794148,
+      "sha256": "7f63f093cf3b33c12dc235a2e80dee471e6bdbc462be1d284306d57dd49d69ce",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/UI-BottomPushStackWipe-v1.0.0.zip"
+    },
+    {
+      "name": "Ten-examples.mp4",
+      "size": 45019142,
+      "sha256": "5b4d821524a8a71cd2c94541193642a9ed70f4b3ff99f6ae5eadf4035870fa67",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Ten-examples.mp4"
+    },
+    {
+      "name": "Chapter.mp4",
+      "size": 4462424,
+      "sha256": "11b0b8b185ab2703699548efaf632189b6ddd9429bb4f63c3628b0ca1ec568a8",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Chapter.mp4"
+    },
+    {
+      "name": "Steps.mp4",
+      "size": 4437475,
+      "sha256": "48b5a3141ca8e3ef94685b7a325d2692f9e099088e2365b414c4caf5a1bfd81e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Steps.mp4"
+    },
+    {
+      "name": "Tools.mp4",
+      "size": 4490961,
+      "sha256": "ed56794159b23e01f048726bee9f93841e3819d1aa71cfc51a7aca8c157685db",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Tools.mp4"
+    },
+    {
+      "name": "Case.mp4",
+      "size": 4397779,
+      "sha256": "75fb626925b51d32e58be6724c374b19d1770c91b577a9265f92029f30a5b56e",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Case.mp4"
+    },
+    {
+      "name": "Solution.mp4",
+      "size": 4559224,
+      "sha256": "3b0a09b51f4f502703084cc1a23ffabc2ef662c9dafca605e25838d7b4ddaba4",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Solution.mp4"
+    },
+    {
+      "name": "Compare.mp4",
+      "size": 4691692,
+      "sha256": "7384bcffa76cefc48b6e4542d3d7b0be8bcaeaf15103b3cd797278646708f6d5",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Compare.mp4"
+    },
+    {
+      "name": "Argument.mp4",
+      "size": 4479628,
+      "sha256": "300b13023105d839a87fb54d96ea03d92b02165e11a43f9682615f31201a6307",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Argument.mp4"
+    },
+    {
+      "name": "Stages.mp4",
+      "size": 4530912,
+      "sha256": "e2a3b2ecc587068e2774a386d7e3d2a741436a541a82e296d90dffdfd1dedb07",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Stages.mp4"
+    },
+    {
+      "name": "Groups.mp4",
+      "size": 4494316,
+      "sha256": "9e8dc49bcecdaf032a84bb870eef046c63b4d36a2d010b711a4470765d8898f7",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Groups.mp4"
+    },
+    {
+      "name": "Recap.mp4",
+      "size": 4490599,
+      "sha256": "0ad215ed6ea47fff66682d14a6ed371b9ef9b5e5401a77aab167ce5d1be5fee3",
+      "downloadUrl": "https://github.com/cheeryeee/youiz-materials/releases/download/card33-bottom-push-stack-wipe-v1.0.0/Recap.mp4"
+    }
+  ]
+}
